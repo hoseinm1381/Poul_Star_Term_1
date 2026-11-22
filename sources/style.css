@@ -1,0 +1,452 @@
+@font-face { font-family: 'Vazirmatn'; src: url('fonts/Vazirmatn-Regular.woff2') format('woff2'); font-weight: 400; font-style: normal; font-display: block; }
+@font-face { font-family: 'Vazirmatn'; src: url('fonts/Vazirmatn-Bold.woff2') format('woff2'); font-weight: 700; font-style: normal; font-display: block; }
+@font-face { font-family: 'Vazirmatn'; src: url('fonts/Vazirmatn-Black.woff2') format('woff2'); font-weight: 900; font-style: normal; font-display: block; }
+
+@page {
+  size: A4 portrait;
+  margin: 11mm 12mm 11mm 12mm;
+}
+
+*, *::before, *::after {
+  box-sizing: border-box;
+}
+
+body {
+  font-family: 'Vazirmatn', -apple-system, BlinkMacSystemFont, 'Segoe UI', Roboto, Helvetica, Arial, sans-serif;
+  direction: rtl;
+  text-align: right;
+  color: #1e293b;
+  background-color: #ffffff;
+  margin: 0;
+  padding: 0;
+  font-size: 10pt;
+  line-height: 1.6;
+  -webkit-print-color-adjust: exact;
+  print-color-adjust: exact;
+}
+
+/* Page Container */
+.doc-page {
+  /* A4 minus the two 12mm print margins; measurement must match printing. */
+  width: 186mm;
+  page-break-after: always;
+  height: 270mm;
+  max-height: 270mm;
+  overflow: visible;
+  display: flex;
+  flex-direction: column;
+  justify-content: space-between;
+  position: relative;
+  box-sizing: border-box;
+}
+
+.doc-page:last-child {
+  page-break-after: avoid;
+}
+
+/* Header & Footer */
+.page-header {
+  display: flex;
+  justify-content: space-between;
+  align-items: center;
+  border-bottom: 2px solid #e2e8f0;
+  padding-bottom: 6px;
+  margin-bottom: 14px;
+  font-size: 9.5pt;
+  color: #64748b;
+}
+
+.page-header .brand {
+  font-weight: 800;
+  color: #1e3a8a;
+  display: flex;
+  align-items: center;
+  gap: 6px;
+}
+
+.page-header .session-meta {
+  color: #475569;
+  font-weight: 600;
+}
+
+.page-footer {
+  border-top: 1px solid #e2e8f0;
+  padding-top: 6px;
+  margin-top: 14px;
+  display: flex;
+  justify-content: space-between;
+  align-items: center;
+  font-size: 8.5pt;
+  color: #94a3b8;
+}
+
+.page-content {
+  flex: 1 1 0;
+  min-height: 0;
+}
+
+.page-content > :first-child { margin-top: 0; }
+.page-content p { margin: 6px 0; }
+.page-header, .page-footer { flex-shrink: 0; }
+.page-header { font-size: 8pt; }
+.page-footer { font-size: 8pt; }
+a { color: #0369a1; text-decoration: underline; overflow-wrap: anywhere; }
+li, td, pre { overflow-wrap: anywhere; }
+.checklist li { padding-right: 22px; padding-left: 0; }
+.page-content h2 { break-after: avoid; }
+
+/* Hero Section */
+.hero-banner {
+  background: linear-gradient(135deg, #0f172a 0%, #1e3a8a 50%, #2563eb 100%);
+  color: #ffffff;
+  border-radius: 12px;
+  padding: 18px 22px;
+  margin-bottom: 18px;
+  box-shadow: 0 4px 12px rgba(15, 23, 42, 0.12);
+}
+
+.hero-banner .badge-row {
+  display: flex;
+  gap: 8px;
+  margin-bottom: 10px;
+}
+
+.hero-banner h1 {
+  margin: 0 0 6px 0;
+  font-size: 19pt;
+  font-weight: 900;
+  letter-spacing: -0.5px;
+}
+
+.hero-banner .subtitle {
+  font-size: 11pt;
+  opacity: 0.92;
+  margin: 0;
+  font-weight: 400;
+}
+
+/* Badges */
+.badge {
+  display: inline-block;
+  padding: 3px 10px;
+  border-radius: 9999px;
+  font-size: 9pt;
+  font-weight: 700;
+  line-height: 1.4;
+}
+
+.badge-blue { background: #dbeafe; color: #1e40af; }
+.badge-green { background: #dcfce7; color: #166534; }
+.badge-amber { background: #fef3c7; color: #92400e; }
+.badge-purple { background: #f3e8ff; color: #6b21a8; }
+.badge-rose { background: #ffe4e6; color: #9f1239; }
+.badge-slate { background: #f1f5f9; color: #334155; }
+
+/* Section Titles */
+h2.section-title {
+  font-size: 14.5pt;
+  font-weight: 800;
+  color: #0f172a;
+  border-right: 5px solid #2563eb;
+  padding-right: 12px;
+  margin: 18px 0 12px 0;
+  display: flex;
+  align-items: center;
+  gap: 8px;
+}
+
+h3.sub-title {
+  font-size: 12pt;
+  font-weight: 700;
+  color: #1e293b;
+  margin: 14px 0 8px 0;
+}
+
+/* Callouts & Boxes */
+.callout {
+  border-radius: 10px;
+  padding: 12px 16px;
+  margin: 12px 0;
+  border-right: 4px solid;
+  page-break-inside: avoid;
+}
+
+.callout-goal {
+  background-color: #f0fdf4;
+  border-color: #16a34a;
+  color: #14532d;
+}
+
+.callout-dialogue {
+  background-color: #f0f9ff;
+  border-color: #0284c7;
+  color: #0c4a6e;
+}
+
+.callout-prompt {
+  background-color: #faf5ff;
+  border-color: #8b5cf6;
+  color: #4c1d95;
+}
+
+.callout-warning {
+  background-color: #fffbeb;
+  border-color: #f59e0b;
+  color: #78350f;
+}
+
+.callout-tip {
+  background-color: #fff1f2;
+  border-color: #e11d48;
+  color: #881337;
+}
+
+.callout-title {
+  font-weight: 800;
+  font-size: 11pt;
+  margin-bottom: 6px;
+  display: flex;
+  align-items: center;
+  gap: 6px;
+}
+
+/* Cards & Grids */
+.card {
+  background: #ffffff;
+  border: 1px solid #e2e8f0;
+  border-radius: 10px;
+  padding: 12px 16px;
+  margin-bottom: 12px;
+  page-break-inside: avoid;
+  box-shadow: 0 1px 3px rgba(0,0,0,0.03);
+}
+
+.grid-2 {
+  display: grid;
+  grid-template-columns: 1fr 1fr;
+  gap: 12px;
+  margin: 12px 0;
+  page-break-inside: avoid;
+}
+
+.grid-3 {
+  display: grid;
+  grid-template-columns: 1fr 1fr 1fr;
+  gap: 10px;
+  margin: 12px 0;
+  page-break-inside: avoid;
+}
+
+/* Timeline Table */
+table.timeline-table {
+  width: 100%;
+  border-collapse: collapse;
+  margin: 12px 0;
+  font-size: 10pt;
+  page-break-inside: avoid;
+}
+
+table.timeline-table th {
+  background: #1e3a8a;
+  color: #ffffff;
+  padding: 8px 10px;
+  text-align: right;
+  font-weight: 700;
+}
+
+table.timeline-table td {
+  padding: 8px 10px;
+  border-bottom: 1px solid #e2e8f0;
+  color: #334155;
+}
+
+table.timeline-table tr:nth-child(even) td {
+  background-color: #f8fafc;
+}
+
+/* Glossary Cards */
+.glossary-item {
+  background: #f8fafc;
+  border: 1px solid #e2e8f0;
+  border-radius: 8px;
+  padding: 10px 14px;
+  margin-bottom: 8px;
+  page-break-inside: avoid;
+}
+
+.glossary-term {
+  font-weight: 800;
+  color: #1e3a8a;
+  font-size: 10.5pt;
+  display: flex;
+  justify-content: space-between;
+}
+
+.glossary-en {
+  font-family: Consolas, monospace;
+  direction: ltr;
+  color: #64748b;
+  font-size: 9.5pt;
+  font-weight: normal;
+}
+
+.glossary-desc {
+  font-size: 10pt;
+  color: #334155;
+  margin-top: 4px;
+}
+
+.glossary-analogy {
+  font-size: 9.5pt;
+  color: #0369a1;
+  background: #e0f2fe;
+  padding: 3px 8px;
+  border-radius: 4px;
+  margin-top: 5px;
+  display: inline-block;
+}
+
+/* Code & Pre */
+pre.prompt-box {
+  background: #1e1e2e;
+  color: #f8fafc;
+  border-radius: 8px;
+  padding: 12px 14px;
+  font-family: 'Vazirmatn', Consolas, monospace;
+  font-size: 10pt;
+  line-height: 1.6;
+  direction: rtl;
+  text-align: right;
+  white-space: pre-wrap;
+  margin: 8px 0;
+  border-right: 4px solid #a855f7;
+}
+
+pre.code-box {
+  background: #0f172a;
+  color: #38bdf8;
+  border-radius: 8px;
+  padding: 12px 14px;
+  font-family: Consolas, 'Courier New', monospace;
+  font-size: 9.5pt;
+  line-height: 1.5;
+  direction: ltr;
+  text-align: left;
+  white-space: pre-wrap;
+  margin: 8px 0;
+  border-left: 4px solid #38bdf8;
+}
+
+code.inline-code {
+  font-family: Consolas, monospace;
+  direction: ltr;
+  display: inline-block;
+  background: #f1f5f9;
+  color: #0f172a;
+  padding: 1px 5px;
+  border-radius: 4px;
+  font-size: 9.5pt;
+  border: 1px solid #e2e8f0;
+}
+
+/* Checklist */
+.checklist {
+  list-style: none;
+  padding: 0;
+  margin: 8px 0;
+}
+
+.checklist li {
+  padding: 6px 22px 6px 0;
+  position: relative;
+  font-size: 10.5pt;
+  color: #334155;
+  border-bottom: 1px dashed #e2e8f0;
+}
+
+.checklist li::before {
+  content: "✔";
+  position: absolute;
+  right: 0;
+  color: #10b981;
+  font-weight: 900;
+  font-size: 11pt;
+}
+
+/* Step Cards */
+.step-card {
+  border: 1px solid #e2e8f0;
+  border-radius: 10px;
+  padding: 12px 16px;
+  margin-bottom: 12px;
+  position: relative;
+  page-break-inside: avoid;
+  background: #ffffff;
+}
+
+.step-badge {
+  position: absolute;
+  top: -10px;
+  right: 14px;
+  background: #2563eb;
+  color: #ffffff;
+  font-size: 8.5pt;
+  font-weight: 800;
+  padding: 2px 10px;
+  border-radius: 9999px;
+}
+
+/* ASCII / Diagram box */
+.diagram-box {
+  background: #f8fafc;
+  border: 1px dashed #cbd5e1;
+  border-radius: 8px;
+  padding: 10px 14px;
+  font-family: Consolas, monospace;
+  font-size: 9pt;
+  direction: ltr;
+  text-align: center;
+  color: #1e293b;
+  margin: 10px 0;
+}
+
+.section-unit { display: flow-root; break-inside: avoid; }
+.section-unit > :first-child { margin-top: 0; }
+
+/* The same palette, with visible PDF-safe navigation and explicit return links. */
+.section-nav { font-size: 8.5pt; line-height: 1.8; color: #64748b; margin: -3px 0 9px; }
+.section-nav a { color: #1e40af; }
+.teaching-links { border: 1px solid #bfdbfe; border-right: 4px solid #2563eb; background: #eff6ff; border-radius: 8px; padding: 8px 12px; margin-top: 10px; font-size: 9pt; line-height: 1.9; }
+.teaching-links a { color: #1e40af; font-weight: 700; }
+.navigation-shortcuts { padding: 8px 12px; border-radius: 8px; background: #f1f5f9; margin-bottom: 12px; line-height: 2; }
+.navigation-table a { font-weight: 700; }
+[id] { scroll-margin-top: 18px; }
+
+/* Classroom action hierarchy, with the established blue/amber palette. */
+.stage-time {background:#172554;color:white;border-radius:9px;padding:9px 13px;font-weight:700;margin:10px 0 14px}
+.copy-prompt {font:inherit;background:#2563eb;color:white;border:0;border-radius:8px;padding:7px 14px;cursor:pointer;margin-bottom:8px}
+.checklist input {accent-color:#2563eb;margin-left:8px}
+@media print {.copy-prompt,.checklist input{display:none}}
+.checklist li::before {content:"□";color:#2563eb}
+@media screen {body{background:#eaf0f8}.doc-page{background:white;width:210mm;height:auto;min-height:270mm;max-height:none;margin:20px auto;padding:12mm;box-shadow:0 8px 35px #16336918;border-radius:12px}.section-nav{position:relative} .prompt-box{cursor:text} }
+@media screen and (max-width:820px) {.doc-page{width:100%;padding:18px;margin:8px 0;border-radius:8px;min-height:0}table{font-size:9pt}}
+@media screen {.doc-page{display:block;min-height:0}.page-content{min-height:auto}.page-footer{margin-top:25px}.page-header,.badge-row{flex-wrap:wrap;gap:8px}.page-content p{overflow-wrap:anywhere}.checklist li:has(input)::before{content:none}}
+
+/* Teacher readability refresh: same palette, fonts and cards. */
+bdi[dir=ltr]{unicode-bidi:isolate;direction:ltr}.action-list{margin:4px 0;padding-right:20px}.action-list li{margin:5px 0;line-height:1.85}.legacy-anchor{display:block;height:0}.page-content p{line-height:1.8}.section-nav a:focus-visible,.teaching-links a:focus-visible,.copy-prompt:focus-visible{outline:3px solid #f59e0b;outline-offset:3px}.timeline-table th{vertical-align:top}.stage-time{line-height:1.8}.table-wrap{overflow-x:auto}
+@media screen and (max-width:820px){.hero-banner h1{font-size:18pt}.hero-banner .badge-row{flex-wrap:wrap}.page-header{gap:10px;flex-wrap:wrap}.timeline-table{font-size:9pt}.timeline-table td,.timeline-table th{padding:7px}.section-nav,.teaching-links{line-height:2}}
+
+/* Short classroom edition: existing palette and type, fewer boxes. */
+body[data-edition="simple"] .hero-banner{margin:8px 0 18px;padding:18px 22px}
+body[data-edition="simple"] .hero-banner h1{font-size:21pt;line-height:1.6}
+.today-story{font-size:11.5pt;line-height:1.9;margin:15px 0}
+.simple-activity{display:flow-root;margin:8px 0 18px}
+.simple-activity .sub-title{margin:8px 0 5px}
+.simple-activity p{margin:6px 0;line-height:1.8}
+.simple-activity .callout{margin:8px 0;padding:10px 13px}
+.simple-activity .prompt-box{margin:4px 0 0;padding:10px 13px;font-size:10pt;line-height:1.8}
+.short-check{background:#f0faf5;border-right:3px solid #16a34a;border-radius:6px;padding:7px 11px;font-size:9.5pt}
+.simple-ending{border-top:1px solid #dce6f1;padding-top:12px;margin-top:16px;font-size:9.5pt;line-height:1.8}
+.optional-links{font-size:9pt;color:#64748b}
+
+.simple-activity .simple-help{font-size:9.5pt;color:#475569;margin-top:10px}

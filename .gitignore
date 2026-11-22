@@ -1,0 +1,12 @@
+.env
+.env.*
+node_modules/
+data/
+state/
+logs/
+dist/
+_Archive/
+*.sqlite*
+*.db
+*.log
+*.zip
