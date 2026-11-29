@@ -527,8 +527,8 @@
     "019845179084aa8ed4": {
       "action": "pair",
       "original": "حداکثر ۱۰ تلاش هر حساب، ۵۰ پروژه و ۰٫۰۵ دلار رزرو روزانه در همان DB، نه شمارنده مرورگر. پیش از تماس سهم رزرو شود؛ هم‌زمانی محدود. کارت پیشنهاد با استفاده/کنارگذاشتن؛ استفاده فقط نام فرم را تغییر دهد و ثبت جدا بماند. خطا متن را حفظ و ثبت دستی را فعال نگه دارد.",
-      "fa": "برای پیشنهاد نام سه سقف بگذار. ۱۰ تلاش برای هر حساب، ۵۰ تلاش برای کل پروژه و ۰٫۰۵ دلار بودجه در روز. مصرف را روی سرور طوری ذخیره کن که با اجرای دوباره صفر نشود. با رسیدن به سقف، پیشنهاد را متوقف کن و ثبت دستی را فعال نگه دار.",
-      "en": "Set three limits for name suggestions: 10 attempts per account, 50 for the project, and a daily budget of $0.05. Store usage on the server so it survives a restart. Stop suggestions at the limit and keep manual submission available."
+      "fa": "برای پیشنهاد نام سه سقف بگذار. ۱۰ تلاش برای هر حساب، ۵۰ تلاش برای کل پروژه و ۰٫۰۵ دلار بودجه در روز. مصرف را روی سرور طوری ذخیره کن که با اجرای دوباره صفر نشود. با رسیدن به سقف، پیشنهاد را متوقف کن و ثبت دستی را فعال نگه دار. تعداد سهم باقی‌ماندهٔ حساب فعال را هم از وضعیت سرور در رابط نشان بده.",
+      "en": "Set three limits for name suggestions: 10 attempts per account, 50 for the project, and a daily budget of $0.05. Store usage on the server so it survives a restart. Stop suggestions at the limit and keep manual submission available. Also display the active account's remaining quota from the server status in the UI."
     },
     "cd7b6740a24d402a8f": {
       "action": "pair",
