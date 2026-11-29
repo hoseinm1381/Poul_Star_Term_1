@@ -1,0 +1,22 @@
+{
+  "pages": 477,
+  "contactSheets": 36,
+  "allViewed": true,
+  "detailedPages": [
+    "s07-11",
+    "s07-12",
+    "s07-20",
+    "s07-21",
+    "s08-13",
+    "s12-21"
+  ],
+  "beforeScreenshots": [
+    "before-1.png",
+    "before-6.png",
+    "before-11.png",
+    "before-12.png"
+  ],
+  "designIdentityPreserved": true,
+  "footerCollisionReproducedBefore": true,
+  "printBoundsAfterPassed": true
+}

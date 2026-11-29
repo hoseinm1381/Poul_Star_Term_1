@@ -1,0 +1,1703 @@
+[
+  {
+    "file": "START_HERE.html",
+    "width": 1250,
+    "font": true,
+    "overflow": false,
+    "broken": [],
+    "errors": [],
+    "failedRequests": []
+  },
+  {
+    "file": "TEACHER_FORMS.html",
+    "width": 1250,
+    "font": true,
+    "overflow": false,
+    "broken": [],
+    "errors": [],
+    "failedRequests": []
+  },
+  {
+    "file": "TEACHER_ACCEPTANCE.html",
+    "width": 1250,
+    "font": true,
+    "overflow": false,
+    "broken": [],
+    "errors": [],
+    "failedRequests": []
+  },
+  {
+    "file": "sources/Poulstar_T1_Session_01_First_App_Teacher_Guide.html",
+    "width": 1250,
+    "font": true,
+    "overflow": false,
+    "broken": [],
+    "errors": [],
+    "failedRequests": []
+  },
+  {
+    "file": "sources/Poulstar_T1_Session_02_Status_Tracking_Teacher_Guide.html",
+    "width": 1250,
+    "font": true,
+    "overflow": false,
+    "broken": [],
+    "errors": [],
+    "failedRequests": []
+  },
+  {
+    "file": "sources/Poulstar_T1_Session_03_Edit_And_Safety_Teacher_Guide.html",
+    "width": 1250,
+    "font": true,
+    "overflow": false,
+    "broken": [],
+    "errors": [],
+    "failedRequests": []
+  },
+  {
+    "file": "sources/Poulstar_T1_Session_04_MultiPage_UX_Teacher_Guide.html",
+    "width": 1250,
+    "font": true,
+    "overflow": false,
+    "broken": [],
+    "errors": [],
+    "failedRequests": []
+  },
+  {
+    "file": "sources/Poulstar_T1_Session_05_React_Migration_Teacher_Guide.html",
+    "width": 1250,
+    "font": true,
+    "overflow": false,
+    "broken": [],
+    "errors": [],
+    "failedRequests": []
+  },
+  {
+    "file": "sources/Poulstar_T1_Session_06_Local_API_Database_Teacher_Guide.html",
+    "width": 1250,
+    "font": true,
+    "overflow": false,
+    "broken": [],
+    "errors": [],
+    "failedRequests": []
+  },
+  {
+    "file": "sources/Poulstar_T1_Session_07_User_Accounts_Teacher_Guide.html",
+    "width": 1250,
+    "font": true,
+    "overflow": false,
+    "broken": [],
+    "errors": [],
+    "failedRequests": []
+  },
+  {
+    "file": "sources/Poulstar_T1_Session_08_AI_Integration_Teacher_Guide.html",
+    "width": 1250,
+    "font": true,
+    "overflow": false,
+    "broken": [],
+    "errors": [],
+    "failedRequests": []
+  },
+  {
+    "file": "sources/Poulstar_T1_Session_09_Reliability_Debugging_Teacher_Guide.html",
+    "width": 1250,
+    "font": true,
+    "overflow": false,
+    "broken": [],
+    "errors": [],
+    "failedRequests": []
+  },
+  {
+    "file": "sources/Poulstar_T1_Session_10_User_Testing_Feedback_Teacher_Guide.html",
+    "width": 1250,
+    "font": true,
+    "overflow": false,
+    "broken": [],
+    "errors": [],
+    "failedRequests": []
+  },
+  {
+    "file": "sources/Poulstar_T1_Session_11_Cloud_Deployment_Teacher_Guide.html",
+    "width": 1250,
+    "font": true,
+    "overflow": false,
+    "broken": [],
+    "errors": [],
+    "failedRequests": []
+  },
+  {
+    "file": "sources/Poulstar_T1_Session_12_Term_Finale_Presentation_Teacher_Guide.html",
+    "width": 1250,
+    "font": true,
+    "overflow": false,
+    "broken": [],
+    "errors": [],
+    "failedRequests": []
+  },
+  {
+    "file": "sources/companion_pages/01_exercises.html",
+    "width": 1250,
+    "font": true,
+    "overflow": false,
+    "broken": [],
+    "errors": [],
+    "failedRequests": []
+  },
+  {
+    "file": "sources/companion_pages/01_summary.html",
+    "width": 1250,
+    "font": true,
+    "overflow": false,
+    "broken": [],
+    "errors": [],
+    "failedRequests": []
+  },
+  {
+    "file": "sources/companion_pages/01_teacher.html",
+    "width": 1250,
+    "font": true,
+    "overflow": false,
+    "broken": [],
+    "errors": [],
+    "failedRequests": []
+  },
+  {
+    "file": "sources/companion_pages/02_exercises.html",
+    "width": 1250,
+    "font": true,
+    "overflow": false,
+    "broken": [],
+    "errors": [],
+    "failedRequests": []
+  },
+  {
+    "file": "sources/companion_pages/02_summary.html",
+    "width": 1250,
+    "font": true,
+    "overflow": false,
+    "broken": [],
+    "errors": [],
+    "failedRequests": []
+  },
+  {
+    "file": "sources/companion_pages/02_teacher.html",
+    "width": 1250,
+    "font": true,
+    "overflow": false,
+    "broken": [],
+    "errors": [],
+    "failedRequests": []
+  },
+  {
+    "file": "sources/companion_pages/03_exercises.html",
+    "width": 1250,
+    "font": true,
+    "overflow": false,
+    "broken": [],
+    "errors": [],
+    "failedRequests": []
+  },
+  {
+    "file": "sources/companion_pages/03_summary.html",
+    "width": 1250,
+    "font": true,
+    "overflow": false,
+    "broken": [],
+    "errors": [],
+    "failedRequests": []
+  },
+  {
+    "file": "sources/companion_pages/03_teacher.html",
+    "width": 1250,
+    "font": true,
+    "overflow": false,
+    "broken": [],
+    "errors": [],
+    "failedRequests": []
+  },
+  {
+    "file": "sources/companion_pages/04_exercises.html",
+    "width": 1250,
+    "font": true,
+    "overflow": false,
+    "broken": [],
+    "errors": [],
+    "failedRequests": []
+  },
+  {
+    "file": "sources/companion_pages/04_summary.html",
+    "width": 1250,
+    "font": true,
+    "overflow": false,
+    "broken": [],
+    "errors": [],
+    "failedRequests": []
+  },
+  {
+    "file": "sources/companion_pages/04_teacher.html",
+    "width": 1250,
+    "font": true,
+    "overflow": false,
+    "broken": [],
+    "errors": [],
+    "failedRequests": []
+  },
+  {
+    "file": "sources/companion_pages/05_exercises.html",
+    "width": 1250,
+    "font": true,
+    "overflow": false,
+    "broken": [],
+    "errors": [],
+    "failedRequests": []
+  },
+  {
+    "file": "sources/companion_pages/05_summary.html",
+    "width": 1250,
+    "font": true,
+    "overflow": false,
+    "broken": [],
+    "errors": [],
+    "failedRequests": []
+  },
+  {
+    "file": "sources/companion_pages/05_teacher.html",
+    "width": 1250,
+    "font": true,
+    "overflow": false,
+    "broken": [],
+    "errors": [],
+    "failedRequests": []
+  },
+  {
+    "file": "sources/companion_pages/06_exercises.html",
+    "width": 1250,
+    "font": true,
+    "overflow": false,
+    "broken": [],
+    "errors": [],
+    "failedRequests": []
+  },
+  {
+    "file": "sources/companion_pages/06_summary.html",
+    "width": 1250,
+    "font": true,
+    "overflow": false,
+    "broken": [],
+    "errors": [],
+    "failedRequests": []
+  },
+  {
+    "file": "sources/companion_pages/06_teacher.html",
+    "width": 1250,
+    "font": true,
+    "overflow": false,
+    "broken": [],
+    "errors": [],
+    "failedRequests": []
+  },
+  {
+    "file": "sources/companion_pages/07_exercises.html",
+    "width": 1250,
+    "font": true,
+    "overflow": false,
+    "broken": [],
+    "errors": [],
+    "failedRequests": []
+  },
+  {
+    "file": "sources/companion_pages/07_summary.html",
+    "width": 1250,
+    "font": true,
+    "overflow": false,
+    "broken": [],
+    "errors": [],
+    "failedRequests": []
+  },
+  {
+    "file": "sources/companion_pages/07_teacher.html",
+    "width": 1250,
+    "font": true,
+    "overflow": false,
+    "broken": [],
+    "errors": [],
+    "failedRequests": []
+  },
+  {
+    "file": "sources/companion_pages/08_exercises.html",
+    "width": 1250,
+    "font": true,
+    "overflow": false,
+    "broken": [],
+    "errors": [],
+    "failedRequests": []
+  },
+  {
+    "file": "sources/companion_pages/08_summary.html",
+    "width": 1250,
+    "font": true,
+    "overflow": false,
+    "broken": [],
+    "errors": [],
+    "failedRequests": []
+  },
+  {
+    "file": "sources/companion_pages/08_teacher.html",
+    "width": 1250,
+    "font": true,
+    "overflow": false,
+    "broken": [],
+    "errors": [],
+    "failedRequests": []
+  },
+  {
+    "file": "sources/companion_pages/09_exercises.html",
+    "width": 1250,
+    "font": true,
+    "overflow": false,
+    "broken": [],
+    "errors": [],
+    "failedRequests": []
+  },
+  {
+    "file": "sources/companion_pages/09_summary.html",
+    "width": 1250,
+    "font": true,
+    "overflow": false,
+    "broken": [],
+    "errors": [],
+    "failedRequests": []
+  },
+  {
+    "file": "sources/companion_pages/09_teacher.html",
+    "width": 1250,
+    "font": true,
+    "overflow": false,
+    "broken": [],
+    "errors": [],
+    "failedRequests": []
+  },
+  {
+    "file": "sources/companion_pages/10_exercises.html",
+    "width": 1250,
+    "font": true,
+    "overflow": false,
+    "broken": [],
+    "errors": [],
+    "failedRequests": []
+  },
+  {
+    "file": "sources/companion_pages/10_summary.html",
+    "width": 1250,
+    "font": true,
+    "overflow": false,
+    "broken": [],
+    "errors": [],
+    "failedRequests": []
+  },
+  {
+    "file": "sources/companion_pages/10_teacher.html",
+    "width": 1250,
+    "font": true,
+    "overflow": false,
+    "broken": [],
+    "errors": [],
+    "failedRequests": []
+  },
+  {
+    "file": "sources/companion_pages/11_exercises.html",
+    "width": 1250,
+    "font": true,
+    "overflow": false,
+    "broken": [],
+    "errors": [],
+    "failedRequests": []
+  },
+  {
+    "file": "sources/companion_pages/11_summary.html",
+    "width": 1250,
+    "font": true,
+    "overflow": false,
+    "broken": [],
+    "errors": [],
+    "failedRequests": []
+  },
+  {
+    "file": "sources/companion_pages/11_teacher.html",
+    "width": 1250,
+    "font": true,
+    "overflow": false,
+    "broken": [],
+    "errors": [],
+    "failedRequests": []
+  },
+  {
+    "file": "sources/companion_pages/12_exercises.html",
+    "width": 1250,
+    "font": true,
+    "overflow": false,
+    "broken": [],
+    "errors": [],
+    "failedRequests": []
+  },
+  {
+    "file": "sources/companion_pages/12_summary.html",
+    "width": 1250,
+    "font": true,
+    "overflow": false,
+    "broken": [],
+    "errors": [],
+    "failedRequests": []
+  },
+  {
+    "file": "sources/companion_pages/12_teacher.html",
+    "width": 1250,
+    "font": true,
+    "overflow": false,
+    "broken": [],
+    "errors": [],
+    "failedRequests": []
+  },
+  {
+    "file": "companions/session_01/OUTPUT_START.html",
+    "width": 1250,
+    "font": true,
+    "overflow": false,
+    "broken": [],
+    "errors": [],
+    "failedRequests": []
+  },
+  {
+    "file": "companions/session_02/OUTPUT_START.html",
+    "width": 1250,
+    "font": true,
+    "overflow": false,
+    "broken": [],
+    "errors": [],
+    "failedRequests": []
+  },
+  {
+    "file": "companions/session_03/OUTPUT_START.html",
+    "width": 1250,
+    "font": true,
+    "overflow": false,
+    "broken": [],
+    "errors": [],
+    "failedRequests": []
+  },
+  {
+    "file": "companions/session_04/OUTPUT_START.html",
+    "width": 1250,
+    "font": true,
+    "overflow": false,
+    "broken": [],
+    "errors": [],
+    "failedRequests": []
+  },
+  {
+    "file": "companions/session_05/OUTPUT_START.html",
+    "width": 1250,
+    "font": true,
+    "overflow": false,
+    "broken": [],
+    "errors": [],
+    "failedRequests": []
+  },
+  {
+    "file": "companions/session_06/OUTPUT_START.html",
+    "width": 1250,
+    "font": true,
+    "overflow": false,
+    "broken": [],
+    "errors": [],
+    "failedRequests": []
+  },
+  {
+    "file": "companions/session_07/OUTPUT_START.html",
+    "width": 1250,
+    "font": true,
+    "overflow": false,
+    "broken": [],
+    "errors": [],
+    "failedRequests": []
+  },
+  {
+    "file": "companions/session_08/OUTPUT_START.html",
+    "width": 1250,
+    "font": true,
+    "overflow": false,
+    "broken": [],
+    "errors": [],
+    "failedRequests": []
+  },
+  {
+    "file": "companions/session_09/OUTPUT_START.html",
+    "width": 1250,
+    "font": true,
+    "overflow": false,
+    "broken": [],
+    "errors": [],
+    "failedRequests": []
+  },
+  {
+    "file": "companions/session_10/OUTPUT_START.html",
+    "width": 1250,
+    "font": true,
+    "overflow": false,
+    "broken": [],
+    "errors": [],
+    "failedRequests": []
+  },
+  {
+    "file": "companions/session_11/OUTPUT_START.html",
+    "width": 1250,
+    "font": true,
+    "overflow": false,
+    "broken": [],
+    "errors": [],
+    "failedRequests": []
+  },
+  {
+    "file": "companions/session_12/OUTPUT_START.html",
+    "width": 1250,
+    "font": true,
+    "overflow": false,
+    "broken": [],
+    "errors": [],
+    "failedRequests": []
+  },
+  {
+    "file": "START_HERE.html",
+    "width": 395,
+    "font": true,
+    "overflow": false,
+    "broken": [],
+    "errors": [],
+    "failedRequests": []
+  },
+  {
+    "file": "TEACHER_FORMS.html",
+    "width": 395,
+    "font": true,
+    "overflow": false,
+    "broken": [],
+    "errors": [],
+    "failedRequests": []
+  },
+  {
+    "file": "TEACHER_ACCEPTANCE.html",
+    "width": 395,
+    "font": true,
+    "overflow": false,
+    "broken": [],
+    "errors": [],
+    "failedRequests": []
+  },
+  {
+    "file": "sources/Poulstar_T1_Session_01_First_App_Teacher_Guide.html",
+    "width": 395,
+    "font": true,
+    "overflow": false,
+    "broken": [],
+    "errors": [],
+    "failedRequests": []
+  },
+  {
+    "file": "sources/Poulstar_T1_Session_02_Status_Tracking_Teacher_Guide.html",
+    "width": 395,
+    "font": true,
+    "overflow": false,
+    "broken": [],
+    "errors": [],
+    "failedRequests": []
+  },
+  {
+    "file": "sources/Poulstar_T1_Session_03_Edit_And_Safety_Teacher_Guide.html",
+    "width": 395,
+    "font": true,
+    "overflow": false,
+    "broken": [],
+    "errors": [],
+    "failedRequests": []
+  },
+  {
+    "file": "sources/Poulstar_T1_Session_04_MultiPage_UX_Teacher_Guide.html",
+    "width": 395,
+    "font": true,
+    "overflow": false,
+    "broken": [],
+    "errors": [],
+    "failedRequests": []
+  },
+  {
+    "file": "sources/Poulstar_T1_Session_05_React_Migration_Teacher_Guide.html",
+    "width": 395,
+    "font": true,
+    "overflow": false,
+    "broken": [],
+    "errors": [],
+    "failedRequests": []
+  },
+  {
+    "file": "sources/Poulstar_T1_Session_06_Local_API_Database_Teacher_Guide.html",
+    "width": 395,
+    "font": true,
+    "overflow": false,
+    "broken": [],
+    "errors": [],
+    "failedRequests": []
+  },
+  {
+    "file": "sources/Poulstar_T1_Session_07_User_Accounts_Teacher_Guide.html",
+    "width": 395,
+    "font": true,
+    "overflow": false,
+    "broken": [],
+    "errors": [],
+    "failedRequests": []
+  },
+  {
+    "file": "sources/Poulstar_T1_Session_08_AI_Integration_Teacher_Guide.html",
+    "width": 395,
+    "font": true,
+    "overflow": false,
+    "broken": [],
+    "errors": [],
+    "failedRequests": []
+  },
+  {
+    "file": "sources/Poulstar_T1_Session_09_Reliability_Debugging_Teacher_Guide.html",
+    "width": 395,
+    "font": true,
+    "overflow": false,
+    "broken": [],
+    "errors": [],
+    "failedRequests": []
+  },
+  {
+    "file": "sources/Poulstar_T1_Session_10_User_Testing_Feedback_Teacher_Guide.html",
+    "width": 395,
+    "font": true,
+    "overflow": false,
+    "broken": [],
+    "errors": [],
+    "failedRequests": []
+  },
+  {
+    "file": "sources/Poulstar_T1_Session_11_Cloud_Deployment_Teacher_Guide.html",
+    "width": 395,
+    "font": true,
+    "overflow": false,
+    "broken": [],
+    "errors": [],
+    "failedRequests": []
+  },
+  {
+    "file": "sources/Poulstar_T1_Session_12_Term_Finale_Presentation_Teacher_Guide.html",
+    "width": 395,
+    "font": true,
+    "overflow": false,
+    "broken": [],
+    "errors": [],
+    "failedRequests": []
+  },
+  {
+    "file": "sources/companion_pages/01_exercises.html",
+    "width": 395,
+    "font": true,
+    "overflow": false,
+    "broken": [],
+    "errors": [],
+    "failedRequests": []
+  },
+  {
+    "file": "sources/companion_pages/01_summary.html",
+    "width": 395,
+    "font": true,
+    "overflow": false,
+    "broken": [],
+    "errors": [],
+    "failedRequests": []
+  },
+  {
+    "file": "sources/companion_pages/01_teacher.html",
+    "width": 395,
+    "font": true,
+    "overflow": false,
+    "broken": [],
+    "errors": [],
+    "failedRequests": []
+  },
+  {
+    "file": "sources/companion_pages/02_exercises.html",
+    "width": 395,
+    "font": true,
+    "overflow": false,
+    "broken": [],
+    "errors": [],
+    "failedRequests": []
+  },
+  {
+    "file": "sources/companion_pages/02_summary.html",
+    "width": 395,
+    "font": true,
+    "overflow": false,
+    "broken": [],
+    "errors": [],
+    "failedRequests": []
+  },
+  {
+    "file": "sources/companion_pages/02_teacher.html",
+    "width": 395,
+    "font": true,
+    "overflow": false,
+    "broken": [],
+    "errors": [],
+    "failedRequests": []
+  },
+  {
+    "file": "sources/companion_pages/03_exercises.html",
+    "width": 395,
+    "font": true,
+    "overflow": false,
+    "broken": [],
+    "errors": [],
+    "failedRequests": []
+  },
+  {
+    "file": "sources/companion_pages/03_summary.html",
+    "width": 395,
+    "font": true,
+    "overflow": false,
+    "broken": [],
+    "errors": [],
+    "failedRequests": []
+  },
+  {
+    "file": "sources/companion_pages/03_teacher.html",
+    "width": 395,
+    "font": true,
+    "overflow": false,
+    "broken": [],
+    "errors": [],
+    "failedRequests": []
+  },
+  {
+    "file": "sources/companion_pages/04_exercises.html",
+    "width": 395,
+    "font": true,
+    "overflow": false,
+    "broken": [],
+    "errors": [],
+    "failedRequests": []
+  },
+  {
+    "file": "sources/companion_pages/04_summary.html",
+    "width": 395,
+    "font": true,
+    "overflow": false,
+    "broken": [],
+    "errors": [],
+    "failedRequests": []
+  },
+  {
+    "file": "sources/companion_pages/04_teacher.html",
+    "width": 395,
+    "font": true,
+    "overflow": false,
+    "broken": [],
+    "errors": [],
+    "failedRequests": []
+  },
+  {
+    "file": "sources/companion_pages/05_exercises.html",
+    "width": 395,
+    "font": true,
+    "overflow": false,
+    "broken": [],
+    "errors": [],
+    "failedRequests": []
+  },
+  {
+    "file": "sources/companion_pages/05_summary.html",
+    "width": 395,
+    "font": true,
+    "overflow": false,
+    "broken": [],
+    "errors": [],
+    "failedRequests": []
+  },
+  {
+    "file": "sources/companion_pages/05_teacher.html",
+    "width": 395,
+    "font": true,
+    "overflow": false,
+    "broken": [],
+    "errors": [],
+    "failedRequests": []
+  },
+  {
+    "file": "sources/companion_pages/06_exercises.html",
+    "width": 395,
+    "font": true,
+    "overflow": false,
+    "broken": [],
+    "errors": [],
+    "failedRequests": []
+  },
+  {
+    "file": "sources/companion_pages/06_summary.html",
+    "width": 395,
+    "font": true,
+    "overflow": false,
+    "broken": [],
+    "errors": [],
+    "failedRequests": []
+  },
+  {
+    "file": "sources/companion_pages/06_teacher.html",
+    "width": 395,
+    "font": true,
+    "overflow": false,
+    "broken": [],
+    "errors": [],
+    "failedRequests": []
+  },
+  {
+    "file": "sources/companion_pages/07_exercises.html",
+    "width": 395,
+    "font": true,
+    "overflow": false,
+    "broken": [],
+    "errors": [],
+    "failedRequests": []
+  },
+  {
+    "file": "sources/companion_pages/07_summary.html",
+    "width": 395,
+    "font": true,
+    "overflow": false,
+    "broken": [],
+    "errors": [],
+    "failedRequests": []
+  },
+  {
+    "file": "sources/companion_pages/07_teacher.html",
+    "width": 395,
+    "font": true,
+    "overflow": false,
+    "broken": [],
+    "errors": [],
+    "failedRequests": []
+  },
+  {
+    "file": "sources/companion_pages/08_exercises.html",
+    "width": 395,
+    "font": true,
+    "overflow": false,
+    "broken": [],
+    "errors": [],
+    "failedRequests": []
+  },
+  {
+    "file": "sources/companion_pages/08_summary.html",
+    "width": 395,
+    "font": true,
+    "overflow": false,
+    "broken": [],
+    "errors": [],
+    "failedRequests": []
+  },
+  {
+    "file": "sources/companion_pages/08_teacher.html",
+    "width": 395,
+    "font": true,
+    "overflow": false,
+    "broken": [],
+    "errors": [],
+    "failedRequests": []
+  },
+  {
+    "file": "sources/companion_pages/09_exercises.html",
+    "width": 395,
+    "font": true,
+    "overflow": false,
+    "broken": [],
+    "errors": [],
+    "failedRequests": []
+  },
+  {
+    "file": "sources/companion_pages/09_summary.html",
+    "width": 395,
+    "font": true,
+    "overflow": false,
+    "broken": [],
+    "errors": [],
+    "failedRequests": []
+  },
+  {
+    "file": "sources/companion_pages/09_teacher.html",
+    "width": 395,
+    "font": true,
+    "overflow": false,
+    "broken": [],
+    "errors": [],
+    "failedRequests": []
+  },
+  {
+    "file": "sources/companion_pages/10_exercises.html",
+    "width": 395,
+    "font": true,
+    "overflow": false,
+    "broken": [],
+    "errors": [],
+    "failedRequests": []
+  },
+  {
+    "file": "sources/companion_pages/10_summary.html",
+    "width": 395,
+    "font": true,
+    "overflow": false,
+    "broken": [],
+    "errors": [],
+    "failedRequests": []
+  },
+  {
+    "file": "sources/companion_pages/10_teacher.html",
+    "width": 395,
+    "font": true,
+    "overflow": false,
+    "broken": [],
+    "errors": [],
+    "failedRequests": []
+  },
+  {
+    "file": "sources/companion_pages/11_exercises.html",
+    "width": 395,
+    "font": true,
+    "overflow": false,
+    "broken": [],
+    "errors": [],
+    "failedRequests": []
+  },
+  {
+    "file": "sources/companion_pages/11_summary.html",
+    "width": 395,
+    "font": true,
+    "overflow": false,
+    "broken": [],
+    "errors": [],
+    "failedRequests": []
+  },
+  {
+    "file": "sources/companion_pages/11_teacher.html",
+    "width": 395,
+    "font": true,
+    "overflow": false,
+    "broken": [],
+    "errors": [],
+    "failedRequests": []
+  },
+  {
+    "file": "sources/companion_pages/12_exercises.html",
+    "width": 395,
+    "font": true,
+    "overflow": false,
+    "broken": [],
+    "errors": [],
+    "failedRequests": []
+  },
+  {
+    "file": "sources/companion_pages/12_summary.html",
+    "width": 395,
+    "font": true,
+    "overflow": false,
+    "broken": [],
+    "errors": [],
+    "failedRequests": []
+  },
+  {
+    "file": "sources/companion_pages/12_teacher.html",
+    "width": 395,
+    "font": true,
+    "overflow": false,
+    "broken": [],
+    "errors": [],
+    "failedRequests": []
+  },
+  {
+    "file": "companions/session_01/OUTPUT_START.html",
+    "width": 395,
+    "font": true,
+    "overflow": false,
+    "broken": [],
+    "errors": [],
+    "failedRequests": []
+  },
+  {
+    "file": "companions/session_02/OUTPUT_START.html",
+    "width": 395,
+    "font": true,
+    "overflow": false,
+    "broken": [],
+    "errors": [],
+    "failedRequests": []
+  },
+  {
+    "file": "companions/session_03/OUTPUT_START.html",
+    "width": 395,
+    "font": true,
+    "overflow": false,
+    "broken": [],
+    "errors": [],
+    "failedRequests": []
+  },
+  {
+    "file": "companions/session_04/OUTPUT_START.html",
+    "width": 395,
+    "font": true,
+    "overflow": false,
+    "broken": [],
+    "errors": [],
+    "failedRequests": []
+  },
+  {
+    "file": "companions/session_05/OUTPUT_START.html",
+    "width": 395,
+    "font": true,
+    "overflow": false,
+    "broken": [],
+    "errors": [],
+    "failedRequests": []
+  },
+  {
+    "file": "companions/session_06/OUTPUT_START.html",
+    "width": 395,
+    "font": true,
+    "overflow": false,
+    "broken": [],
+    "errors": [],
+    "failedRequests": []
+  },
+  {
+    "file": "companions/session_07/OUTPUT_START.html",
+    "width": 395,
+    "font": true,
+    "overflow": false,
+    "broken": [],
+    "errors": [],
+    "failedRequests": []
+  },
+  {
+    "file": "companions/session_08/OUTPUT_START.html",
+    "width": 395,
+    "font": true,
+    "overflow": false,
+    "broken": [],
+    "errors": [],
+    "failedRequests": []
+  },
+  {
+    "file": "companions/session_09/OUTPUT_START.html",
+    "width": 395,
+    "font": true,
+    "overflow": false,
+    "broken": [],
+    "errors": [],
+    "failedRequests": []
+  },
+  {
+    "file": "companions/session_10/OUTPUT_START.html",
+    "width": 395,
+    "font": true,
+    "overflow": false,
+    "broken": [],
+    "errors": [],
+    "failedRequests": []
+  },
+  {
+    "file": "companions/session_11/OUTPUT_START.html",
+    "width": 395,
+    "font": true,
+    "overflow": false,
+    "broken": [],
+    "errors": [],
+    "failedRequests": []
+  },
+  {
+    "file": "companions/session_12/OUTPUT_START.html",
+    "width": 395,
+    "font": true,
+    "overflow": false,
+    "broken": [],
+    "errors": [],
+    "failedRequests": []
+  },
+  {
+    "file": "START_HERE.html",
+    "width": 625,
+    "font": true,
+    "overflow": false,
+    "broken": [],
+    "errors": [],
+    "failedRequests": []
+  },
+  {
+    "file": "TEACHER_FORMS.html",
+    "width": 625,
+    "font": true,
+    "overflow": false,
+    "broken": [],
+    "errors": [],
+    "failedRequests": []
+  },
+  {
+    "file": "TEACHER_ACCEPTANCE.html",
+    "width": 625,
+    "font": true,
+    "overflow": false,
+    "broken": [],
+    "errors": [],
+    "failedRequests": []
+  },
+  {
+    "file": "sources/Poulstar_T1_Session_01_First_App_Teacher_Guide.html",
+    "width": 625,
+    "font": true,
+    "overflow": false,
+    "broken": [],
+    "errors": [],
+    "failedRequests": []
+  },
+  {
+    "file": "sources/Poulstar_T1_Session_02_Status_Tracking_Teacher_Guide.html",
+    "width": 625,
+    "font": true,
+    "overflow": false,
+    "broken": [],
+    "errors": [],
+    "failedRequests": []
+  },
+  {
+    "file": "sources/Poulstar_T1_Session_03_Edit_And_Safety_Teacher_Guide.html",
+    "width": 625,
+    "font": true,
+    "overflow": false,
+    "broken": [],
+    "errors": [],
+    "failedRequests": []
+  },
+  {
+    "file": "sources/Poulstar_T1_Session_04_MultiPage_UX_Teacher_Guide.html",
+    "width": 625,
+    "font": true,
+    "overflow": false,
+    "broken": [],
+    "errors": [],
+    "failedRequests": []
+  },
+  {
+    "file": "sources/Poulstar_T1_Session_05_React_Migration_Teacher_Guide.html",
+    "width": 625,
+    "font": true,
+    "overflow": false,
+    "broken": [],
+    "errors": [],
+    "failedRequests": []
+  },
+  {
+    "file": "sources/Poulstar_T1_Session_06_Local_API_Database_Teacher_Guide.html",
+    "width": 625,
+    "font": true,
+    "overflow": false,
+    "broken": [],
+    "errors": [],
+    "failedRequests": []
+  },
+  {
+    "file": "sources/Poulstar_T1_Session_07_User_Accounts_Teacher_Guide.html",
+    "width": 625,
+    "font": true,
+    "overflow": false,
+    "broken": [],
+    "errors": [],
+    "failedRequests": []
+  },
+  {
+    "file": "sources/Poulstar_T1_Session_08_AI_Integration_Teacher_Guide.html",
+    "width": 625,
+    "font": true,
+    "overflow": false,
+    "broken": [],
+    "errors": [],
+    "failedRequests": []
+  },
+  {
+    "file": "sources/Poulstar_T1_Session_09_Reliability_Debugging_Teacher_Guide.html",
+    "width": 625,
+    "font": true,
+    "overflow": false,
+    "broken": [],
+    "errors": [],
+    "failedRequests": []
+  },
+  {
+    "file": "sources/Poulstar_T1_Session_10_User_Testing_Feedback_Teacher_Guide.html",
+    "width": 625,
+    "font": true,
+    "overflow": false,
+    "broken": [],
+    "errors": [],
+    "failedRequests": []
+  },
+  {
+    "file": "sources/Poulstar_T1_Session_11_Cloud_Deployment_Teacher_Guide.html",
+    "width": 625,
+    "font": true,
+    "overflow": false,
+    "broken": [],
+    "errors": [],
+    "failedRequests": []
+  },
+  {
+    "file": "sources/Poulstar_T1_Session_12_Term_Finale_Presentation_Teacher_Guide.html",
+    "width": 625,
+    "font": true,
+    "overflow": false,
+    "broken": [],
+    "errors": [],
+    "failedRequests": []
+  },
+  {
+    "file": "sources/companion_pages/01_exercises.html",
+    "width": 625,
+    "font": true,
+    "overflow": false,
+    "broken": [],
+    "errors": [],
+    "failedRequests": []
+  },
+  {
+    "file": "sources/companion_pages/01_summary.html",
+    "width": 625,
+    "font": true,
+    "overflow": false,
+    "broken": [],
+    "errors": [],
+    "failedRequests": []
+  },
+  {
+    "file": "sources/companion_pages/01_teacher.html",
+    "width": 625,
+    "font": true,
+    "overflow": false,
+    "broken": [],
+    "errors": [],
+    "failedRequests": []
+  },
+  {
+    "file": "sources/companion_pages/02_exercises.html",
+    "width": 625,
+    "font": true,
+    "overflow": false,
+    "broken": [],
+    "errors": [],
+    "failedRequests": []
+  },
+  {
+    "file": "sources/companion_pages/02_summary.html",
+    "width": 625,
+    "font": true,
+    "overflow": false,
+    "broken": [],
+    "errors": [],
+    "failedRequests": []
+  },
+  {
+    "file": "sources/companion_pages/02_teacher.html",
+    "width": 625,
+    "font": true,
+    "overflow": false,
+    "broken": [],
+    "errors": [],
+    "failedRequests": []
+  },
+  {
+    "file": "sources/companion_pages/03_exercises.html",
+    "width": 625,
+    "font": true,
+    "overflow": false,
+    "broken": [],
+    "errors": [],
+    "failedRequests": []
+  },
+  {
+    "file": "sources/companion_pages/03_summary.html",
+    "width": 625,
+    "font": true,
+    "overflow": false,
+    "broken": [],
+    "errors": [],
+    "failedRequests": []
+  },
+  {
+    "file": "sources/companion_pages/03_teacher.html",
+    "width": 625,
+    "font": true,
+    "overflow": false,
+    "broken": [],
+    "errors": [],
+    "failedRequests": []
+  },
+  {
+    "file": "sources/companion_pages/04_exercises.html",
+    "width": 625,
+    "font": true,
+    "overflow": false,
+    "broken": [],
+    "errors": [],
+    "failedRequests": []
+  },
+  {
+    "file": "sources/companion_pages/04_summary.html",
+    "width": 625,
+    "font": true,
+    "overflow": false,
+    "broken": [],
+    "errors": [],
+    "failedRequests": []
+  },
+  {
+    "file": "sources/companion_pages/04_teacher.html",
+    "width": 625,
+    "font": true,
+    "overflow": false,
+    "broken": [],
+    "errors": [],
+    "failedRequests": []
+  },
+  {
+    "file": "sources/companion_pages/05_exercises.html",
+    "width": 625,
+    "font": true,
+    "overflow": false,
+    "broken": [],
+    "errors": [],
+    "failedRequests": []
+  },
+  {
+    "file": "sources/companion_pages/05_summary.html",
+    "width": 625,
+    "font": true,
+    "overflow": false,
+    "broken": [],
+    "errors": [],
+    "failedRequests": []
+  },
+  {
+    "file": "sources/companion_pages/05_teacher.html",
+    "width": 625,
+    "font": true,
+    "overflow": false,
+    "broken": [],
+    "errors": [],
+    "failedRequests": []
+  },
+  {
+    "file": "sources/companion_pages/06_exercises.html",
+    "width": 625,
+    "font": true,
+    "overflow": false,
+    "broken": [],
+    "errors": [],
+    "failedRequests": []
+  },
+  {
+    "file": "sources/companion_pages/06_summary.html",
+    "width": 625,
+    "font": true,
+    "overflow": false,
+    "broken": [],
+    "errors": [],
+    "failedRequests": []
+  },
+  {
+    "file": "sources/companion_pages/06_teacher.html",
+    "width": 625,
+    "font": true,
+    "overflow": false,
+    "broken": [],
+    "errors": [],
+    "failedRequests": []
+  },
+  {
+    "file": "sources/companion_pages/07_exercises.html",
+    "width": 625,
+    "font": true,
+    "overflow": false,
+    "broken": [],
+    "errors": [],
+    "failedRequests": []
+  },
+  {
+    "file": "sources/companion_pages/07_summary.html",
+    "width": 625,
+    "font": true,
+    "overflow": false,
+    "broken": [],
+    "errors": [],
+    "failedRequests": []
+  },
+  {
+    "file": "sources/companion_pages/07_teacher.html",
+    "width": 625,
+    "font": true,
+    "overflow": false,
+    "broken": [],
+    "errors": [],
+    "failedRequests": []
+  },
+  {
+    "file": "sources/companion_pages/08_exercises.html",
+    "width": 625,
+    "font": true,
+    "overflow": false,
+    "broken": [],
+    "errors": [],
+    "failedRequests": []
+  },
+  {
+    "file": "sources/companion_pages/08_summary.html",
+    "width": 625,
+    "font": true,
+    "overflow": false,
+    "broken": [],
+    "errors": [],
+    "failedRequests": []
+  },
+  {
+    "file": "sources/companion_pages/08_teacher.html",
+    "width": 625,
+    "font": true,
+    "overflow": false,
+    "broken": [],
+    "errors": [],
+    "failedRequests": []
+  },
+  {
+    "file": "sources/companion_pages/09_exercises.html",
+    "width": 625,
+    "font": true,
+    "overflow": false,
+    "broken": [],
+    "errors": [],
+    "failedRequests": []
+  },
+  {
+    "file": "sources/companion_pages/09_summary.html",
+    "width": 625,
+    "font": true,
+    "overflow": false,
+    "broken": [],
+    "errors": [],
+    "failedRequests": []
+  },
+  {
+    "file": "sources/companion_pages/09_teacher.html",
+    "width": 625,
+    "font": true,
+    "overflow": false,
+    "broken": [],
+    "errors": [],
+    "failedRequests": []
+  },
+  {
+    "file": "sources/companion_pages/10_exercises.html",
+    "width": 625,
+    "font": true,
+    "overflow": false,
+    "broken": [],
+    "errors": [],
+    "failedRequests": []
+  },
+  {
+    "file": "sources/companion_pages/10_summary.html",
+    "width": 625,
+    "font": true,
+    "overflow": false,
+    "broken": [],
+    "errors": [],
+    "failedRequests": []
+  },
+  {
+    "file": "sources/companion_pages/10_teacher.html",
+    "width": 625,
+    "font": true,
+    "overflow": false,
+    "broken": [],
+    "errors": [],
+    "failedRequests": []
+  },
+  {
+    "file": "sources/companion_pages/11_exercises.html",
+    "width": 625,
+    "font": true,
+    "overflow": false,
+    "broken": [],
+    "errors": [],
+    "failedRequests": []
+  },
+  {
+    "file": "sources/companion_pages/11_summary.html",
+    "width": 625,
+    "font": true,
+    "overflow": false,
+    "broken": [],
+    "errors": [],
+    "failedRequests": []
+  },
+  {
+    "file": "sources/companion_pages/11_teacher.html",
+    "width": 625,
+    "font": true,
+    "overflow": false,
+    "broken": [],
+    "errors": [],
+    "failedRequests": []
+  },
+  {
+    "file": "sources/companion_pages/12_exercises.html",
+    "width": 625,
+    "font": true,
+    "overflow": false,
+    "broken": [],
+    "errors": [],
+    "failedRequests": []
+  },
+  {
+    "file": "sources/companion_pages/12_summary.html",
+    "width": 625,
+    "font": true,
+    "overflow": false,
+    "broken": [],
+    "errors": [],
+    "failedRequests": []
+  },
+  {
+    "file": "sources/companion_pages/12_teacher.html",
+    "width": 625,
+    "font": true,
+    "overflow": false,
+    "broken": [],
+    "errors": [],
+    "failedRequests": []
+  },
+  {
+    "file": "companions/session_01/OUTPUT_START.html",
+    "width": 625,
+    "font": true,
+    "overflow": false,
+    "broken": [],
+    "errors": [],
+    "failedRequests": []
+  },
+  {
+    "file": "companions/session_02/OUTPUT_START.html",
+    "width": 625,
+    "font": true,
+    "overflow": false,
+    "broken": [],
+    "errors": [],
+    "failedRequests": []
+  },
+  {
+    "file": "companions/session_03/OUTPUT_START.html",
+    "width": 625,
+    "font": true,
+    "overflow": false,
+    "broken": [],
+    "errors": [],
+    "failedRequests": []
+  },
+  {
+    "file": "companions/session_04/OUTPUT_START.html",
+    "width": 625,
+    "font": true,
+    "overflow": false,
+    "broken": [],
+    "errors": [],
+    "failedRequests": []
+  },
+  {
+    "file": "companions/session_05/OUTPUT_START.html",
+    "width": 625,
+    "font": true,
+    "overflow": false,
+    "broken": [],
+    "errors": [],
+    "failedRequests": []
+  },
+  {
+    "file": "companions/session_06/OUTPUT_START.html",
+    "width": 625,
+    "font": true,
+    "overflow": false,
+    "broken": [],
+    "errors": [],
+    "failedRequests": []
+  },
+  {
+    "file": "companions/session_07/OUTPUT_START.html",
+    "width": 625,
+    "font": true,
+    "overflow": false,
+    "broken": [],
+    "errors": [],
+    "failedRequests": []
+  },
+  {
+    "file": "companions/session_08/OUTPUT_START.html",
+    "width": 625,
+    "font": true,
+    "overflow": false,
+    "broken": [],
+    "errors": [],
+    "failedRequests": []
+  },
+  {
+    "file": "companions/session_09/OUTPUT_START.html",
+    "width": 625,
+    "font": true,
+    "overflow": false,
+    "broken": [],
+    "errors": [],
+    "failedRequests": []
+  },
+  {
+    "file": "companions/session_10/OUTPUT_START.html",
+    "width": 625,
+    "font": true,
+    "overflow": false,
+    "broken": [],
+    "errors": [],
+    "failedRequests": []
+  },
+  {
+    "file": "companions/session_11/OUTPUT_START.html",
+    "width": 625,
+    "font": true,
+    "overflow": false,
+    "broken": [],
+    "errors": [],
+    "failedRequests": []
+  },
+  {
+    "file": "companions/session_12/OUTPUT_START.html",
+    "width": 625,
+    "font": true,
+    "overflow": false,
+    "broken": [],
+    "errors": [],
+    "failedRequests": []
+  }
+]

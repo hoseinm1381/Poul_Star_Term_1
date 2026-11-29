@@ -1,0 +1,660 @@
+{
+  "status": "PASS",
+  "sessions": [
+    {
+      "session": 1,
+      "scheduleUnchanged": true,
+      "goalsAndCriteriaUnchanged": true,
+      "shortOverviewAndPromptsRendered": true,
+      "coreChecksOutsidePrompts": 5,
+      "handoffAndExpectedAnswerVisible": true,
+      "activities": 6,
+      "prompts": 3
+    },
+    {
+      "session": 2,
+      "scheduleUnchanged": true,
+      "goalsAndCriteriaUnchanged": true,
+      "shortOverviewAndPromptsRendered": true,
+      "coreChecksOutsidePrompts": 5,
+      "handoffAndExpectedAnswerVisible": true,
+      "activities": 4,
+      "prompts": 3
+    },
+    {
+      "session": 3,
+      "scheduleUnchanged": true,
+      "goalsAndCriteriaUnchanged": true,
+      "shortOverviewAndPromptsRendered": true,
+      "coreChecksOutsidePrompts": 5,
+      "handoffAndExpectedAnswerVisible": true,
+      "activities": 3,
+      "prompts": 3
+    },
+    {
+      "session": 4,
+      "scheduleUnchanged": true,
+      "goalsAndCriteriaUnchanged": true,
+      "shortOverviewAndPromptsRendered": true,
+      "coreChecksOutsidePrompts": 5,
+      "handoffAndExpectedAnswerVisible": true,
+      "activities": 3,
+      "prompts": 3
+    },
+    {
+      "session": 5,
+      "scheduleUnchanged": true,
+      "goalsAndCriteriaUnchanged": true,
+      "shortOverviewAndPromptsRendered": true,
+      "coreChecksOutsidePrompts": 5,
+      "handoffAndExpectedAnswerVisible": true,
+      "activities": 3,
+      "prompts": 3
+    },
+    {
+      "session": 6,
+      "scheduleUnchanged": true,
+      "goalsAndCriteriaUnchanged": true,
+      "shortOverviewAndPromptsRendered": true,
+      "coreChecksOutsidePrompts": 5,
+      "handoffAndExpectedAnswerVisible": true,
+      "activities": 3,
+      "prompts": 3
+    },
+    {
+      "session": 7,
+      "scheduleUnchanged": true,
+      "goalsAndCriteriaUnchanged": true,
+      "shortOverviewAndPromptsRendered": true,
+      "coreChecksOutsidePrompts": 5,
+      "handoffAndExpectedAnswerVisible": true,
+      "activities": 4,
+      "prompts": 4
+    },
+    {
+      "session": 8,
+      "scheduleUnchanged": true,
+      "goalsAndCriteriaUnchanged": true,
+      "shortOverviewAndPromptsRendered": true,
+      "coreChecksOutsidePrompts": 5,
+      "handoffAndExpectedAnswerVisible": true,
+      "activities": 5,
+      "prompts": 5
+    },
+    {
+      "session": 9,
+      "scheduleUnchanged": true,
+      "goalsAndCriteriaUnchanged": true,
+      "shortOverviewAndPromptsRendered": true,
+      "coreChecksOutsidePrompts": 5,
+      "handoffAndExpectedAnswerVisible": true,
+      "activities": 4,
+      "prompts": 3
+    },
+    {
+      "session": 10,
+      "scheduleUnchanged": true,
+      "goalsAndCriteriaUnchanged": true,
+      "shortOverviewAndPromptsRendered": true,
+      "coreChecksOutsidePrompts": 5,
+      "handoffAndExpectedAnswerVisible": true,
+      "activities": 4,
+      "prompts": 3
+    },
+    {
+      "session": 11,
+      "scheduleUnchanged": true,
+      "goalsAndCriteriaUnchanged": true,
+      "shortOverviewAndPromptsRendered": true,
+      "coreChecksOutsidePrompts": 5,
+      "handoffAndExpectedAnswerVisible": true,
+      "activities": 3,
+      "prompts": 3
+    },
+    {
+      "session": 12,
+      "scheduleUnchanged": true,
+      "goalsAndCriteriaUnchanged": true,
+      "shortOverviewAndPromptsRendered": true,
+      "coreChecksOutsidePrompts": 5,
+      "handoffAndExpectedAnswerVisible": true,
+      "activities": 6,
+      "prompts": 3
+    }
+  ],
+  "exerciseCount": 60,
+  "exercises": [
+    {
+      "id": "L01-E1",
+      "title": "اسم برنامه من",
+      "taskPreserved": true,
+      "numericContractPreserved": true,
+      "editorialFields": [
+        "mission"
+      ]
+    },
+    {
+      "id": "L01-E2",
+      "title": "صفحه‌ای با رنگ دلخواه من",
+      "taskPreserved": true,
+      "numericContractPreserved": true,
+      "editorialFields": [
+        "title"
+      ]
+    },
+    {
+      "id": "L01-E3",
+      "title": "چند درخواست ثبت کردهام؟",
+      "taskPreserved": true,
+      "numericContractPreserved": true,
+      "editorialFields": [
+        "mission",
+        "prompt"
+      ]
+    },
+    {
+      "id": "L01-E4",
+      "title": "درخواست من یک توضیح هم دارد",
+      "taskPreserved": true,
+      "numericContractPreserved": true,
+      "editorialFields": []
+    },
+    {
+      "id": "L01-E5",
+      "title": "این درخواست انجام شد!",
+      "taskPreserved": true,
+      "numericContractPreserved": true,
+      "editorialFields": [
+        "mission",
+        "prompt",
+        "test"
+      ]
+    },
+    {
+      "id": "L02-E1",
+      "title": "اسم وضعیت، با زبان کاربر",
+      "taskPreserved": true,
+      "numericContractPreserved": true,
+      "editorialFields": [
+        "prompt"
+      ]
+    },
+    {
+      "id": "L02-E2",
+      "title": "رنگی که یک پیام دارد",
+      "taskPreserved": true,
+      "numericContractPreserved": true,
+      "editorialFields": [
+        "mission",
+        "prompt",
+        "test"
+      ]
+    },
+    {
+      "id": "L02-E3",
+      "title": "چقدر کار باقی مانده؟",
+      "taskPreserved": true,
+      "numericContractPreserved": true,
+      "editorialFields": [
+        "mission",
+        "prompt",
+        "test"
+      ]
+    },
+    {
+      "id": "L02-E4",
+      "title": "فقط آنهایی که لازم دارم",
+      "taskPreserved": true,
+      "numericContractPreserved": true,
+      "editorialFields": [
+        "mission",
+        "prompt",
+        "test"
+      ]
+    },
+    {
+      "id": "L02-E5",
+      "title": "پاک کردم؛ میتوانم برگردانم؟",
+      "taskPreserved": true,
+      "numericContractPreserved": true,
+      "editorialFields": [
+        "prompt",
+        "test"
+      ]
+    },
+    {
+      "id": "L03-E1",
+      "title": "پیام خطا با زبان کاربر",
+      "taskPreserved": true,
+      "numericContractPreserved": true,
+      "editorialFields": [
+        "mission",
+        "prompt"
+      ]
+    },
+    {
+      "id": "L03-E2",
+      "title": "کدام مورد را دارم ویرایش میکنم؟",
+      "taskPreserved": true,
+      "numericContractPreserved": true,
+      "editorialFields": [
+        "prompt"
+      ]
+    },
+    {
+      "id": "L03-E3",
+      "title": "نام خیلی بلند را قبول نکن",
+      "taskPreserved": true,
+      "numericContractPreserved": true,
+      "editorialFields": [
+        "prompt"
+      ]
+    },
+    {
+      "id": "L03-E4",
+      "title": "نام تکراری؛ اول بررسی کن",
+      "taskPreserved": true,
+      "numericContractPreserved": true,
+      "editorialFields": [
+        "prompt"
+      ]
+    },
+    {
+      "id": "L03-E5",
+      "title": "آخرین تغییر نام را برگردان",
+      "taskPreserved": true,
+      "numericContractPreserved": true,
+      "editorialFields": [
+        "prompt"
+      ]
+    },
+    {
+      "id": "L04-E1",
+      "title": "پیام خالی با زبان من",
+      "taskPreserved": true,
+      "numericContractPreserved": true,
+      "editorialFields": [
+        "mission",
+        "prompt",
+        "test"
+      ]
+    },
+    {
+      "id": "L04-E2",
+      "title": "کجا هستم؟",
+      "taskPreserved": true,
+      "numericContractPreserved": true,
+      "editorialFields": [
+        "prompt"
+      ]
+    },
+    {
+      "id": "L04-E3",
+      "title": "بزرگتر بخوانم",
+      "taskPreserved": true,
+      "numericContractPreserved": true,
+      "editorialFields": [
+        "test"
+      ]
+    },
+    {
+      "id": "L04-E4",
+      "title": "راهنمای کوتاه همان صفحه",
+      "taskPreserved": true,
+      "numericContractPreserved": true,
+      "editorialFields": []
+    },
+    {
+      "id": "L04-E5",
+      "title": "نوشته نیمهکارهام نپرد",
+      "taskPreserved": true,
+      "numericContractPreserved": true,
+      "editorialFields": []
+    },
+    {
+      "id": "L05-E1",
+      "title": "نام فیلتر با زبان کاربر",
+      "taskPreserved": true,
+      "numericContractPreserved": true,
+      "editorialFields": [
+        "test"
+      ]
+    },
+    {
+      "id": "L05-E2",
+      "title": "چند مورد الان میبینم؟",
+      "taskPreserved": true,
+      "numericContractPreserved": true,
+      "editorialFields": [
+        "mission",
+        "test"
+      ]
+    },
+    {
+      "id": "L05-E3",
+      "title": "این درخواست مهم است",
+      "taskPreserved": true,
+      "numericContractPreserved": true,
+      "editorialFields": []
+    },
+    {
+      "id": "L05-E4",
+      "title": "مرتبسازی بدون گمکردن مورد",
+      "taskPreserved": true,
+      "numericContractPreserved": true,
+      "editorialFields": [
+        "prompt",
+        "test"
+      ]
+    },
+    {
+      "id": "L05-E5",
+      "title": "انجام‌شده کردن موارد دیدهشده",
+      "taskPreserved": true,
+      "numericContractPreserved": true,
+      "editorialFields": [
+        "title",
+        "mission",
+        "prompt",
+        "test"
+      ]
+    },
+    {
+      "id": "L06-E1",
+      "title": "پیام انتظار روشن‌تر",
+      "taskPreserved": true,
+      "numericContractPreserved": true,
+      "editorialFields": [
+        "title",
+        "mission"
+      ]
+    },
+    {
+      "id": "L06-E2",
+      "title": "آخرین دریافت موفق چه وقت بود؟",
+      "taskPreserved": true,
+      "numericContractPreserved": true,
+      "editorialFields": []
+    },
+    {
+      "id": "L06-E3",
+      "title": "توضیح درخواست هم بماند",
+      "taskPreserved": true,
+      "numericContractPreserved": true,
+      "editorialFields": []
+    },
+    {
+      "id": "L06-E4",
+      "title": "یک تغییر هم‌زمان را گم نکن",
+      "taskPreserved": true,
+      "numericContractPreserved": true,
+      "editorialFields": [
+        "title"
+      ]
+    },
+    {
+      "id": "L06-E5",
+      "title": "پاسخ نرسید؛ دوباره ثبت تکراری نشود",
+      "taskPreserved": true,
+      "numericContractPreserved": true,
+      "editorialFields": []
+    },
+    {
+      "id": "L07-E1",
+      "title": "پیام خوش‌آمد با حساب درست",
+      "taskPreserved": true,
+      "numericContractPreserved": true,
+      "editorialFields": [
+        "title",
+        "prompt"
+      ]
+    },
+    {
+      "id": "L07-E2",
+      "title": "راهنمای نقشها روی صفحه",
+      "taskPreserved": true,
+      "numericContractPreserved": true,
+      "editorialFields": []
+    },
+    {
+      "id": "L07-E3",
+      "title": "درخواست خودم را سریع پیدا کنم",
+      "taskPreserved": true,
+      "numericContractPreserved": true,
+      "editorialFields": [
+        "mission",
+        "test"
+      ]
+    },
+    {
+      "id": "L07-E4",
+      "title": "مالک متن را عوض کرد؛ وضعیت چه شود؟",
+      "taskPreserved": true,
+      "numericContractPreserved": true,
+      "editorialFields": [
+        "mission"
+      ]
+    },
+    {
+      "id": "L07-E5",
+      "title": "دفتر رویداد مسئولیت‌پذیر",
+      "taskPreserved": true,
+      "numericContractPreserved": true,
+      "editorialFields": [
+        "title"
+      ]
+    },
+    {
+      "id": "L08-E1",
+      "title": "یک دکمه که اشتباه فهمیده نشود",
+      "taskPreserved": true,
+      "numericContractPreserved": true,
+      "editorialFields": [
+        "mission"
+      ]
+    },
+    {
+      "id": "L08-E2",
+      "title": "ابهام را از کاربر بپرسیم",
+      "taskPreserved": true,
+      "numericContractPreserved": true,
+      "editorialFields": []
+    },
+    {
+      "id": "L08-E3",
+      "title": "نشانه اندازه متن",
+      "taskPreserved": true,
+      "numericContractPreserved": true,
+      "editorialFields": [
+        "test"
+      ]
+    },
+    {
+      "id": "L08-E4",
+      "title": "پاسخ دیررس را کنار بگذار",
+      "taskPreserved": true,
+      "numericContractPreserved": true,
+      "editorialFields": [
+        "test"
+      ]
+    },
+    {
+      "id": "L08-E5",
+      "title": "ورودی تکراری را بی‌دلیل خرج نکنیم",
+      "taskPreserved": true,
+      "numericContractPreserved": true,
+      "editorialFields": [
+        "title",
+        "mission",
+        "prompt",
+        "test"
+      ]
+    },
+    {
+      "id": "L09-E1",
+      "title": "«خراب شد» را به گزارش تبدیل کن",
+      "taskPreserved": true,
+      "numericContractPreserved": true,
+      "editorialFields": [
+        "prompt"
+      ]
+    },
+    {
+      "id": "L09-E2",
+      "title": "کد پیگیری را قابل استفاده کن",
+      "taskPreserved": true,
+      "numericContractPreserved": true,
+      "editorialFields": []
+    },
+    {
+      "id": "L09-E3",
+      "title": "چهار مرز، چهار شاهد",
+      "taskPreserved": true,
+      "numericContractPreserved": true,
+      "editorialFields": []
+    },
+    {
+      "id": "L09-E4",
+      "title": "دریافت دوباره، ولی بی‌نهایت نه",
+      "taskPreserved": true,
+      "numericContractPreserved": true,
+      "editorialFields": [
+        "title"
+      ]
+    },
+    {
+      "id": "L09-E5",
+      "title": "رد یک پیشنهاد در چند مرحله",
+      "taskPreserved": true,
+      "numericContractPreserved": true,
+      "editorialFields": [
+        "title",
+        "prompt"
+      ]
+    },
+    {
+      "id": "L10-E1",
+      "title": "یک مشاهده را دقیق تعریف کن",
+      "taskPreserved": true,
+      "numericContractPreserved": true,
+      "editorialFields": []
+    },
+    {
+      "id": "L10-E2",
+      "title": "یک متن راهنما را بهتر کن",
+      "taskPreserved": true,
+      "numericContractPreserved": true,
+      "editorialFields": [
+        "mission"
+      ]
+    },
+    {
+      "id": "L10-E3",
+      "title": "دو معیار را قابل تکرار کن",
+      "taskPreserved": true,
+      "numericContractPreserved": true,
+      "editorialFields": []
+    },
+    {
+      "id": "L10-E4",
+      "title": "دو کاربر تازه برای یک ابهام",
+      "taskPreserved": true,
+      "numericContractPreserved": true,
+      "editorialFields": []
+    },
+    {
+      "id": "L10-E5",
+      "title": "تجربه تازه را از اثر تمرین جدا کن",
+      "taskPreserved": true,
+      "numericContractPreserved": true,
+      "editorialFields": []
+    },
+    {
+      "id": "L11-E1",
+      "title": "از یک لینک، یک شاهد بساز",
+      "taskPreserved": true,
+      "numericContractPreserved": true,
+      "editorialFields": [
+        "test"
+      ]
+    },
+    {
+      "id": "L11-E2",
+      "title": "راهنمایی که دوستت بتواند بخواند",
+      "taskPreserved": true,
+      "numericContractPreserved": true,
+      "editorialFields": []
+    },
+    {
+      "id": "L11-E3",
+      "title": "داده را از دو مانع عبور بده",
+      "taskPreserved": true,
+      "numericContractPreserved": true,
+      "editorialFields": []
+    },
+    {
+      "id": "L11-E4",
+      "title": "یک بهبود آنلاین با برگشت مطمئن",
+      "taskPreserved": true,
+      "numericContractPreserved": true,
+      "editorialFields": [
+        "title",
+        "prompt"
+      ]
+    },
+    {
+      "id": "L11-E5",
+      "title": "جعبه آزمون انتشار بساز",
+      "taskPreserved": true,
+      "numericContractPreserved": true,
+      "editorialFields": [
+        "prompt",
+        "test"
+      ]
+    },
+    {
+      "id": "L12-E1",
+      "title": "سه جمله برای معرفی محصولت",
+      "taskPreserved": true,
+      "numericContractPreserved": true,
+      "editorialFields": []
+    },
+    {
+      "id": "L12-E2",
+      "title": "راهنمای کوتاه، خواننده واقعی",
+      "taskPreserved": true,
+      "numericContractPreserved": true,
+      "editorialFields": []
+    },
+    {
+      "id": "L12-E3",
+      "title": "بسته تحویل را قابل پیگیری کن",
+      "taskPreserved": true,
+      "numericContractPreserved": true,
+      "editorialFields": [
+        "prompt",
+        "test"
+      ]
+    },
+    {
+      "id": "L12-E4",
+      "title": "یک مانع واقعی تا بازآزمون",
+      "taskPreserved": true,
+      "numericContractPreserved": true,
+      "editorialFields": [
+        "test"
+      ]
+    },
+    {
+      "id": "L12-E5",
+      "title": "طرح یک دستیار محدود برای ترم بعد",
+      "taskPreserved": true,
+      "numericContractPreserved": true,
+      "editorialFields": [
+        "mission"
+      ]
+    }
+  ],
+  "humanReadabilityAcceptance": "not_run",
+  "scope": "Frozen source contracts and rendered coverage; editorial equivalence also reviewed by author, no classroom claim."
+}

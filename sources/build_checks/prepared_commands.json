@@ -1,0 +1,14 @@
+{
+  "isolatedCopy": true,
+  "results": [
+    {
+      "check": "prepared local promotion on same isolated DB; logout/login; server role",
+      "passed": true
+    },
+    {
+      "check": "local configuration form save off + npm.cmd run dev, documented ports and same clone DB",
+      "passed": true,
+      "aiCalls": 0
+    }
+  ]
+}

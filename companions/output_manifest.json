@@ -1,0 +1,872 @@
+[
+  {
+    "session": 1,
+    "source": "D:\\PoulStar_new_lessons\\Side_1\\Term_1\\session_1\\Expected_End_Output_L1",
+    "files": [
+      {
+        "file": "index.html",
+        "sha256": "85b5a2485e64c433a5572d68e4bcdc1cb26aec154c55db2d9896f59235c9e143"
+      },
+      {
+        "file": "TEACHER_START_FA.md",
+        "sha256": "318de05cb2a78ee732e49c20ec3aef6ab9fbd5e7cb22228bef7f4f521339b79c",
+        "origin_sha256": null,
+        "local_revision": "teacher-readability-2026-10-21"
+      }
+    ],
+    "webPort": null,
+    "apiPort": null
+  },
+  {
+    "session": 2,
+    "source": "D:\\PoulStar_new_lessons\\Side_1\\Term_1\\session_2\\Expected_End_Output_L2",
+    "files": [
+      {
+        "file": "index.html",
+        "sha256": "fb8424b93f2c2edd55ea262372d24563adb42040e9f4e4be85b6a171cefadc4b",
+        "origin_sha256": "c881bf0104114e2436b82d28553146154acbbcc0b0eff16ed2c420f29095cb1c",
+        "local_revision": "session-02-search-and-status"
+      },
+      {
+        "file": "TEACHER_START_FA.md",
+        "sha256": "465ba8dcc97df5a683ac9c5a5869c106346a4605fa603f718a95dc3b27a95c9a",
+        "origin_sha256": null,
+        "local_revision": "teacher-readability-2026-10-21"
+      }
+    ],
+    "webPort": null,
+    "apiPort": null
+  },
+  {
+    "session": 3,
+    "source": "D:\\PoulStar_new_lessons\\Side_1\\Term_1\\session_3\\Expected_End_Output_L3",
+    "files": [
+      {
+        "file": "index.html",
+        "sha256": "783f769bcae689edd0270088effcc135b640fb629d7c118d10cbbfbe83f41cf2"
+      },
+      {
+        "file": "TEACHER_START_FA.md",
+        "sha256": "8621de394ecc9c7bc0dfb3a5ba5cf5175ce6489c12a1db672ce80b7a6906a2f8",
+        "origin_sha256": null,
+        "local_revision": "teacher-readability-2026-10-21"
+      }
+    ],
+    "webPort": null,
+    "apiPort": null
+  },
+  {
+    "session": 4,
+    "source": "D:\\PoulStar_new_lessons\\Side_1\\Term_1\\session_4\\Expected_End_Output_L4",
+    "files": [
+      {
+        "file": "index.html",
+        "sha256": "9016512704a447cdc774e552875b9c9723d54bf3c8607a7e2ab731b2fce54e34",
+        "origin_sha256": "76c46f0b18fc52f1cca35404261d8a615f895ebf86449a9190a74642fd7e5ab6",
+        "local_revision": "session-04-delete-confirmation"
+      },
+      {
+        "file": "TEACHER_START_FA.md",
+        "sha256": "dc0ba8f18116f3436bc3e4d87c445fb5658681dd2e22d1492e37ee82ac584d5a",
+        "origin_sha256": null,
+        "local_revision": "teacher-readability-2026-10-21"
+      }
+    ],
+    "webPort": null,
+    "apiPort": null
+  },
+  {
+    "session": 5,
+    "source": "D:\\PoulStar_new_lessons\\Side_1\\Term_1\\session_5\\Expected_End_Output_L5",
+    "files": [
+      {
+        "file": ".gitignore",
+        "sha256": "790e3169bc19b046fe55ba1da6d13b976c28363c8c00462a2195fe5faf260910"
+      },
+      {
+        "file": "index.html",
+        "sha256": "9e9c376122545f37d82b3624bcf4847e118824b26c1497674a565347c0656ec7"
+      },
+      {
+        "file": "package-lock.json",
+        "sha256": "8b4e3b1095724ffe331cab08cc9379a0e381403504549cc7e7fe7fd2ddbd79ed"
+      },
+      {
+        "file": "package.json",
+        "sha256": "830ac588bfe27e551ecbd04b531f8ef35ce14742001722d45b794f20d2cc9ccf"
+      },
+      {
+        "file": "tsconfig.json",
+        "sha256": "308de7f9968b7900127eda6f8b33463d14f69880f4613fe6b704cef3830551e4"
+      },
+      {
+        "file": "before-react/index.html",
+        "sha256": "76c46f0b18fc52f1cca35404261d8a615f895ebf86449a9190a74642fd7e5ab6"
+      },
+      {
+        "file": "src/App.tsx",
+        "sha256": "9e15b81b3d05e73aa58a1865190e5939d7f27bd725d9336df5876294cceae578"
+      },
+      {
+        "file": "src/main.tsx",
+        "sha256": "deda1aba5c9fc87ab2aee2a2443f7171a3ccfcd000fe123071daf084155ff81d"
+      },
+      {
+        "file": "src/styles.css",
+        "sha256": "2518d12feb9658966c989b33fe69ad0ec338a4220cf3bea0d80e02eb015ab82a"
+      },
+      {
+        "file": "src/vite-env.d.ts",
+        "sha256": "65996936fbb042915f7b74a200fcdde7e410f32a669b1ab9597cfaa4b0faddb5"
+      },
+      {
+        "file": "TEACHER_START_FA.md",
+        "sha256": "cc8ff64810f4411158e85dfbb70aea36e4e63857bf19f29f088fed90bfed4e50",
+        "origin_sha256": null,
+        "local_revision": "teacher-readability-2026-10-21"
+      }
+    ],
+    "webPort": 5305,
+    "apiPort": null
+  },
+  {
+    "session": 6,
+    "source": "D:\\PoulStar_new_lessons\\Side_1\\Term_1\\session_6\\Expected_End_Output_L6",
+    "files": [
+      {
+        "file": ".gitignore",
+        "sha256": "363a8c1862d2221983601fd247d9f364c6f7fd3d00d4d56e2260390bc18146f1"
+      },
+      {
+        "file": "index.html",
+        "sha256": "9e9c376122545f37d82b3624bcf4847e118824b26c1497674a565347c0656ec7"
+      },
+      {
+        "file": "package-lock.json",
+        "sha256": "df8c91aeb1e70328dd198f5e75dbe8aa9cfb7a19bd10d13ec0fc38755f97cdc8"
+      },
+      {
+        "file": "package.json",
+        "sha256": "01815440db3a2870dc7b325ddf293c4689e608e6159548cd42d1cb32366e1a24"
+      },
+      {
+        "file": "server.mjs",
+        "sha256": "32534cd3a1e919310bab582e0b5d9aa1a5f950c91d6b27ba2fd114ab833f2d0a"
+      },
+      {
+        "file": "tsconfig.json",
+        "sha256": "308de7f9968b7900127eda6f8b33463d14f69880f4613fe6b704cef3830551e4"
+      },
+      {
+        "file": "vite.config.ts",
+        "sha256": "789705cbff0ed0260512901971b0de926eeb3f2b3ffa15b56606731cdbdee0c5"
+      },
+      {
+        "file": "before-react/index.html",
+        "sha256": "76c46f0b18fc52f1cca35404261d8a615f895ebf86449a9190a74642fd7e5ab6"
+      },
+      {
+        "file": "scripts/start.mjs",
+        "sha256": "0475ff17efbc8014639c8c553cc70abbb155fa8646aee2ae7bf2215c144666e5"
+      },
+      {
+        "file": "src/api.ts",
+        "sha256": "b58bb845dceb6e8dfdd3ae37f4790bfd211e64718444f4fdaad9fe94355264cc"
+      },
+      {
+        "file": "src/App.tsx",
+        "sha256": "2efae5be97499fee9e1187d388379e7c1d9e772a75c892a0cc08c7e690ad8d81"
+      },
+      {
+        "file": "src/main.tsx",
+        "sha256": "deda1aba5c9fc87ab2aee2a2443f7171a3ccfcd000fe123071daf084155ff81d"
+      },
+      {
+        "file": "src/styles.css",
+        "sha256": "71a34e8130f3c44d72ca619686850b61097c910fcf89799b866cec9e83a62b74"
+      },
+      {
+        "file": "src/vite-env.d.ts",
+        "sha256": "65996936fbb042915f7b74a200fcdde7e410f32a669b1ab9597cfaa4b0faddb5"
+      },
+      {
+        "file": "TEACHER_START_FA.md",
+        "sha256": "ead792266601676853a0b4dbb7a0f8d7f9b9f3e434d3529a605db2ef697e2620",
+        "origin_sha256": null,
+        "local_revision": "teacher-readability-2026-10-21"
+      }
+    ],
+    "webPort": 5306,
+    "apiPort": 6306
+  },
+  {
+    "session": 7,
+    "source": "D:\\PoulStar_new_lessons\\Side_1\\Term_1\\session_7\\Expected_End_Output_L7",
+    "files": [
+      {
+        "file": ".gitignore",
+        "sha256": "92c821a907ba7127b7fe966cc9fd5bd3962581a5f83e40358423add645c54e03"
+      },
+      {
+        "file": "index.html",
+        "sha256": "9e9c376122545f37d82b3624bcf4847e118824b26c1497674a565347c0656ec7"
+      },
+      {
+        "file": "package-lock.json",
+        "sha256": "80ddb0186e583008aaab31e1f7fd7afea2c41ff50849aac56220f14cee4a060a"
+      },
+      {
+        "file": "package.json",
+        "sha256": "5be1f931e31ddec26bc6bc68dfe35a4745cbcf2034607377e57b9fe30a5db669"
+      },
+      {
+        "file": "server.mjs",
+        "sha256": "895df576331ef8d42b250ca64f76809998f1acbe7fe12d940dde0c251d1c7fe5"
+      },
+      {
+        "file": "tsconfig.json",
+        "sha256": "308de7f9968b7900127eda6f8b33463d14f69880f4613fe6b704cef3830551e4"
+      },
+      {
+        "file": "vite.config.ts",
+        "sha256": "789705cbff0ed0260512901971b0de926eeb3f2b3ffa15b56606731cdbdee0c5"
+      },
+      {
+        "file": "before-react/index.html",
+        "sha256": "76c46f0b18fc52f1cca35404261d8a615f895ebf86449a9190a74642fd7e5ab6"
+      },
+      {
+        "file": "scripts/promote.mjs",
+        "sha256": "1916dd4a6c4fa4f3a34266c5ef41b93b9068c44369dc066249cb5cbf03213538"
+      },
+      {
+        "file": "scripts/start.mjs",
+        "sha256": "0475ff17efbc8014639c8c553cc70abbb155fa8646aee2ae7bf2215c144666e5"
+      },
+      {
+        "file": "src/api.ts",
+        "sha256": "97fba3c91df6d2af3d61d0a43bdd3d0a74b259763d334f9440271ae560bcfd65"
+      },
+      {
+        "file": "src/App.tsx",
+        "sha256": "a35d3feeb0c6beeb54b09dbff8f3cbe2a256336903015cd1b763f198a5d1de76"
+      },
+      {
+        "file": "src/main.tsx",
+        "sha256": "deda1aba5c9fc87ab2aee2a2443f7171a3ccfcd000fe123071daf084155ff81d"
+      },
+      {
+        "file": "src/styles.css",
+        "sha256": "71a34e8130f3c44d72ca619686850b61097c910fcf89799b866cec9e83a62b74"
+      },
+      {
+        "file": "src/vite-env.d.ts",
+        "sha256": "65996936fbb042915f7b74a200fcdde7e410f32a669b1ab9597cfaa4b0faddb5"
+      },
+      {
+        "file": "TEACHER_START_FA.md",
+        "sha256": "bc89ab65e03e04f5309f0c267737b477d743ff10e0cb7da6619c00a72aed1f5d",
+        "origin_sha256": null,
+        "local_revision": "teacher-readability-2026-10-21"
+      }
+    ],
+    "webPort": 5307,
+    "apiPort": 6307
+  },
+  {
+    "session": 8,
+    "source": "D:\\PoulStar_new_lessons\\Side_1\\Term_1\\session_8\\Expected_End_Output_L8",
+    "files": [
+      {
+        "file": ".env.example",
+        "sha256": "aff0f9ba6828545acb9150e7ee304c2b6f8a990d95ec1103820347f988c884e6"
+      },
+      {
+        "file": ".gitignore",
+        "sha256": "d3e0d6d0112754cabafd53ae61f27e1cf0c6adc141d75be1f35ff7c5a421709b"
+      },
+      {
+        "file": "ai.mjs",
+        "sha256": "f3f68f190538c44a672a2c691e3256b9e202e4fb68ae0ed8575782f916615f8c",
+        "origin_sha256": "d75eb43744be5f556223c9987baa2e3518ddb79c211e016b59448381c017031a",
+        "local_revision": "ai-connection-2026-11-01"
+      },
+      {
+        "file": "index.html",
+        "sha256": "9e9c376122545f37d82b3624bcf4847e118824b26c1497674a565347c0656ec7"
+      },
+      {
+        "file": "package-lock.json",
+        "sha256": "b9511246eefcc1e2016ae49e83c8282cb4f614c97619341d69763cc8fa734b13"
+      },
+      {
+        "file": "package.json",
+        "sha256": "cd8096898c9bda30f46814ce9ec446b4fd278a1c35fe0159503fefef4a2f52bc"
+      },
+      {
+        "file": "server.mjs",
+        "sha256": "0216b8e8e8e5cdfcd4fa7505eec24baa34683a159b95a3e1bf34de55347d3228"
+      },
+      {
+        "file": "tsconfig.json",
+        "sha256": "308de7f9968b7900127eda6f8b33463d14f69880f4613fe6b704cef3830551e4"
+      },
+      {
+        "file": "vite.config.ts",
+        "sha256": "789705cbff0ed0260512901971b0de926eeb3f2b3ffa15b56606731cdbdee0c5"
+      },
+      {
+        "file": "before-react/index.html",
+        "sha256": "76c46f0b18fc52f1cca35404261d8a615f895ebf86449a9190a74642fd7e5ab6"
+      },
+      {
+        "file": "scripts/configure-ai.mjs",
+        "sha256": "c6f41eb8e6d1f38e91fb6faa0411ff4f3c2d06c1156f09895e50880572ba228d",
+        "origin_sha256": "9bef6be82ac8b93469347e6606cf6fd957922910c33aa3ade8916f5cd35dd808",
+        "local_revision": "ai-connection-2026-11-01"
+      },
+      {
+        "file": "scripts/promote.mjs",
+        "sha256": "1916dd4a6c4fa4f3a34266c5ef41b93b9068c44369dc066249cb5cbf03213538"
+      },
+      {
+        "file": "scripts/start.mjs",
+        "sha256": "0475ff17efbc8014639c8c553cc70abbb155fa8646aee2ae7bf2215c144666e5"
+      },
+      {
+        "file": "src/api.ts",
+        "sha256": "7cb55f5c0cca00dae1c75a2ececf73f48f126947b57b86359d02189698f0940c"
+      },
+      {
+        "file": "src/App.tsx",
+        "sha256": "b818d4e7931fb4cd12d916a6fc5e2c77d1d5af39068242ca8903c5a4feb5c7d8"
+      },
+      {
+        "file": "src/main.tsx",
+        "sha256": "deda1aba5c9fc87ab2aee2a2443f7171a3ccfcd000fe123071daf084155ff81d"
+      },
+      {
+        "file": "src/styles.css",
+        "sha256": "0e1bffaef737f11c10eb03a22c88b485b8d50f90630b736512d07180eacb8923"
+      },
+      {
+        "file": "src/vite-env.d.ts",
+        "sha256": "65996936fbb042915f7b74a200fcdde7e410f32a669b1ab9597cfaa4b0faddb5"
+      },
+      {
+        "file": "TEACHER_START_FA.md",
+        "sha256": "6770dd94015097f9e18d297fb9ca40bbc60108b5e544e2b229338e0c9a32fd52",
+        "origin_sha256": null,
+        "local_revision": "ai-connection-2026-11-01"
+      }
+    ],
+    "webPort": 5308,
+    "apiPort": 6308
+  },
+  {
+    "session": 9,
+    "source": "D:\\PoulStar_new_lessons\\Side_1\\Term_1\\session_9\\Expected_End_Output_L9",
+    "files": [
+      {
+        "file": ".env.example",
+        "sha256": "aff0f9ba6828545acb9150e7ee304c2b6f8a990d95ec1103820347f988c884e6"
+      },
+      {
+        "file": ".gitignore",
+        "sha256": "c12cab84594172b5a214879b767ed8c7b6a5300ea1a16c877c7611238e124fda"
+      },
+      {
+        "file": "ai.mjs",
+        "sha256": "f3f68f190538c44a672a2c691e3256b9e202e4fb68ae0ed8575782f916615f8c",
+        "origin_sha256": "d75eb43744be5f556223c9987baa2e3518ddb79c211e016b59448381c017031a",
+        "local_revision": "ai-connection-2026-11-01"
+      },
+      {
+        "file": "index.html",
+        "sha256": "9e9c376122545f37d82b3624bcf4847e118824b26c1497674a565347c0656ec7"
+      },
+      {
+        "file": "logger.mjs",
+        "sha256": "3b2e8bf7c2fa9905058c9936991d6fb7a082914859d6c0d844be4332af8babf4"
+      },
+      {
+        "file": "package-lock.json",
+        "sha256": "a9067c90110f02160704881901be4edc123e28e713dca5c3fd0345887e55a052"
+      },
+      {
+        "file": "package.json",
+        "sha256": "534f0b503393e5154c6be4263de5043a5509a4281ffd3631633df99b79c2ad67"
+      },
+      {
+        "file": "server.mjs",
+        "sha256": "dc010b367eae6c077ee7aba3dd53fa9a607d112b4f29dfee1ed0c16e5a4323a5"
+      },
+      {
+        "file": "tsconfig.json",
+        "sha256": "308de7f9968b7900127eda6f8b33463d14f69880f4613fe6b704cef3830551e4"
+      },
+      {
+        "file": "vite.config.ts",
+        "sha256": "a24781d8d30d4780a57466fde7ec96d43d0ec11af0ac94e0bf5630aedf6b5009"
+      },
+      {
+        "file": "before-react/index.html",
+        "sha256": "76c46f0b18fc52f1cca35404261d8a615f895ebf86449a9190a74642fd7e5ab6"
+      },
+      {
+        "file": "scripts/configure-ai.mjs",
+        "sha256": "c6f41eb8e6d1f38e91fb6faa0411ff4f3c2d06c1156f09895e50880572ba228d",
+        "origin_sha256": "9bef6be82ac8b93469347e6606cf6fd957922910c33aa3ade8916f5cd35dd808",
+        "local_revision": "ai-connection-2026-11-01"
+      },
+      {
+        "file": "scripts/promote.mjs",
+        "sha256": "1916dd4a6c4fa4f3a34266c5ef41b93b9068c44369dc066249cb5cbf03213538"
+      },
+      {
+        "file": "scripts/start-lan.mjs",
+        "sha256": "c6269f1490ce9c6910f9a62498468c9f7f530274a0e3ff4172795c1e013cef0d"
+      },
+      {
+        "file": "scripts/start.mjs",
+        "sha256": "0475ff17efbc8014639c8c553cc70abbb155fa8646aee2ae7bf2215c144666e5"
+      },
+      {
+        "file": "src/api.ts",
+        "sha256": "49117eb93e94a948b18c47720f30f7f58d06c48e48684e9ac490c737f4babacc"
+      },
+      {
+        "file": "src/App.tsx",
+        "sha256": "55f4be31d6ff9e16029352ad0bef96f647b566e7ee479dacb798aad0246b67f0"
+      },
+      {
+        "file": "src/main.tsx",
+        "sha256": "deda1aba5c9fc87ab2aee2a2443f7171a3ccfcd000fe123071daf084155ff81d"
+      },
+      {
+        "file": "src/styles.css",
+        "sha256": "0e1bffaef737f11c10eb03a22c88b485b8d50f90630b736512d07180eacb8923"
+      },
+      {
+        "file": "src/vite-env.d.ts",
+        "sha256": "65996936fbb042915f7b74a200fcdde7e410f32a669b1ab9597cfaa4b0faddb5"
+      },
+      {
+        "file": "TEACHER_START_FA.md",
+        "sha256": "40c10082bf2081d11eedda622d306dc15d79e56ea465c12d13a3c9616c135ff1",
+        "origin_sha256": null,
+        "local_revision": "ai-connection-2026-11-01"
+      }
+    ],
+    "webPort": 5309,
+    "apiPort": 6309
+  },
+  {
+    "session": 10,
+    "source": "D:\\PoulStar_new_lessons\\Side_1\\Term_1\\session_10\\Expected_End_Output_L10",
+    "files": [
+      {
+        "file": ".env.example",
+        "sha256": "aff0f9ba6828545acb9150e7ee304c2b6f8a990d95ec1103820347f988c884e6"
+      },
+      {
+        "file": ".gitignore",
+        "sha256": "c12cab84594172b5a214879b767ed8c7b6a5300ea1a16c877c7611238e124fda"
+      },
+      {
+        "file": "ai.mjs",
+        "sha256": "f3f68f190538c44a672a2c691e3256b9e202e4fb68ae0ed8575782f916615f8c",
+        "origin_sha256": "d75eb43744be5f556223c9987baa2e3518ddb79c211e016b59448381c017031a",
+        "local_revision": "ai-connection-2026-11-01"
+      },
+      {
+        "file": "index.html",
+        "sha256": "9e9c376122545f37d82b3624bcf4847e118824b26c1497674a565347c0656ec7"
+      },
+      {
+        "file": "logger.mjs",
+        "sha256": "3b2e8bf7c2fa9905058c9936991d6fb7a082914859d6c0d844be4332af8babf4"
+      },
+      {
+        "file": "package-lock.json",
+        "sha256": "8a11f7e304aa4ba7d4d4a425a3ad45b8b5bef3de2556a81925f8519998eb18aa"
+      },
+      {
+        "file": "package.json",
+        "sha256": "f296906416b3c7abfb0f8dd09120ab17565de3ae68d5275cd923818a6675e035"
+      },
+      {
+        "file": "QUALITY_NOTES.md",
+        "sha256": "90a397ac88551d46994ae60604dc079288d002cdefe9e04ce95a247726b12dc1",
+        "origin_sha256": "6916c79c40d321492ec205a1be997309d5a61d02ab5a5c246ab521eeed68e399",
+        "local_revision": "teacher-readability-2026-10-21"
+      },
+      {
+        "file": "server.mjs",
+        "sha256": "dc010b367eae6c077ee7aba3dd53fa9a607d112b4f29dfee1ed0c16e5a4323a5"
+      },
+      {
+        "file": "tsconfig.json",
+        "sha256": "308de7f9968b7900127eda6f8b33463d14f69880f4613fe6b704cef3830551e4"
+      },
+      {
+        "file": "vite.config.ts",
+        "sha256": "a24781d8d30d4780a57466fde7ec96d43d0ec11af0ac94e0bf5630aedf6b5009"
+      },
+      {
+        "file": "before-react/index.html",
+        "sha256": "76c46f0b18fc52f1cca35404261d8a615f895ebf86449a9190a74642fd7e5ab6"
+      },
+      {
+        "file": "scripts/configure-ai.mjs",
+        "sha256": "c6f41eb8e6d1f38e91fb6faa0411ff4f3c2d06c1156f09895e50880572ba228d",
+        "origin_sha256": "9bef6be82ac8b93469347e6606cf6fd957922910c33aa3ade8916f5cd35dd808",
+        "local_revision": "ai-connection-2026-11-01"
+      },
+      {
+        "file": "scripts/promote.mjs",
+        "sha256": "1916dd4a6c4fa4f3a34266c5ef41b93b9068c44369dc066249cb5cbf03213538"
+      },
+      {
+        "file": "scripts/start-lan.mjs",
+        "sha256": "c6269f1490ce9c6910f9a62498468c9f7f530274a0e3ff4172795c1e013cef0d"
+      },
+      {
+        "file": "scripts/start.mjs",
+        "sha256": "0475ff17efbc8014639c8c553cc70abbb155fa8646aee2ae7bf2215c144666e5"
+      },
+      {
+        "file": "src/api.ts",
+        "sha256": "49117eb93e94a948b18c47720f30f7f58d06c48e48684e9ac490c737f4babacc"
+      },
+      {
+        "file": "src/App.tsx",
+        "sha256": "834523a003606ab035130848a11ddd3a8c2467f020b5c3315535d0afcd605ebe"
+      },
+      {
+        "file": "src/main.tsx",
+        "sha256": "deda1aba5c9fc87ab2aee2a2443f7171a3ccfcd000fe123071daf084155ff81d"
+      },
+      {
+        "file": "src/styles.css",
+        "sha256": "b503db9108232433499c1dd829d017f23e596c691d2cd6cb6c5a92a1ff01e780"
+      },
+      {
+        "file": "src/vite-env.d.ts",
+        "sha256": "65996936fbb042915f7b74a200fcdde7e410f32a669b1ab9597cfaa4b0faddb5"
+      },
+      {
+        "file": "TEACHER_START_FA.md",
+        "sha256": "b7c5493c5cb507f90f33dba9936a6e017a229d3b7745bff5fb23b6b5839f4edb",
+        "origin_sha256": null,
+        "local_revision": "ai-connection-2026-11-01"
+      }
+    ],
+    "webPort": 5310,
+    "apiPort": 6310
+  },
+  {
+    "session": 11,
+    "source": "D:\\PoulStar_new_lessons\\Side_1\\Term_1\\session_11\\Expected_End_Output_L11",
+    "files": [
+      {
+        "file": ".dockerignore",
+        "sha256": "187a8f54cb10ef40eef82f6cd0ef533dcf7016390417bcc157f2727408048cd4"
+      },
+      {
+        "file": ".env.example",
+        "sha256": "866c124f1ceb0a5832481768d56ff8db4f8aed84937b85877e04474680c5fc93"
+      },
+      {
+        "file": ".gitignore",
+        "sha256": "c12cab84594172b5a214879b767ed8c7b6a5300ea1a16c877c7611238e124fda"
+      },
+      {
+        "file": "ai.mjs",
+        "sha256": "f3f68f190538c44a672a2c691e3256b9e202e4fb68ae0ed8575782f916615f8c",
+        "origin_sha256": "d75eb43744be5f556223c9987baa2e3518ddb79c211e016b59448381c017031a",
+        "local_revision": "ai-connection-2026-11-01"
+      },
+      {
+        "file": "DEPLOYMENT_NOTES.md",
+        "sha256": "7ad70622c74a1faaa0b56b9ffdf1b14ce07992dc51c0e7e2cbefaeee81b3d69f",
+        "origin_sha256": "30f3e5593e70d4d5fbcf04be33c3607513566d0586b5c96234738fa911e6f9cf",
+        "local_revision": "teacher-readability-2026-10-21"
+      },
+      {
+        "file": "Dockerfile",
+        "sha256": "e2df9cdc2cb6e99377a7bd8e115e11b01cc293bd3b8f42ce7bafa1f017631899"
+      },
+      {
+        "file": "FINAL_HANDOFF.md",
+        "sha256": "83a4e3b30a536381b63160ef96e72ea78431622b7ba5469d124638422edcf791",
+        "origin_sha256": "bcf1d95be5546918c3ce21087f3bacaa198c355ba9bbd127fba4b2fc2c18de34",
+        "local_revision": "teacher-readability-2026-10-21"
+      },
+      {
+        "file": "index.html",
+        "sha256": "9e9c376122545f37d82b3624bcf4847e118824b26c1497674a565347c0656ec7"
+      },
+      {
+        "file": "logger.mjs",
+        "sha256": "40bfbf39318833862a0af6c45048f06f1d1c8a13153c05a73e031360a2c72317"
+      },
+      {
+        "file": "package-lock.json",
+        "sha256": "8a11f7e304aa4ba7d4d4a425a3ad45b8b5bef3de2556a81925f8519998eb18aa"
+      },
+      {
+        "file": "package.json",
+        "sha256": "e2345182dfa8c02ea98277567dc0938bf1f8e5180ac85d9f6ae79b22a7e3d478"
+      },
+      {
+        "file": "PORTABLE_DEPLOY_FA.md",
+        "sha256": "0a3929e76426ebbc4095587b93518149e692d1fa1e39c271b971c8a8ef79806f",
+        "origin_sha256": "829e62d977a1f72d2a1b6d017c3fcc4497cdba56ad54af972444876a36d21cda",
+        "local_revision": "teacher-readability-2026-10-21"
+      },
+      {
+        "file": "production-config.mjs",
+        "sha256": "cf667ce0ce89826c8f6a2ea2b63a1db12657c8138abaf47427b7b35c56a9f288"
+      },
+      {
+        "file": "QUALITY_NOTES.md",
+        "sha256": "c041c306b0c9cfea2ebb36047cf0501d159599bb63299029ba7384f8d3ec4fe6",
+        "origin_sha256": "a8c79bffb20dc64362d2cd6fabd18bb21d7ecc486a6b48eb571edcf888949208",
+        "local_revision": "teacher-readability-2026-10-21"
+      },
+      {
+        "file": "server.mjs",
+        "sha256": "215241d04a1f3a2218d00f9bc7bcd18fc5eb34cda375c8683de0e85df9902321"
+      },
+      {
+        "file": "START_HERE_FA.md",
+        "sha256": "180ccdd3f3d4705e1b344ddd03f9d0ab8ef2b173a3165576acad6affd69990fd",
+        "origin_sha256": "7263de46dfdea6d9edccd877d64b91e06a258fe43e6ba0a65c99e152ebe7bb5c",
+        "local_revision": "teacher-readability-2026-10-21"
+      },
+      {
+        "file": "SYNC_EVIDENCE.json",
+        "sha256": "44ab786a46410063e81c3313bfa1e4ab7375ff0b6ea0a73cc91721e9ef290bac"
+      },
+      {
+        "file": "tsconfig.json",
+        "sha256": "308de7f9968b7900127eda6f8b33463d14f69880f4613fe6b704cef3830551e4"
+      },
+      {
+        "file": "vite.config.ts",
+        "sha256": "a24781d8d30d4780a57466fde7ec96d43d0ec11af0ac94e0bf5630aedf6b5009"
+      },
+      {
+        "file": "before-react/index.html",
+        "sha256": "76c46f0b18fc52f1cca35404261d8a615f895ebf86449a9190a74642fd7e5ab6"
+      },
+      {
+        "file": "scripts/backup.mjs",
+        "sha256": "6ae78d4b9d7ddc7f9c9b5b33a80aa5017c5a423b730e20feb883d660ba00d20c"
+      },
+      {
+        "file": "scripts/configure-ai.mjs",
+        "sha256": "c6f41eb8e6d1f38e91fb6faa0411ff4f3c2d06c1156f09895e50880572ba228d",
+        "origin_sha256": "9bef6be82ac8b93469347e6606cf6fd957922910c33aa3ade8916f5cd35dd808",
+        "local_revision": "ai-connection-2026-11-01"
+      },
+      {
+        "file": "scripts/promote.mjs",
+        "sha256": "1916dd4a6c4fa4f3a34266c5ef41b93b9068c44369dc066249cb5cbf03213538"
+      },
+      {
+        "file": "scripts/start-lan.mjs",
+        "sha256": "c6269f1490ce9c6910f9a62498468c9f7f530274a0e3ff4172795c1e013cef0d"
+      },
+      {
+        "file": "scripts/start.mjs",
+        "sha256": "0475ff17efbc8014639c8c553cc70abbb155fa8646aee2ae7bf2215c144666e5"
+      },
+      {
+        "file": "scripts/verify-deploy.mjs",
+        "sha256": "1a83bfe36d98287cd9cdc1b3b4f05c121597a788bfa36b9a23db508d5d9af066"
+      },
+      {
+        "file": "src/api.ts",
+        "sha256": "49117eb93e94a948b18c47720f30f7f58d06c48e48684e9ac490c737f4babacc"
+      },
+      {
+        "file": "src/App.tsx",
+        "sha256": "834523a003606ab035130848a11ddd3a8c2467f020b5c3315535d0afcd605ebe"
+      },
+      {
+        "file": "src/main.tsx",
+        "sha256": "deda1aba5c9fc87ab2aee2a2443f7171a3ccfcd000fe123071daf084155ff81d"
+      },
+      {
+        "file": "src/styles.css",
+        "sha256": "b503db9108232433499c1dd829d017f23e596c691d2cd6cb6c5a92a1ff01e780"
+      },
+      {
+        "file": "src/vite-env.d.ts",
+        "sha256": "65996936fbb042915f7b74a200fcdde7e410f32a669b1ab9597cfaa4b0faddb5"
+      },
+      {
+        "file": "TEACHER_START_FA.md",
+        "sha256": "e6365ad43dae999d2fa39d6110d72e3c415da9dcbe9a7ead6f7d699069d6a10f",
+        "origin_sha256": null,
+        "local_revision": "ai-connection-2026-11-01"
+      }
+    ],
+    "webPort": 5311,
+    "apiPort": 6311
+  },
+  {
+    "session": 12,
+    "source": "D:\\PoulStar_new_lessons\\Side_1\\Term_1\\session_12\\Expected_End_Output_L12",
+    "files": [
+      {
+        "file": ".dockerignore",
+        "sha256": "187a8f54cb10ef40eef82f6cd0ef533dcf7016390417bcc157f2727408048cd4"
+      },
+      {
+        "file": ".env.example",
+        "sha256": "866c124f1ceb0a5832481768d56ff8db4f8aed84937b85877e04474680c5fc93"
+      },
+      {
+        "file": ".gitignore",
+        "sha256": "c12cab84594172b5a214879b767ed8c7b6a5300ea1a16c877c7611238e124fda"
+      },
+      {
+        "file": "ai.mjs",
+        "sha256": "f3f68f190538c44a672a2c691e3256b9e202e4fb68ae0ed8575782f916615f8c",
+        "origin_sha256": "d75eb43744be5f556223c9987baa2e3518ddb79c211e016b59448381c017031a",
+        "local_revision": "ai-connection-2026-11-01"
+      },
+      {
+        "file": "DEPLOYMENT_NOTES.md",
+        "sha256": "6f69a0a71dc7f0fdd88844c3ce21f53977c7bb9dcc9970fba5629681292103da",
+        "origin_sha256": "36368662d40c1634207373bb306322faea4479cbae0bbf4c0934713bed0f96b2",
+        "local_revision": "teacher-readability-2026-10-21"
+      },
+      {
+        "file": "Dockerfile",
+        "sha256": "e2df9cdc2cb6e99377a7bd8e115e11b01cc293bd3b8f42ce7bafa1f017631899"
+      },
+      {
+        "file": "FINAL_HANDOFF.md",
+        "sha256": "83a4e3b30a536381b63160ef96e72ea78431622b7ba5469d124638422edcf791",
+        "origin_sha256": "bcf1d95be5546918c3ce21087f3bacaa198c355ba9bbd127fba4b2fc2c18de34",
+        "local_revision": "teacher-readability-2026-10-21"
+      },
+      {
+        "file": "index.html",
+        "sha256": "9e9c376122545f37d82b3624bcf4847e118824b26c1497674a565347c0656ec7"
+      },
+      {
+        "file": "logger.mjs",
+        "sha256": "40bfbf39318833862a0af6c45048f06f1d1c8a13153c05a73e031360a2c72317"
+      },
+      {
+        "file": "package-lock.json",
+        "sha256": "8a11f7e304aa4ba7d4d4a425a3ad45b8b5bef3de2556a81925f8519998eb18aa"
+      },
+      {
+        "file": "package.json",
+        "sha256": "e2345182dfa8c02ea98277567dc0938bf1f8e5180ac85d9f6ae79b22a7e3d478"
+      },
+      {
+        "file": "PORTABLE_DEPLOY_FA.md",
+        "sha256": "0a3929e76426ebbc4095587b93518149e692d1fa1e39c271b971c8a8ef79806f",
+        "origin_sha256": "829e62d977a1f72d2a1b6d017c3fcc4497cdba56ad54af972444876a36d21cda",
+        "local_revision": "teacher-readability-2026-10-21"
+      },
+      {
+        "file": "production-config.mjs",
+        "sha256": "cf667ce0ce89826c8f6a2ea2b63a1db12657c8138abaf47427b7b35c56a9f288"
+      },
+      {
+        "file": "QUALITY_NOTES.md",
+        "sha256": "c041c306b0c9cfea2ebb36047cf0501d159599bb63299029ba7384f8d3ec4fe6",
+        "origin_sha256": "a8c79bffb20dc64362d2cd6fabd18bb21d7ecc486a6b48eb571edcf888949208",
+        "local_revision": "teacher-readability-2026-10-21"
+      },
+      {
+        "file": "server.mjs",
+        "sha256": "215241d04a1f3a2218d00f9bc7bcd18fc5eb34cda375c8683de0e85df9902321"
+      },
+      {
+        "file": "START_HERE_FA.md",
+        "sha256": "6b886226d191e1ba1354df1a461d8d4a04de7434028b42486997edc00b526203",
+        "origin_sha256": "d140bf068f32bf48f5bb0b439823c80b9cd077a96a5c619e35b5977d310bb765",
+        "local_revision": "teacher-readability-2026-10-21"
+      },
+      {
+        "file": "SYNC_EVIDENCE.json",
+        "sha256": "cf0973b345c3b1b6719b22c3b92124e562afad24db51937a8f30819e68fa918b"
+      },
+      {
+        "file": "tsconfig.json",
+        "sha256": "308de7f9968b7900127eda6f8b33463d14f69880f4613fe6b704cef3830551e4"
+      },
+      {
+        "file": "vite.config.ts",
+        "sha256": "a24781d8d30d4780a57466fde7ec96d43d0ec11af0ac94e0bf5630aedf6b5009"
+      },
+      {
+        "file": "before-react/index.html",
+        "sha256": "76c46f0b18fc52f1cca35404261d8a615f895ebf86449a9190a74642fd7e5ab6"
+      },
+      {
+        "file": "scripts/backup.mjs",
+        "sha256": "6ae78d4b9d7ddc7f9c9b5b33a80aa5017c5a423b730e20feb883d660ba00d20c"
+      },
+      {
+        "file": "scripts/configure-ai.mjs",
+        "sha256": "c6f41eb8e6d1f38e91fb6faa0411ff4f3c2d06c1156f09895e50880572ba228d",
+        "origin_sha256": "9bef6be82ac8b93469347e6606cf6fd957922910c33aa3ade8916f5cd35dd808",
+        "local_revision": "ai-connection-2026-11-01"
+      },
+      {
+        "file": "scripts/promote.mjs",
+        "sha256": "1916dd4a6c4fa4f3a34266c5ef41b93b9068c44369dc066249cb5cbf03213538"
+      },
+      {
+        "file": "scripts/start-lan.mjs",
+        "sha256": "c6269f1490ce9c6910f9a62498468c9f7f530274a0e3ff4172795c1e013cef0d"
+      },
+      {
+        "file": "scripts/start.mjs",
+        "sha256": "0475ff17efbc8014639c8c553cc70abbb155fa8646aee2ae7bf2215c144666e5"
+      },
+      {
+        "file": "scripts/verify-deploy.mjs",
+        "sha256": "1a83bfe36d98287cd9cdc1b3b4f05c121597a788bfa36b9a23db508d5d9af066"
+      },
+      {
+        "file": "src/api.ts",
+        "sha256": "49117eb93e94a948b18c47720f30f7f58d06c48e48684e9ac490c737f4babacc"
+      },
+      {
+        "file": "src/App.tsx",
+        "sha256": "834523a003606ab035130848a11ddd3a8c2467f020b5c3315535d0afcd605ebe"
+      },
+      {
+        "file": "src/main.tsx",
+        "sha256": "deda1aba5c9fc87ab2aee2a2443f7171a3ccfcd000fe123071daf084155ff81d"
+      },
+      {
+        "file": "src/styles.css",
+        "sha256": "b503db9108232433499c1dd829d017f23e596c691d2cd6cb6c5a92a1ff01e780"
+      },
+      {
+        "file": "src/vite-env.d.ts",
+        "sha256": "65996936fbb042915f7b74a200fcdde7e410f32a669b1ab9597cfaa4b0faddb5"
+      },
+      {
+        "file": "TEACHER_START_FA.md",
+        "sha256": "b609a72ac892b7107901ec10453b6ae389f1d18ae1eb5b9f79457aca8753ae6f",
+        "origin_sha256": null,
+        "local_revision": "ai-connection-2026-11-01"
+      }
+    ],
+    "webPort": 5312,
+    "apiPort": 6312
+  }
+]

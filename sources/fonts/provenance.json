@@ -1,0 +1,22 @@
+[
+  {
+    "file": "Vazirmatn-Regular.woff2",
+    "source": "https://raw.githubusercontent.com/rastikerdar/vazirmatn/v33.003/fonts/webfonts/Vazirmatn-Regular.woff2",
+    "sha256": "e382101336c6eb32cfb31381c027d02d2e0354bad08f6a395d4088beb3db3d91"
+  },
+  {
+    "file": "Vazirmatn-Bold.woff2",
+    "source": "https://raw.githubusercontent.com/rastikerdar/vazirmatn/v33.003/fonts/webfonts/Vazirmatn-Bold.woff2",
+    "sha256": "836fae7d42d83faa249bc00e0099592be98a1fa260d22d82f269b6091e585627"
+  },
+  {
+    "file": "Vazirmatn-Black.woff2",
+    "source": "https://raw.githubusercontent.com/rastikerdar/vazirmatn/v33.003/fonts/webfonts/Vazirmatn-Black.woff2",
+    "sha256": "e65a05523e6c0a434265913805746ebe6ed48af843e6126a936d06f69d7d47ad"
+  },
+  {
+    "file": "OFL.txt",
+    "source": "https://raw.githubusercontent.com/rastikerdar/vazirmatn/v33.003/OFL.txt",
+    "sha256": "17e355067c8284f47743a1ee3b1ef7ff684ff0601eda357f9353b10b3016ab31"
+  }
+]

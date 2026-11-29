@@ -1,0 +1,129 @@
+<!doctype html>
+<html lang="fa" dir="rtl">
+<head>
+  <meta charset="utf-8">
+  <meta name="viewport" content="width=device-width, initial-scale=1">
+  <title>درخواست وسایل کلاس</title>
+  <style>
+    * { box-sizing: border-box; }
+    body { margin: 0; background: #eef5f6; color: #193744; font-family: Tahoma, Arial, sans-serif; line-height: 1.8; }
+    main { max-width: 680px; margin: 44px auto; padding: 0 20px; }
+    header { background: #143647; color: white; padding: 26px; border-radius: 18px; }
+    h1 { margin: 0 0 10px; font-size: 28px; }
+    header p { margin: 0; }
+    section { background: white; border-radius: 16px; padding: 24px; margin-top: 20px; }
+    h2 { margin: 0 0 12px; font-size: 20px; }
+    label { display: block; font-weight: bold; margin-bottom: 8px; }
+    input { width: 100%; padding: 12px; border: 1px solid #9dbfc2; border-radius: 10px; font: inherit; }
+    button { background: #146d70; color: white; border: 0; border-radius: 10px; padding: 10px 22px; margin-top: 14px; font: inherit; cursor: pointer; }
+    input:focus, button:focus { outline: 3px solid #dd9e57; outline-offset: 3px; }
+    .error { color: #a8272f; margin: 10px 0 0; min-height: 0; }
+    .empty { color: #667d85; }
+    ul { list-style: none; padding: 0; margin: 0; }
+    li { padding: 12px; margin-top: 8px; background: #edf7f6; border-radius: 9px; overflow-wrap: anywhere; }
+    .note { font-size: 13px; color: #536b75; margin-top: 18px; }
+    @media (max-width: 600px) { main { margin: 20px auto; } h1 { font-size: 24px; } }
+  .request-title{display:block;font-weight:bold}
+    .status{display:inline-block;margin:10px 0 0 10px;padding:4px 10px;border-radius:20px;background:#ece2f5;color:#644588}
+    .toggle{margin-top:10px;padding:8px 14px}
+    li.done{background:#eaf4e8}
+    li.done .status{background:#d6e8d1;color:#28592d}
+    header{background:#745592}
+    body{background:#fffcf7}
+    </style>
+</head>
+<body>
+  <main>
+    <header>
+      <h1>درخواست وسایل کلاس</h1>
+      <p>اینجا می‌توانیم درخواست وسایل کلاس را ثبت کنیم.</p>
+    </header>
+    <section>
+      <form id="request-form" novalidate>
+        <label for="item-name">نام وسیله</label>
+        <input id="item-name" placeholder="مثل: کابل برای کلاس" maxlength="80" aria-required="true">
+        <p id="error-message" class="error" role="alert"></p>
+        <button type="submit">ثبت درخواست</button>
+      </form>
+    </section>
+    <section aria-labelledby="list-heading">
+      <h2 id="list-heading">درخواست‌ها</h2>
+      <label for="search-name">جست‌وجوی درخواست</label>
+      <input id="search-name" type="search" placeholder="بخشی از نام را بنویس">
+      <p id="result-count" class="note" role="status">۰ از ۰ درخواست</p>
+      <p id="no-results" class="empty" role="status" hidden>درخواستی با این نام پیدا نشد</p>
+      <p id="empty-message" class="empty">هنوز درخواستی نداریم</p>
+      <ul id="requests"></ul>
+    </section>
+    <p class="note">این نمونه آموزشی است؛ با تازه‌کردن یا بستن صفحه، درخواست‌ها پاک می‌شوند.</p>
+  </main>
+  <script>
+    const form = document.getElementById('request-form');
+    const input = document.getElementById('item-name');
+    const error = document.getElementById('error-message');
+    const list = document.getElementById('requests');
+    const empty = document.getElementById('empty-message');
+    const search = document.getElementById('search-name');
+    const noResults = document.getElementById('no-results');
+    const resultCount = document.getElementById('result-count');
+    const formatNumber = new Intl.NumberFormat('fa');
+
+    function searchText(value) {
+      return value.trim().toLocaleLowerCase('fa').replaceAll('ي', 'ی').replaceAll('ك', 'ک');
+    }
+
+    function filterRequests() {
+      const query = searchText(search.value);
+      const items = Array.from(list.children);
+      let visible = 0;
+      for (const item of items) {
+        const name = searchText(item.querySelector('.request-title').textContent);
+        const matches = name.includes(query);
+        item.hidden = !matches;
+        if (matches) visible++;
+      }
+      empty.hidden = items.length > 0;
+      noResults.hidden = items.length === 0 || visible > 0;
+      resultCount.textContent = `${formatNumber.format(visible)} از ${formatNumber.format(items.length)} درخواست`;
+    }
+    search.addEventListener('input', filterRequests);
+    form.addEventListener('submit', function (event) {
+      event.preventDefault();
+      const name = input.value.trim();
+      if (!name) {
+        error.textContent = 'نام وسیله را بنویس';
+        return;
+      }
+      const item = document.createElement('li');
+      const title = document.createElement('span');
+      title.className = 'request-title';
+      title.textContent = name;
+      const status = document.createElement('span');
+      status.className = 'status';
+      status.textContent = 'ثبت‌شده';
+      status.setAttribute('aria-live', 'polite');
+      const toggle = document.createElement('button');
+      toggle.type = 'button';
+      toggle.className = 'toggle';
+      toggle.textContent = 'انجام شد';
+      toggle.setAttribute('aria-label', 'انجام شد: ' + name);
+      toggle.setAttribute('aria-pressed', 'false');
+      let done = false;
+      toggle.addEventListener('click', function () {
+        done = !done;
+        status.textContent = done ? 'انجام‌شده' : 'ثبت‌شده';
+        toggle.textContent = done ? 'برگردان' : 'انجام شد';
+        toggle.setAttribute('aria-label', (done ? 'برگردان: ' : 'انجام شد: ') + name);
+        toggle.setAttribute('aria-pressed', String(done));
+        item.classList.toggle('done', done);
+      });
+      item.append(title, status, toggle);
+      list.appendChild(item);
+      filterRequests();
+      input.value = '';
+      error.textContent = '';
+      input.focus();
+    });
+  </script>
+</body>
+</html>

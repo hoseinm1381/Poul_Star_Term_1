@@ -1,0 +1,364 @@
+{
+  "edition": "simple",
+  "pages": 15,
+  "issues": [],
+  "fontReady": true,
+  "contentPreserved": true,
+  "navigation": {
+    "targets": [
+      {
+        "id": "s11-start",
+        "page": 1,
+        "kind": "section",
+        "title": "داستان امروز؛ این یک صفحه را اول بخوانید"
+      },
+      {
+        "id": "s11-index",
+        "page": 1,
+        "kind": "anchor",
+        "title": ""
+      },
+      {
+        "id": "s11-plan",
+        "page": 1,
+        "kind": "anchor",
+        "title": ""
+      },
+      {
+        "id": "s11-product",
+        "page": 2,
+        "kind": "section",
+        "title": "نسخهٔ قابل دسترسی برای یک کاربر دیگر"
+      },
+      {
+        "id": "s11-concept-1",
+        "page": 3,
+        "kind": "section",
+        "title": "اول روی رایانهٔ خودمان · Docker چطور برنامه را اجرا می‌کند؟"
+      },
+      {
+        "id": "s11-step-1",
+        "page": 4,
+        "kind": "section",
+        "title": "کار 1 · ممیزی بستهٔ انتشار"
+      },
+      {
+        "id": "s11-activity-audit-image",
+        "page": 4,
+        "kind": "anchor",
+        "title": ""
+      },
+      {
+        "id": "s11-scene-1",
+        "page": 4,
+        "kind": "anchor",
+        "title": ""
+      },
+      {
+        "id": "s11-prompt-audit-image",
+        "page": 4,
+        "kind": "anchor",
+        "title": ""
+      },
+      {
+        "id": "s11-prompt-audit-image-en",
+        "page": 4,
+        "kind": "anchor",
+        "title": ""
+      },
+      {
+        "id": "s11-step-2",
+        "page": 5,
+        "kind": "section",
+        "title": "کار 2 · همان فایل‌های واقعی"
+      },
+      {
+        "id": "s11-activity-stage-1",
+        "page": 5,
+        "kind": "anchor",
+        "title": ""
+      },
+      {
+        "id": "classroom-setup",
+        "page": 5,
+        "kind": "anchor",
+        "title": ""
+      },
+      {
+        "id": "s11-prompt-1",
+        "page": 5,
+        "kind": "anchor",
+        "title": ""
+      },
+      {
+        "id": "s11-prompt-1-en",
+        "page": 5,
+        "kind": "anchor",
+        "title": ""
+      },
+      {
+        "id": "s11-concept-2",
+        "page": 6,
+        "kind": "section",
+        "title": "از رایانه تا سرور · برنامه را چطور باز کنیم؟"
+      },
+      {
+        "id": "s11-concept-3",
+        "page": 7,
+        "kind": "section",
+        "title": "داده کجا می‌ماند؟ · اجرای نمونه روی میزبان"
+      },
+      {
+        "id": "s11-concept-4",
+        "page": 8,
+        "kind": "section",
+        "title": "نمونهٔ استقرار در فایبر · از مخزن تا نشانی عمومی"
+      },
+      {
+        "id": "s11-step-3",
+        "page": 9,
+        "kind": "section",
+        "title": "کار 3 · تنظیم قابل ردیابی"
+      },
+      {
+        "id": "s11-activity-stage-2",
+        "page": 9,
+        "kind": "anchor",
+        "title": ""
+      },
+      {
+        "id": "s11-scene-2",
+        "page": 9,
+        "kind": "anchor",
+        "title": ""
+      },
+      {
+        "id": "s11-prompt-2",
+        "page": 9,
+        "kind": "anchor",
+        "title": ""
+      },
+      {
+        "id": "s11-prompt-2-en",
+        "page": 9,
+        "kind": "anchor",
+        "title": ""
+      },
+      {
+        "id": "s11-step-4",
+        "page": 10,
+        "kind": "section",
+        "title": "کار 4 · شاهد واقعی از دستگاه دوم"
+      },
+      {
+        "id": "s11-activity-online-smoke",
+        "page": 10,
+        "kind": "anchor",
+        "title": ""
+      },
+      {
+        "id": "s11-prompt-online-smoke",
+        "page": 10,
+        "kind": "anchor",
+        "title": ""
+      },
+      {
+        "id": "s11-prompt-online-smoke-en",
+        "page": 10,
+        "kind": "anchor",
+        "title": ""
+      },
+      {
+        "id": "s11-step-5",
+        "page": 11,
+        "kind": "section",
+        "title": "کار 5 · راه‌اندازی دوباره و خواندن همان داده"
+      },
+      {
+        "id": "s11-activity-stage-3",
+        "page": 11,
+        "kind": "anchor",
+        "title": ""
+      },
+      {
+        "id": "s11-scene-3",
+        "page": 11,
+        "kind": "anchor",
+        "title": ""
+      },
+      {
+        "id": "s11-prompt-3",
+        "page": 11,
+        "kind": "anchor",
+        "title": ""
+      },
+      {
+        "id": "s11-prompt-3-en",
+        "page": 11,
+        "kind": "anchor",
+        "title": ""
+      },
+      {
+        "id": "s11-step-6",
+        "page": 12,
+        "kind": "section",
+        "title": "کار 6 · انتشار دوباره و تحویل شواهد"
+      },
+      {
+        "id": "s11-activity-redeploy-proof",
+        "page": 12,
+        "kind": "anchor",
+        "title": ""
+      },
+      {
+        "id": "s11-prompt-redeploy-proof",
+        "page": 12,
+        "kind": "anchor",
+        "title": ""
+      },
+      {
+        "id": "s11-prompt-redeploy-proof-en",
+        "page": 12,
+        "kind": "anchor",
+        "title": ""
+      },
+      {
+        "id": "s11-required-project-1",
+        "page": 13,
+        "kind": "section",
+        "title": "تکلیف الزامی بین جلسه‌های ۱۱ و ۱۲؛ یک پروژهٔ تازه با کمک AI"
+      },
+      {
+        "id": "s11-required-project-2",
+        "page": 14,
+        "kind": "section",
+        "title": "پیام شروع پروژه و آمادگی ارائه"
+      },
+      {
+        "id": "spoken-1-11-7",
+        "page": 14,
+        "kind": "anchor",
+        "title": ""
+      },
+      {
+        "id": "spoken-1-11-7-en",
+        "page": 14,
+        "kind": "anchor",
+        "title": ""
+      },
+      {
+        "id": "s11-handoff",
+        "page": 15,
+        "kind": "section",
+        "title": "پایان جلسه؛ آزمون، تحویل و قدم بعد"
+      }
+    ],
+    "links": [
+      {
+        "target": "classroom-setup",
+        "page": 1,
+        "kind": "route",
+        "from": ""
+      },
+      {
+        "target": "s11-start",
+        "page": 1,
+        "kind": "route",
+        "from": ""
+      },
+      {
+        "target": "s11-start",
+        "page": 2,
+        "kind": "route",
+        "from": ""
+      },
+      {
+        "target": "s11-start",
+        "page": 3,
+        "kind": "route",
+        "from": ""
+      },
+      {
+        "target": "s11-start",
+        "page": 4,
+        "kind": "route",
+        "from": ""
+      },
+      {
+        "target": "s11-start",
+        "page": 5,
+        "kind": "route",
+        "from": ""
+      },
+      {
+        "target": "s11-start",
+        "page": 6,
+        "kind": "route",
+        "from": ""
+      },
+      {
+        "target": "s11-start",
+        "page": 7,
+        "kind": "route",
+        "from": ""
+      },
+      {
+        "target": "s11-start",
+        "page": 8,
+        "kind": "route",
+        "from": ""
+      },
+      {
+        "target": "s11-start",
+        "page": 9,
+        "kind": "route",
+        "from": ""
+      },
+      {
+        "target": "s11-start",
+        "page": 10,
+        "kind": "route",
+        "from": ""
+      },
+      {
+        "target": "s11-start",
+        "page": 11,
+        "kind": "route",
+        "from": ""
+      },
+      {
+        "target": "s11-start",
+        "page": 12,
+        "kind": "route",
+        "from": ""
+      },
+      {
+        "target": "s11-start",
+        "page": 13,
+        "kind": "route",
+        "from": ""
+      },
+      {
+        "target": "s11-start",
+        "page": 14,
+        "kind": "route",
+        "from": ""
+      },
+      {
+        "target": "s11-start",
+        "page": 15,
+        "kind": "route",
+        "from": ""
+      }
+    ],
+    "roundTrips": 0
+  },
+  "failedRequests": [],
+  "portableCompanionLinks": 4,
+  "internalPdfLinks": 19,
+  "pdfNamedDestinations": 2,
+  "contextRoundTrips": 0,
+  "nativePdfNavigation": true,
+  "renderedGuidePages": 15,
+  "embeddedCompanions": 0
+}

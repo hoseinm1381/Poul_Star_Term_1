@@ -1,0 +1,183 @@
+{
+  "edition": "2026-11-04-content-completion",
+  "term": 1,
+  "primaryGuides": [
+    {
+      "session": 1,
+      "pdf": "Poulstar_T1_Session_01_First_App_Teacher_Guide.pdf",
+      "pages": 8,
+      "sha256": "0a7b9955424ea8cfa8720ce9af1f95c4dba3c53cb399f981b965114d187ba847"
+    },
+    {
+      "session": 2,
+      "pdf": "Poulstar_T1_Session_02_Status_Tracking_Teacher_Guide.pdf",
+      "pages": 9,
+      "sha256": "1280c94f0b34bd7c41eff82f918943547774ab924fb35d1a1301fd31d65f789e"
+    },
+    {
+      "session": 3,
+      "pdf": "Poulstar_T1_Session_03_Edit_And_Safety_Teacher_Guide.pdf",
+      "pages": 6,
+      "sha256": "bdba8e9556e73a8106ca91bcecb4f269f002a74bd7da1fcc293060e5001d32b7"
+    },
+    {
+      "session": 4,
+      "pdf": "Poulstar_T1_Session_04_MultiPage_UX_Teacher_Guide.pdf",
+      "pages": 9,
+      "sha256": "14a663663b630dddbd7db1d792055a30f9ba518886095504827492e874ce9aa1"
+    },
+    {
+      "session": 5,
+      "pdf": "Poulstar_T1_Session_05_React_Migration_Teacher_Guide.pdf",
+      "pages": 9,
+      "sha256": "e4930e54981355a7b3e209d05766f55609a732cc4317bf926631a68efbd1f7eb"
+    },
+    {
+      "session": 6,
+      "pdf": "Poulstar_T1_Session_06_Local_API_Database_Teacher_Guide.pdf",
+      "pages": 9,
+      "sha256": "cb7a8176f7f13827607400d52fe5d923cf2a38a1ab404ebda3932c2160824c57"
+    },
+    {
+      "session": 7,
+      "pdf": "Poulstar_T1_Session_07_User_Accounts_Teacher_Guide.pdf",
+      "pages": 9,
+      "sha256": "5ddfa06be619264b06a0138e80d188c5b06009880c7cf538955bd99a4b644d2f"
+    },
+    {
+      "session": 8,
+      "pdf": "Poulstar_T1_Session_08_AI_Integration_Teacher_Guide.pdf",
+      "pages": 10,
+      "sha256": "4ea3b65fa55af4a0fff80c5a3cb571331714f96307a565d24fa2324f8a1fe6bb"
+    },
+    {
+      "session": 9,
+      "pdf": "Poulstar_T1_Session_09_Reliability_Debugging_Teacher_Guide.pdf",
+      "pages": 11,
+      "sha256": "4705f6b831a496315b43ab58455cf7a7f6a997c97d68c2b9924b7415e3e0dbce"
+    },
+    {
+      "session": 10,
+      "pdf": "Poulstar_T1_Session_10_User_Testing_Feedback_Teacher_Guide.pdf",
+      "pages": 9,
+      "sha256": "1dbdde0d3259c602c9921a8e7ec153adde08d5b7e4857f7b470768f812664805"
+    },
+    {
+      "session": 11,
+      "pdf": "Poulstar_T1_Session_11_Cloud_Deployment_Teacher_Guide.pdf",
+      "pages": 14,
+      "sha256": "9e02600bb981429fb7d551c1115604d73c7f47e6018e8d3a5a9514121dce5024"
+    },
+    {
+      "session": 12,
+      "pdf": "Poulstar_T1_Session_12_Term_Finale_Presentation_Teacher_Guide.pdf",
+      "pages": 12,
+      "sha256": "716b4819ba22347711bc0baab4906d0db7dc0f35bdd76cab3c043c43d1f308a3"
+    }
+  ],
+  "handbook": "CURRICULUM_COMPLETION_FA.pdf",
+  "teacherPilot": "not_run",
+  "hostDeployment": "not_run",
+  "newLiveApiCalls": 0,
+  "style": "existing styles retained byte-for-byte",
+  "preservation": {
+    "teachingHtmlDocuments": 72,
+    "displayedLanguagePairs": 532,
+    "preservedEducationalParagraphs": 13012,
+    "protectedProductFiles": 2408,
+    "unchangedMainGuidePages": {
+      "1": 79,
+      "2": 86
+    },
+    "unchangedSummaryPdfs": 24,
+    "exerciseCount": 120
+  },
+  "scope": "Adapted V18: ready API, lexical retrieval, fixed workflow; no local model/vector engine/iterative model loop claim",
+  "rebuild": "curriculum_revision/rebuild.py from distribution root",
+  "historicalReports": "Earlier release reports remain as historical evidence, not current-edition acceptance.",
+  "consistencyRevision": "2026-11-04-audience-metadata-fix",
+  "detailedGuides": [
+    {
+      "session": 1,
+      "pdf": "companions/session_01/Poulstar_L1_From_Zero_Teacher_FA_V1.pdf",
+      "pages": 24,
+      "sha256": "af0ea1bc521cedad16485a244b461e4c1efe2411e18860d220f96e630a13a9f4"
+    },
+    {
+      "session": 2,
+      "pdf": "companions/session_02/Poulstar_L2_From_Zero_Teacher_FA_V1.pdf",
+      "pages": 26,
+      "sha256": "df4de0e283de1341e9eaf5d1c52c2cb85e9972b6736199fd2000df2794a2b54a"
+    },
+    {
+      "session": 3,
+      "pdf": "companions/session_03/Poulstar_L3_From_Zero_Teacher_FA_V1.pdf",
+      "pages": 20,
+      "sha256": "823b98a4c2ebcb3104b42d07a080ad3c42fe01497462d1f2fa0b162830c87363"
+    },
+    {
+      "session": 4,
+      "pdf": "companions/session_04/Poulstar_L4_From_Zero_Teacher_FA_V1.pdf",
+      "pages": 26,
+      "sha256": "43dab75ae3fe45235d9a2aa63aa04506f2877d61f26aef3cb4495dd2eff230b8"
+    },
+    {
+      "session": 5,
+      "pdf": "companions/session_05/Poulstar_L5_From_Zero_Teacher_FA_V1.pdf",
+      "pages": 25,
+      "sha256": "4fc9f0adfc54a5430cff3d0460f687a5ba97c1bc33220c7f60865133ff8f9596"
+    },
+    {
+      "session": 6,
+      "pdf": "companions/session_06/Poulstar_L6_From_Zero_Teacher_FA_V1.pdf",
+      "pages": 26,
+      "sha256": "436214d3dfb7aa9b3474d1c12a0633f65851653bce3c3b127013268acfc32877"
+    },
+    {
+      "session": 7,
+      "pdf": "companions/session_07/Poulstar_L7_From_Zero_Teacher_FA_V1.pdf",
+      "pages": 28,
+      "sha256": "af4476a2b7591d147da5188729ccf3142651eb85b5f712f664c62b1e663d5f7f"
+    },
+    {
+      "session": 8,
+      "pdf": "companions/session_08/Poulstar_L8_From_Zero_Teacher_FA_V2.pdf",
+      "pages": 29,
+      "sha256": "ce16f7389745726c79bf5ca306510c4bbb3df6610b8093f7069c5e78f0ab23c8"
+    },
+    {
+      "session": 9,
+      "pdf": "companions/session_09/Poulstar_L9_From_Zero_Teacher_FA_V2.pdf",
+      "pages": 28,
+      "sha256": "477d672af07d11b625f27a49a214cbe69f44fc308462c88618ebcb09e164de6a"
+    },
+    {
+      "session": 10,
+      "pdf": "companions/session_10/Poulstar_L10_From_Zero_Teacher_FA_V1.pdf",
+      "pages": 27,
+      "sha256": "958e070321348ef2463bbb79e3b5ec5ff414b57df4a23daab31d88aeaa59110d"
+    },
+    {
+      "session": 11,
+      "pdf": "companions/session_11/Poulstar_L11_From_Zero_Teacher_FA_V1.pdf",
+      "pages": 34,
+      "sha256": "c5a645fe3415ee7564e3ad5c9f5cbb3dcfddfdf4f9d813a5c772169bde6ff5e4"
+    },
+    {
+      "session": 12,
+      "pdf": "companions/session_12/Poulstar_L12_From_Zero_Teacher_FA_V2.pdf",
+      "pages": 28,
+      "sha256": "173578ad476fdf22bf24f77e076a526021358b455a191631c5b6c79f5d64c738"
+    }
+  ],
+  "mainGuidePolicy": "Minimum sufficient classroom route; repeated completion prose retained in detailed companions.",
+  "promptEdition": "2026-11-04-conversational-bilingual",
+  "promptLanguages": [
+    "fa",
+    "en"
+  ],
+  "teacherGuidanceRevision": "2026-11-15-teacher-guidance",
+  "detailedTeachingFlowRevision": "2026-11-15",
+  "teacherExecutionRevision": "2026-11-15",
+  "classroomToolsRevision": "2026-11-15"
+}

@@ -1,0 +1,417 @@
+{
+  "edition": "simple",
+  "date": "2026-10-22",
+  "update": "Restore essential teacher explanations across all 12 PDFs",
+  "reviewedSessions": [
+    1,
+    2,
+    3,
+    4,
+    5,
+    6,
+    7,
+    8,
+    9,
+    10,
+    11,
+    12
+  ],
+  "pageRangeRequested": [
+    4,
+    9
+  ],
+  "pageRangeActual": [
+    5,
+    9
+  ],
+  "mainGuides": 12,
+  "mainGuidePages": 72,
+  "storyPages": 12,
+  "exerciseCount": 60,
+  "optionalCompanionPdfsPreserved": 36,
+  "deleted": 0,
+  "fullPrivateBackup": "D:\\PoulStar_new_lessons\\output\\teacher_essential_review_20261022\\before_complete_private.zip",
+  "files": [
+    {
+      "path": "BUILD_README.txt",
+      "before_sha256": "c25cb92f701535d95a4bb726f90f65079dc39363db738c6738afcbc0929e11cd",
+      "after_sha256": "c57f14f6faa5b3467192f4016b6335fde58d866fc11642af3f849a4088be9f0e",
+      "bytes": 2088
+    },
+    {
+      "path": "Poulstar_T1_Session_01_First_App_Teacher_Guide.pdf",
+      "before_sha256": "3e67caaec8620fdc490e261498652b48ea466928dc68c5546c374c3184712e10",
+      "after_sha256": "ff3f11274c36c72f192cec9423c7c3bdb24bd88375bdc0b1e078c8a9254e12c5",
+      "bytes": 157744
+    },
+    {
+      "path": "Poulstar_T1_Session_02_Status_Tracking_Teacher_Guide.pdf",
+      "before_sha256": "7e4ac2dc9ef521268e58c5ade11b0e406d67ff44e516e178016baf6f407b57b3",
+      "after_sha256": "a55ec6ce9f3c426968cbf5f41409cd77aff3393c51ada56e26af3008b6e9d5e6",
+      "bytes": 144224
+    },
+    {
+      "path": "Poulstar_T1_Session_03_Edit_And_Safety_Teacher_Guide.pdf",
+      "before_sha256": "b75be56c76aff0152f2b9b4b8c5db404ae54421f6eae77f80fd8714195ac1913",
+      "after_sha256": "5bb5197900fc7082f5fb9e74cad9674ba017013e10e2e18d871c4520899a2cf4",
+      "bytes": 142503
+    },
+    {
+      "path": "Poulstar_T1_Session_04_MultiPage_UX_Teacher_Guide.pdf",
+      "before_sha256": "e5510311312c7b719d5cc62417129fcc08fd9a266aba1aee0e7ec9510a589528",
+      "after_sha256": "ba6f48485c1e30f07ef28c230ca52b7476ab6dcd85b141ce11c2ce9e65fa46f8",
+      "bytes": 146211
+    },
+    {
+      "path": "Poulstar_T1_Session_05_React_Migration_Teacher_Guide.pdf",
+      "before_sha256": "d8c988379f60fb23f6b8c859eee86816dca153c985493b3294e03e0bd9401fec",
+      "after_sha256": "c8c6b58a71dddd7a7207f40d4aa3123d91a0761ea24b9625c7a18e6292da8613",
+      "bytes": 157959
+    },
+    {
+      "path": "Poulstar_T1_Session_06_Local_API_Database_Teacher_Guide.pdf",
+      "before_sha256": "f40063b04dd7091b26f72701811b1a400b259890f97fe14b71efd81da756dff0",
+      "after_sha256": "ee29109537ec0f9a43692d16d3f3e3471531cf28df0e8bc2105408fe26304347",
+      "bytes": 145601
+    },
+    {
+      "path": "Poulstar_T1_Session_07_User_Accounts_Teacher_Guide.pdf",
+      "before_sha256": "6deb687f09d8efd8a76f5cd9db76a9813c47118f3e653a7ba374b151c7f0cb01",
+      "after_sha256": "43e575b582b6222dfc24507aa95fcde8d245838f9d3137c4214b2285bee0ef89",
+      "bytes": 156788
+    },
+    {
+      "path": "Poulstar_T1_Session_08_AI_Integration_Teacher_Guide.pdf",
+      "before_sha256": "aba96d244b8bdd2bcc7de783b167b36cc35d5941e9092acf5b66549346d045eb",
+      "after_sha256": "b1b6f172ac445b50097d69cc56491f316d3499b388889970b728b844e228e337",
+      "bytes": 170298
+    },
+    {
+      "path": "Poulstar_T1_Session_09_Reliability_Debugging_Teacher_Guide.pdf",
+      "before_sha256": "81399431ff7f8c07df94036e29a6624a925a29e4d5800726c233db89158ef425",
+      "after_sha256": "edbb89e0b0cd2713e62fd07a204884bbd4ce1938394720eb4cc2cfd5ffac85a4",
+      "bytes": 150927
+    },
+    {
+      "path": "Poulstar_T1_Session_10_User_Testing_Feedback_Teacher_Guide.pdf",
+      "before_sha256": "133c0a3c2fe9bfbc3497bbe7a6874b7cd9c118d2141f50c5fdb84f84ed190e0b",
+      "after_sha256": "8073db03de9402435541a9a0591023e955f16e50b8cb45fd4bb474a59e1ea0bc",
+      "bytes": 150424
+    },
+    {
+      "path": "Poulstar_T1_Session_11_Cloud_Deployment_Teacher_Guide.pdf",
+      "before_sha256": "59e07e5b0f7ec44a853677068ce1b83a10fe0cc8b403f7a4fde9f5373fab5225",
+      "after_sha256": "796060c090df633b3102f79f03d75062293215d4b6c98a26c623ceec57f0ecb1",
+      "bytes": 152880
+    },
+    {
+      "path": "Poulstar_T1_Session_12_Term_Finale_Presentation_Teacher_Guide.pdf",
+      "before_sha256": "7d29f7a070072c19dc08a9523331834516a620f308dc87e6a2fa643b1be78c1b",
+      "after_sha256": "02e6629d4d88f2fcb8a7cbbe3dd3e20aa3c1c18fe2538958a86f154928b32e4d",
+      "bytes": 174925
+    },
+    {
+      "path": "REVISION_NOTES.txt",
+      "before_sha256": "77a1a67a4b2538e991461e1689319a9c346db7817278a7bdaba641c2e8e547a9",
+      "after_sha256": "e57d3a5f1b4060424ab3bb215ed2331e15230bedf745677a8fb076041237ada5",
+      "bytes": 12036
+    },
+    {
+      "path": "START_HERE.html",
+      "before_sha256": "77aaf5333b3d94a72ce1b7237b68d586acc7e0df17252b9dd568e748acd84449",
+      "after_sha256": "9a46813fcc21ab7d130c005c63f5202407fe3c53034f472a62d658ee1ceea9b2",
+      "bytes": 14636
+    },
+    {
+      "path": "UPDATE_REPORT.html",
+      "before_sha256": "3fe4f9167c334c507b4087a7d7eb26a4bb2ea9b6e13467b61314ec6d4cdb15d7",
+      "after_sha256": "9e19aca84f48f60fc27d3e7825cdb92be410e8c455223d8ecab428af40791918",
+      "bytes": 5859
+    },
+    {
+      "path": "sources/Poulstar_T1_Session_01_First_App_Teacher_Guide.html",
+      "before_sha256": "da7905f40498b96561b9ac5d7d7e0d9dacf1ca747faad011845454a31fe0ee42",
+      "after_sha256": "4259e3b55e7229111c87b830ce39a2f5883ec9306903d95f3d1b1d7cd224db7a",
+      "bytes": 18502
+    },
+    {
+      "path": "sources/Poulstar_T1_Session_01_Teacher_Guide.html",
+      "before_sha256": "da7905f40498b96561b9ac5d7d7e0d9dacf1ca747faad011845454a31fe0ee42",
+      "after_sha256": "4259e3b55e7229111c87b830ce39a2f5883ec9306903d95f3d1b1d7cd224db7a",
+      "bytes": 18502
+    },
+    {
+      "path": "sources/Poulstar_T1_Session_02_Status_Tracking_Teacher_Guide.html",
+      "before_sha256": "042bdcce59afd80d9d79ddb474d4fb3d0d01d773bcaadcae3df03f50eed08e51",
+      "after_sha256": "ee76fe8c11277074474e6e76dd5e6e9dd33dc6d24bb56bbe955eb8a7b372fb33",
+      "bytes": 14715
+    },
+    {
+      "path": "sources/Poulstar_T1_Session_02_Teacher_Guide.html",
+      "before_sha256": "042bdcce59afd80d9d79ddb474d4fb3d0d01d773bcaadcae3df03f50eed08e51",
+      "after_sha256": "ee76fe8c11277074474e6e76dd5e6e9dd33dc6d24bb56bbe955eb8a7b372fb33",
+      "bytes": 14715
+    },
+    {
+      "path": "sources/Poulstar_T1_Session_03_Edit_And_Safety_Teacher_Guide.html",
+      "before_sha256": "ad0313722e89425e08955b12bd02458068d77775dada123886c1ac6f2d745a8b",
+      "after_sha256": "72a23a755570c4bd088a372324a0beb8ae77bd8e6dd134f3e21b3704e0035d03",
+      "bytes": 14964
+    },
+    {
+      "path": "sources/Poulstar_T1_Session_03_Teacher_Guide.html",
+      "before_sha256": "ad0313722e89425e08955b12bd02458068d77775dada123886c1ac6f2d745a8b",
+      "after_sha256": "72a23a755570c4bd088a372324a0beb8ae77bd8e6dd134f3e21b3704e0035d03",
+      "bytes": 14964
+    },
+    {
+      "path": "sources/Poulstar_T1_Session_04_MultiPage_UX_Teacher_Guide.html",
+      "before_sha256": "dacd9a4ecbc43fc651c11ebbbf159dfaafab9786d9a478d6925753173a323b65",
+      "after_sha256": "81f090426e80e50fcd50d03682400eadab7e3e48b1d7accb63b629f88b0f9ae5",
+      "bytes": 13142
+    },
+    {
+      "path": "sources/Poulstar_T1_Session_04_Teacher_Guide.html",
+      "before_sha256": "dacd9a4ecbc43fc651c11ebbbf159dfaafab9786d9a478d6925753173a323b65",
+      "after_sha256": "81f090426e80e50fcd50d03682400eadab7e3e48b1d7accb63b629f88b0f9ae5",
+      "bytes": 13142
+    },
+    {
+      "path": "sources/Poulstar_T1_Session_05_React_Migration_Teacher_Guide.html",
+      "before_sha256": "b09f5aa9bde63809f99d36201acbf3c2e7098a138db048529cea6a834d650bc3",
+      "after_sha256": "1bfd21af7f648a4a341a72871f133ec8a55c99e4af889b648f200d066605aaeb",
+      "bytes": 14560
+    },
+    {
+      "path": "sources/Poulstar_T1_Session_05_Teacher_Guide.html",
+      "before_sha256": "b09f5aa9bde63809f99d36201acbf3c2e7098a138db048529cea6a834d650bc3",
+      "after_sha256": "1bfd21af7f648a4a341a72871f133ec8a55c99e4af889b648f200d066605aaeb",
+      "bytes": 14560
+    },
+    {
+      "path": "sources/Poulstar_T1_Session_06_Local_API_Database_Teacher_Guide.html",
+      "before_sha256": "687c4921b6edf054091f5033cddb84316df47b33a1d5df10fec6e8d67ef621c8",
+      "after_sha256": "c1cd59a548021a4cb151abb0196d529cb2048fba42c8fa87550cee2f530bf1e8",
+      "bytes": 16387
+    },
+    {
+      "path": "sources/Poulstar_T1_Session_06_Teacher_Guide.html",
+      "before_sha256": "687c4921b6edf054091f5033cddb84316df47b33a1d5df10fec6e8d67ef621c8",
+      "after_sha256": "c1cd59a548021a4cb151abb0196d529cb2048fba42c8fa87550cee2f530bf1e8",
+      "bytes": 16387
+    },
+    {
+      "path": "sources/Poulstar_T1_Session_07_Teacher_Guide.html",
+      "before_sha256": "c3e90c0679248d5e6bebe68d497fb36d1717bce3204fcd4ca932b46269f3653d",
+      "after_sha256": "51807c11f04e769d1a4dff64ec5321ede5c4d6b92698bdc2f1bb36efc5c08655",
+      "bytes": 19449
+    },
+    {
+      "path": "sources/Poulstar_T1_Session_07_User_Accounts_Teacher_Guide.html",
+      "before_sha256": "c3e90c0679248d5e6bebe68d497fb36d1717bce3204fcd4ca932b46269f3653d",
+      "after_sha256": "51807c11f04e769d1a4dff64ec5321ede5c4d6b92698bdc2f1bb36efc5c08655",
+      "bytes": 19449
+    },
+    {
+      "path": "sources/Poulstar_T1_Session_08_AI_Integration_Teacher_Guide.html",
+      "before_sha256": "39d20551309cbf54d933cf912d3ba6c6824647e9ff50e7348ed2041b8e28d220",
+      "after_sha256": "971b2abd9dcd178db32637d953aa6f5c3fa460f2c6ad7fe5bc9216c115e0a04a",
+      "bytes": 21795
+    },
+    {
+      "path": "sources/Poulstar_T1_Session_08_Teacher_Guide.html",
+      "before_sha256": "39d20551309cbf54d933cf912d3ba6c6824647e9ff50e7348ed2041b8e28d220",
+      "after_sha256": "971b2abd9dcd178db32637d953aa6f5c3fa460f2c6ad7fe5bc9216c115e0a04a",
+      "bytes": 21795
+    },
+    {
+      "path": "sources/Poulstar_T1_Session_09_Reliability_Debugging_Teacher_Guide.html",
+      "before_sha256": "40b3e9b33c757ad1f6d6fe211481da2ca74a633e278dd08dca403d01fc8d94a0",
+      "after_sha256": "1c9deec47053bdbdf13d0b21f7538e7aa9a7d3854f6f3ea59cfffd0ccd3cacc0",
+      "bytes": 16591
+    },
+    {
+      "path": "sources/Poulstar_T1_Session_09_Teacher_Guide.html",
+      "before_sha256": "40b3e9b33c757ad1f6d6fe211481da2ca74a633e278dd08dca403d01fc8d94a0",
+      "after_sha256": "1c9deec47053bdbdf13d0b21f7538e7aa9a7d3854f6f3ea59cfffd0ccd3cacc0",
+      "bytes": 16591
+    },
+    {
+      "path": "sources/Poulstar_T1_Session_10_Teacher_Guide.html",
+      "before_sha256": "08f67a0c6657eaff9b6a4a819d0cec07ff0416c00bca14ae97993975c2a97946",
+      "after_sha256": "a11d8e51aae83a74c7a099eb8e67d84d05a14bdd83b18eca7c504f3019f1e435",
+      "bytes": 16097
+    },
+    {
+      "path": "sources/Poulstar_T1_Session_10_User_Testing_Feedback_Teacher_Guide.html",
+      "before_sha256": "08f67a0c6657eaff9b6a4a819d0cec07ff0416c00bca14ae97993975c2a97946",
+      "after_sha256": "a11d8e51aae83a74c7a099eb8e67d84d05a14bdd83b18eca7c504f3019f1e435",
+      "bytes": 16097
+    },
+    {
+      "path": "sources/Poulstar_T1_Session_11_Cloud_Deployment_Teacher_Guide.html",
+      "before_sha256": "915247f24c7a2064bb0e33fdc86a0d3eb9f2ec46fcb8b60cee15b12c18442289",
+      "after_sha256": "d62ff37c7879e37931cc6d895f61e51dbca4142850bec235f7c385b7a3c38793",
+      "bytes": 20263
+    },
+    {
+      "path": "sources/Poulstar_T1_Session_11_Teacher_Guide.html",
+      "before_sha256": "915247f24c7a2064bb0e33fdc86a0d3eb9f2ec46fcb8b60cee15b12c18442289",
+      "after_sha256": "d62ff37c7879e37931cc6d895f61e51dbca4142850bec235f7c385b7a3c38793",
+      "bytes": 20263
+    },
+    {
+      "path": "sources/Poulstar_T1_Session_12_Teacher_Guide.html",
+      "before_sha256": "f5fab6fca3004d71b6d53902cf552550dcfb28e76b586d7f4a0b93da19f18f6f",
+      "after_sha256": "84d02727758800e10a5e70c859a3d953ccdd605df54fe25893d6ded8dd165dc0",
+      "bytes": 23430
+    },
+    {
+      "path": "sources/Poulstar_T1_Session_12_Term_Finale_Presentation_Teacher_Guide.html",
+      "before_sha256": "f5fab6fca3004d71b6d53902cf552550dcfb28e76b586d7f4a0b93da19f18f6f",
+      "after_sha256": "84d02727758800e10a5e70c859a3d953ccdd605df54fe25893d6ded8dd165dc0",
+      "bytes": 23430
+    },
+    {
+      "path": "sources/build_checks/Poulstar_T1_Session_01_First_App_Teacher_Guide.json",
+      "before_sha256": "806ca394782e7f30f1b3c21285fb818514623a68e4b025e21bcbaf2a674efd23",
+      "after_sha256": "1b27d2b02a60b8141814f48a7f99ea120eb2112248500718bfaf97a814795835",
+      "bytes": 4186
+    },
+    {
+      "path": "sources/build_checks/Poulstar_T1_Session_02_Status_Tracking_Teacher_Guide.json",
+      "before_sha256": "98ab8fd7087867919502c5bcb5def4e6b2570d5274de24f652745a6cba5c5cb5",
+      "after_sha256": "ebb32ca4493dd0b53fb311388602f6992c1689737be65c17b70cea3f5465fc8b",
+      "bytes": 3596
+    },
+    {
+      "path": "sources/build_checks/Poulstar_T1_Session_03_Edit_And_Safety_Teacher_Guide.json",
+      "before_sha256": "7b0c01eb6858752cdfa77741d0c75421be274477cce4c573688befd22c43eea9",
+      "after_sha256": "2df4de95f94315ca7427f56e73c5d361dc3fb82c02d4c41534a2e93ff684cd77",
+      "bytes": 3241
+    },
+    {
+      "path": "sources/build_checks/Poulstar_T1_Session_04_MultiPage_UX_Teacher_Guide.json",
+      "before_sha256": "7c7272bccd7b6abee853ed6d26a15fe226935f3a7bcedecbd8bc8f95dfa4419a",
+      "after_sha256": "98983537de37e602983be18041b3ef21721381003760f3d6b1db028f44966f7a",
+      "bytes": 3196
+    },
+    {
+      "path": "sources/build_checks/Poulstar_T1_Session_05_React_Migration_Teacher_Guide.json",
+      "before_sha256": "8e7b8c15d4ca9a25217cc0aad48e3ecb0f0ec145e229e14aaf7da7d393dfa050",
+      "after_sha256": "ccdcd8c3c0fe0f02c85849869fffa3e4594f4e3d3fc5d1d4c1ad192a28ff3d61",
+      "bytes": 3192
+    },
+    {
+      "path": "sources/build_checks/Poulstar_T1_Session_06_Local_API_Database_Teacher_Guide.json",
+      "before_sha256": "49a888bfea779461500ce1d7447ecbd565e6a70d87ebc9cf4a25aa79b5f56209",
+      "after_sha256": "c006a49da5e0c8d6f420cc72cf90f80557eb41b471aaec0d21f082f847b4ba9f",
+      "bytes": 3168
+    },
+    {
+      "path": "sources/build_checks/Poulstar_T1_Session_07_User_Accounts_Teacher_Guide.json",
+      "before_sha256": "b1d5807ad27f5b4e6114ca9ea202efe9c0ab12821d668784228351a94f9bbed1",
+      "after_sha256": "99d8474e36ee63f699447337ce3acde6b606c0cd0ab51a021d6bb689e7a2d818",
+      "bytes": 3797
+    },
+    {
+      "path": "sources/build_checks/Poulstar_T1_Session_08_AI_Integration_Teacher_Guide.json",
+      "before_sha256": "4bdaa6c3e27be03c39e16cc42b1377af63a4dd466905adaed5aec22d4a7b6f2a",
+      "after_sha256": "ad0824ffb41e9e2ab913ce94ac3e512a146a532695f6b31a6cd3e60826cfa095",
+      "bytes": 4394
+    },
+    {
+      "path": "sources/build_checks/Poulstar_T1_Session_09_Reliability_Debugging_Teacher_Guide.json",
+      "before_sha256": "cd93c5c2bebc74bb8bfd98c6eaefbaac5f61a2048168e7a1f834d216451e2a40",
+      "after_sha256": "d94a72f30cfc85f9ecd017012e693175534fdc42af6b4191ad00f353a782b435",
+      "bytes": 3600
+    },
+    {
+      "path": "sources/build_checks/Poulstar_T1_Session_10_User_Testing_Feedback_Teacher_Guide.json",
+      "before_sha256": "3c5a5030ad66224bd8b59f72dde68b5a78445bc45596217660cb7b83e0be7bee",
+      "after_sha256": "899ad31860d5122a18693f6bae7bde62b0672ca161eab124883c1fd6d7912bf5",
+      "bytes": 3631
+    },
+    {
+      "path": "sources/build_checks/Poulstar_T1_Session_11_Cloud_Deployment_Teacher_Guide.json",
+      "before_sha256": "f9e7838d52cf616c9ae2269f6ddfa34be412f29a8ff7ae896c7e5dee441258e1",
+      "after_sha256": "efbe2d324efb6d5dbb23f6d6b7731f7cb860ef78e678011d8848736e2e75a076",
+      "bytes": 3186
+    },
+    {
+      "path": "sources/build_checks/Poulstar_T1_Session_12_Term_Finale_Presentation_Teacher_Guide.json",
+      "before_sha256": "3f23d10bb3114ee87000607d6b8d7c05698cb71da6169da89cf5c17c6307cc95",
+      "after_sha256": "2c956eb4b88ed8f236ca68676215089a0f0b7ef532b5d07e1af4d2933df50897",
+      "bytes": 4814
+    },
+    {
+      "path": "sources/build_checks/essential_review.json",
+      "before_sha256": null,
+      "after_sha256": "fa7d0ec1b4162a6903973bd431a49183f66a15a5781319002de444d346a66a4d",
+      "bytes": 36621
+    },
+    {
+      "path": "sources/build_checks/latest_build.json",
+      "before_sha256": "62965b170487f3f160c58904c40e9459af95f676a0ea8ba194b0470d042bca46",
+      "after_sha256": "8056d8600ee9470a86cb133342f1adfabff250cffdc16bfef171c69b04f9f25b",
+      "bytes": 2431
+    },
+    {
+      "path": "sources/build_checks/print_bounds.json",
+      "before_sha256": "800550ff3a97e6a84f88011b1fef15bee74f9bea38445a85c0f7cca7600f2404",
+      "after_sha256": "41e13f1425c758cde433d6c98f19252d745ed4c1e55e07e8053d1fedd7f09a41",
+      "bytes": 96
+    },
+    {
+      "path": "sources/build_checks/teaching_coverage.json",
+      "before_sha256": "1dff979b24875e8897d17058b288870217588b640f5c23e3fe1f392f10c26bbb",
+      "after_sha256": "9c0cabeaa6043e8f1350c9c4f756aa37f1e7332bee89fef3a2def95a4b871853",
+      "bytes": 17527
+    },
+    {
+      "path": "sources/build_checks/validation.json",
+      "before_sha256": "fa37abbbe72a91131ef086abf39ddb4ed2374d500fd0326844f2a676db31ad2d",
+      "after_sha256": "da263b8c4bf90f73a696a49ea71811e2686acfa9c457868443d73e230ce72e20",
+      "bytes": 5481
+    },
+    {
+      "path": "sources/guide_layout.py",
+      "before_sha256": "12ee9d547704b3f575593d465a0caff90d175b8e23c32da260ad6109405cae35",
+      "after_sha256": "bc2cb0befd9d7d75d337860d7765d9c5a212777844874022c38b4c3d90f7e4dd",
+      "bytes": 8455
+    },
+    {
+      "path": "sources/lesson_essentials.py",
+      "before_sha256": null,
+      "after_sha256": "4c0f4c6025e2963decab8f8f34e3a32180d68c296b77182527ed8a53691ebb07",
+      "bytes": 20173
+    },
+    {
+      "path": "sources/simple_lessons.py",
+      "before_sha256": "09831a7cffa069df19c0ec06deace660af134220728b78444eb84eb30dd7051b",
+      "after_sha256": "09af38d09c58971803dd4c3a8df1fba20d33867fa7b777e21d8dc5a81921fe67",
+      "bytes": 59865
+    },
+    {
+      "path": "sources/verify_guides.py",
+      "before_sha256": "d3e3f29078c2a5de149a1d1442e2bb2df61439c65fbda33e75f82442c8a026ca",
+      "after_sha256": "2b165bcc93bbcc9e481109d9e0f8321ddb79a239ac5e6061d4f014c04b9d1318",
+      "bytes": 5814
+    },
+    {
+      "path": "sources/verify_teaching_coverage.py",
+      "before_sha256": "e3fe3b40ae5e66c13c24eebe9eea60d66f0c69bf8a3b9fb64173a0812575c82e",
+      "after_sha256": "8ef49ee840595dd8dbbf9e85876dddf7b524dd8bdf304828826dd48ad83e29c8",
+      "bytes": 3375
+    },
+    {
+      "path": "sources/write_release_report.py",
+      "before_sha256": "4fe67b291229954fb1ff04e5f834cd24a80d286c08fd3505f9b4755b347050a6",
+      "after_sha256": "45f51a8de6fcde613c34b4085e5aaa082cc9d55430cf45f60bf7e2f4782b1b05",
+      "bytes": 4454
+    }
+  ],
+  "manifestHashRecordedInExternalReceipt": true,
+  "humanAcceptance": "not_run",
+  "onlineDeployment": "not_run"
+}

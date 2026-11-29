@@ -1,0 +1,256 @@
+<!doctype html>
+<html lang="fa" dir="rtl">
+<head>
+<meta charset="utf-8">
+<meta name="viewport" content="width=device-width,initial-scale=1">
+<title>چارت کامل ترم ۱ · از پوشهٔ خالی تا اولین محصول وب هوشمند (دفتر درخواست‌های آموزشگاه) در یک نما</title>
+<style>
+@font-face {
+  font-family: 'Vazirmatn';
+  src: url('sources/fonts/Vazirmatn-Regular.woff2') format('woff2');
+  font-weight: 400;
+  font-style: normal;
+  font-display: swap;
+}
+@font-face {
+  font-family: 'Vazirmatn';
+  src: url('sources/fonts/Vazirmatn-Bold.woff2') format('woff2');
+  font-weight: 700;
+  font-style: normal;
+  font-display: swap;
+}
+@font-face {
+  font-family: 'Vazirmatn';
+  src: url('sources/fonts/Vazirmatn-Black.woff2') format('woff2');
+  font-weight: 900;
+  font-style: normal;
+  font-display: swap;
+}
+* { box-sizing: border-box; }
+body {
+  margin: 0;
+  font-family: 'Vazirmatn', Tahoma, sans-serif;
+  background: #f8fafc;
+  color: #0f172a;
+  line-height: 1.85;
+  font-size: 15px;
+}
+.wrap {
+  max-width: 1080px;
+  margin: 0 auto;
+  padding: 24px 20px 56px;
+}
+.topbar {
+  display: flex;
+  flex-wrap: wrap;
+  align-items: center;
+  justify-content: space-between;
+  gap: 10px;
+  margin-bottom: 18px;
+}
+.nav-links {
+  display: flex;
+  flex-wrap: wrap;
+  gap: 8px;
+}
+.btn {
+  display: inline-flex;
+  align-items: center;
+  gap: 6px;
+  padding: 8px 14px;
+  border-radius: 10px;
+  text-decoration: none;
+  font-weight: 700;
+  font-size: 13.5px;
+  border: 1px solid #cbd5e1;
+  background: #ffffff;
+  color: #0f172a;
+  cursor: pointer;
+  font-family: inherit;
+}
+.btn:hover { background: #f1f5f9; }
+.btn-primary {
+  background: #1d4ed8;
+  border-color: #1d4ed8;
+  color: #ffffff;
+}
+.btn-primary:hover { filter: brightness(0.92); background: #1d4ed8; }
+.hero {
+  background: linear-gradient(135deg, #0f172a 0%, #1d4ed8 100%);
+  color: #ffffff;
+  padding: 26px 28px;
+  border-radius: 18px;
+  margin-bottom: 20px;
+}
+.hero .eyebrow {
+  font-size: 13px;
+  opacity: 0.9;
+  margin-bottom: 6px;
+}
+.hero h1 {
+  margin: 0 0 8px;
+  font-size: 24px;
+  font-weight: 900;
+  line-height: 1.45;
+}
+.hero .sub {
+  margin: 0;
+  font-size: 14px;
+  opacity: 0.92;
+}
+.goal-card {
+  background: #eff6ff;
+  border: 1px solid #cbd5e1;
+  border-right: 5px solid #1d4ed8;
+  border-radius: 14px;
+  padding: 18px 22px;
+  margin-bottom: 24px;
+}
+.goal-card h2 {
+  margin: 0 0 10px;
+  font-size: 17px;
+  color: #1d4ed8;
+}
+.goal-card p {
+  margin: 0;
+  text-align: justify;
+}
+.chart-section {
+  background: #ffffff;
+  border: 1px solid #e2e8f0;
+  border-radius: 16px;
+  padding: 20px;
+  box-shadow: 0 1px 3px rgba(15, 23, 42, 0.04);
+  margin-bottom: 28px;
+}
+.chart-section h2 {
+  margin: 0 0 14px;
+  font-size: 18px;
+  color: #0f172a;
+}
+table.chart {
+  width: 100%;
+  border-collapse: collapse;
+}
+table.chart th {
+  background: #f1f5f9;
+  color: #1e293b;
+  text-align: right;
+  padding: 11px 12px;
+  font-size: 13.5px;
+  border-bottom: 2px solid #cbd5e1;
+}
+table.chart td {
+  padding: 12px;
+  border-bottom: 1px solid #e2e8f0;
+  vertical-align: top;
+}
+table.chart tr:last-child td { border-bottom: none; }
+table.chart tr:hover td { background: #f8fafc; }
+.s-num {
+  width: 66px;
+  text-align: center;
+  font-weight: 900;
+  color: #1d4ed8;
+  white-space: nowrap;
+}
+.s-title {
+  width: 240px;
+  font-weight: 700;
+  color: #0f172a;
+}
+.s-title a {
+  color: #1d4ed8;
+  text-decoration: none;
+}
+.s-title a:hover { text-decoration: underline; }
+.s-desc {
+  color: #334155;
+  font-size: 14.2px;
+}
+code {
+  background: #f1f5f9;
+  padding: 1px 6px;
+  border-radius: 5px;
+  font-family: Consolas, monospace;
+  font-size: 13px;
+  color: #0f172a;
+}
+.term-tabs {
+  display: flex;
+  flex-wrap: wrap;
+  gap: 8px;
+  margin-bottom: 20px;
+}
+.term-block {
+  margin-bottom: 34px;
+  scroll-margin-top: 16px;
+}
+.term-header-bar {
+  display: flex;
+  flex-wrap: wrap;
+  align-items: center;
+  justify-content: space-between;
+  gap: 10px;
+  margin-bottom: 12px;
+}
+@media (max-width: 720px) {
+  table.chart, table.chart thead, table.chart tbody, table.chart tr, table.chart td { display: block; width: 100%; }
+  table.chart thead { display: none; }
+  table.chart tr { border: 1px solid #e2e8f0; border-radius: 12px; margin-bottom: 12px; padding: 8px; }
+  table.chart td { border: none; padding: 4px 6px; text-align: right; }
+  .s-num, .s-title { width: auto; }
+}
+@media print {
+  body { background: #ffffff; font-size: 12px; line-height: 1.6; }
+  .wrap { max-width: none; padding: 0; }
+  .screen-only { display: none !important; }
+  .hero { background: #0f172a !important; -webkit-print-color-adjust: exact; print-color-adjust: exact; padding: 14px 18px; }
+  .goal-card { break-inside: avoid; padding: 12px 14px; }
+  .chart-section { border: none; box-shadow: none; padding: 0; }
+  table.chart tr { break-inside: avoid; }
+  .term-block { page-break-after: always; }
+  .term-block:last-child { page-break-after: auto; }
+}
+</style>
+</head>
+<body>
+<main class="wrap">
+  <div class="topbar screen-only">
+    <div class="nav-links">
+      <a class="btn btn-primary" href="START_HERE.html">بازگشت به میز تدریس ترم ۱</a>
+      <a class="btn" href="../../ALL_6_TERMS_CHART_FA.html">نمای یکپارچهٔ کل ۶ ترم</a>
+      <a class="btn" href="../../Side_2/TERM_CHART_FA.html">چارت ترم ۲</a>
+    </div>
+    <button type="button" class="btn" onclick="window.print()">چاپ / ذخیره PDF</button>
+  </div>
+
+  <header class="hero">
+    <div class="eyebrow">🚀 پل استار · آکادمی نوآوری و هوش مصنوعی · زوج اول (بخش ۱ از ۲) · پایهٔ پروژهٔ ترم ۲</div>
+    <h1>ترم ۱ · از پوشهٔ خالی تا اولین محصول وب هوشمند (دفتر درخواست‌های آموزشگاه)</h1>
+    <p class="sub">نمای یکپارچه برای مربی: هدف کلان ترم + شرح ۱۲ جلسه با دسترسی مستقیم به راهنمای هر جلسه</p>
+  </header>
+
+  <section class="goal-card">
+    <h2>هدف ترم ۱</h2>
+    <p>هدف اصلی ترم اول این است که هنرجو بدون نیاز به پیش‌زمینهٔ کدنویسی سنگین، از همان جلسهٔ نخست وارد دنیای <strong>ساخت محصول واقعی با کمک هوش مصنوعی (Vibe Coding)</strong> شود. هنرجو با مصاحبهٔ کوتاه از یک نیاز واقعی (ثبت و پیگیری درخواست وسایل کلاس) شروع می‌کند و یاد می‌گیرد چگونه مسئله را به درخواست‌های کوچک، شفاف و قابل آزمایش برای عامل کدنویسی بشکند. در نیمهٔ اول ترم، پروژه از یک فایل سادهٔ <code dir="ltr">index.html</code> به یک اپلیکیشن چندنما با <strong>React و TypeScript</strong> تبدیل می‌شود و هنرجو کار واقعی با <strong>Git و GitHub</strong> را برای ثبت نسخه‌ها و بازگشت امن تجربه می‌کند. در نیمهٔ دوم ترم، پروژه صاحب <strong>بک‌اند، API و پایگاه‌دادهٔ SQLite</strong> می‌شود تا داده‌ها ماندگار شوند و سپس حساب کاربری، مالکیت درخواست‌ها و نقش مسئول اضافه می‌گردد. همچنین هنرجو اولین قابلیت <strong>هوش مصنوعی کنترل‌شده</strong> (پیشنهاد نام بهتر با اختیار قبول یا رد توسط انسان) را به فرم اضافه می‌کند و یاد می‌گیرد خطاها را علمی دیباگ کند و از ۳ کاربر واقعی بازخورد بگیرد. در پایان ترم، محصول با <strong>Docker روی اینترنت (فایبر)</strong> منتشر می‌شود و هنرجو علاوه‌بر پروژهٔ ترمی، یک مینی‌پروژهٔ مستقل جدید نیز می‌سازد و هر دو را با نشانی آنلاین ارائه می‌دهد. این محصول دقیقاً پایه و نقطهٔ شروع پروژهٔ ترم دوم خواهد بود.</p>
+  </section>
+
+  <section class="chart-section">
+    <h2>چارت آموزشی ۱۲ جلسه در یک نما</h2>
+    <table class="chart">
+      <thead>
+        <tr>
+          <th class="s-num">جلسه</th>
+          <th class="s-title">عنوان جلسه (کلیک برای راهنما)</th>
+          <th>محتوا و خروجی تدریس‌شده در این جلسه</th>
+        </tr>
+      </thead>
+      <tbody>
+        <tr><td class="s-num">جلسهٔ ۱</td><td class="s-title"><a href="sources/Poulstar_T1_Session_01_First_App_Teacher_Guide.html">از پوشهٔ خالی تا اولین برنامه</a></td><td class="s-desc">هنرجو با گفت‌وگو یک نیاز واقعی را ثبت می‌کند و در پوشهٔ خالی با کمک عامل کدنویسی اولین صفحهٔ فارسی (<code dir="ltr">index.html</code>) را می‌سازد. فرم ثبت نام وسیله و فهرست موقت ساخته می‌شود و هنرجو اعتبارسنجی ورودی خالی و آزمون با هم‌کلاسی را تمرین می‌کند.</td></tr><tr><td class="s-num">جلسهٔ ۲</td><td class="s-title"><a href="sources/Poulstar_T1_Session_02_Status_Tracking_Teacher_Guide.html">همان برنامه؛ پیگیری و پیدا کن</a></td><td class="s-desc">روی همان برنامه، تغییر وضعیت هر درخواست (در انتظار / انجام‌شده) و جست‌وجوی زنده با نمایش تعداد نتایج اضافه می‌شود. هنرجو تفاوت حروف فارسی و عربی («ی» و «ک») را حل می‌کند و برنامه را به‌صورت دونفره می‌آزماید.</td></tr><tr><td class="s-num">جلسهٔ ۳</td><td class="s-title"><a href="sources/Poulstar_T1_Session_03_Edit_And_Safety_Teacher_Guide.html">یک تغییر دقیق؛ Git واقعی و بازگشت امن</a></td><td class="s-desc">هنرجو مخزن شخصی در GitHub می‌سازد، آن را کلون می‌کند و کد جلسهٔ قبل را به‌عنوان اولین نسخهٔ سالم ثبت (Commit) می‌کند. سپس قابلیت ویرایش نام درخواست را اضافه کرده و مقایسهٔ دو نسخهٔ قبل و بعد و بازگشت امن را یاد می‌گیرد.</td></tr><tr><td class="s-num">جلسهٔ ۴</td><td class="s-title"><a href="sources/Poulstar_T1_Session_04_MultiPage_UX_Teacher_Guide.html">سه نما؛ یک مسیر قابل فهم</a></td><td class="s-desc">رابط کاربری از یک صفحهٔ شلوغ به سه نمای مشخص (خانه و خلاصه، ثبت درخواست، و مدیریت) تبدیل می‌شود تا کاربر تازه گم نشود. ناوبری با صفحه‌کلید، خوانایی در عرض کم (موبایل) و حذف با پیام تأیید پیاده‌سازی و توسط هم‌کلاسی تست می‌شود.</td></tr><tr><td class="s-num">جلسهٔ ۵</td><td class="s-title"><a href="sources/Poulstar_T1_Session_05_React_Migration_Teacher_Guide.html">همان محصول در React؛ مسیر کلیک تا State</a></td><td class="s-desc">همان محصول بدون از دست دادن ویژگی‌های قبلی به <strong>React و TypeScript</strong> منتقل می‌شود تا هنرجو مفهوم State و مسیر «کلیک ← تغییر داده ← به‌روزرسانی نمایش» را بفهمد. فیلتر وضعیت اضافه می‌شود و خروجی نهایی با بررسی TypeScript ساخته (Build) می‌شود.</td></tr><tr><td class="s-num">جلسهٔ ۶</td><td class="s-title"><a href="sources/Poulstar_T1_Session_06_Local_API_Database_Teacher_Guide.html">درخواست ذخیره می‌شود؛ API و SQLite</a></td><td class="s-desc">مفهوم Frontend و Backend و قرارداد API آموزش داده می‌شود و سرور محلی همراه با دیتابیس <strong>SQLite</strong> به پروژه اضافه می‌گردد. درخواست‌ها از این پس با بستن یا تازه‌کردن صفحه پاک نمی‌شوند و خطاهای ورودی و قطع اتصال با پیام روشن مدیریت می‌شوند.</td></tr><tr><td class="s-num">جلسهٔ ۷</td><td class="s-title"><a href="sources/Poulstar_T1_Session_07_User_Accounts_Teacher_Guide.html">هر درخواست، یک صاحب واقعی</a></td><td class="s-desc">سیستم ثبت‌نام، ورود/خروج (نشست) و تفکیک نقش‌ها (کاربر عادی و مسئول کلاس) اضافه می‌شود. هر کاربر فقط درخواست‌های خودش را می‌بیند، مسئول همهٔ درخواست‌ها را مدیریت و تغییر وضعیت می‌دهد و دسترسی‌های غیرمجاز در سرور مسدود می‌شوند.</td></tr><tr><td class="s-num">جلسهٔ ۸</td><td class="s-title"><a href="sources/Poulstar_T1_Session_08_AI_Integration_Teacher_Guide.html">یک کمک کوچک؛ پیشنهاد با اختیار انسان</a></td><td class="s-desc">اولین اتصال واقعی به <strong>API هوش مصنوعی</strong> با نگهداری امن کلید در تنظیمات خصوصی سرور انجام می‌شود. دستیار برای نام درخواست پیشنهاد می‌دهد اما تصمیم نهایی (قبول، رد یا ثبت دستی) کاملاً در اختیار کاربر است و سقف مصرف و خطای شبکه کنترل می‌شود.</td></tr><tr><td class="s-num">جلسهٔ ۹</td><td class="s-title"><a href="sources/Poulstar_T1_Session_09_Reliability_Debugging_Teacher_Guide.html">از «خراب شد» تا شاهد و بازیابی</a></td><td class="s-desc">هنرجو روش مهندسی دیباگ را یاد می‌گیرد: بازتولید خطا، ثبت ورودی/انتظار/مشاهده، خواندن لاگ و ردیابی علت در کد. همچنین یک <strong>پنل سلامت سیستم و تاریخچهٔ ۱۰ تغییر وضعیت آخر</strong> (ویژهٔ مسئول و بدون دادهٔ محرمانه) به برنامه اضافه شده و برنامه روی دستگاه دوم آزموده می‌شود.</td></tr><tr><td class="s-num">جلسهٔ ۱۰</td><td class="s-title"><a href="sources/Poulstar_T1_Session_10_User_Testing_Feedback_Teacher_Guide.html">سه انسان مستقل؛ دو اصلاح با دلیل</a></td><td class="s-desc">سه تستر انسانی بدون راهنمایی شفاهی مأموریت‌های واقعی را روی برنامه انجام می‌دهند و دو اصلاح UX با شاهد واقعی اعمال و بازآزمایی می‌شوند. در کنار آن، <strong>راهنمای سریع جمع‌شونده برای کاربر تازه</strong> و دکمهٔ <strong>خروجی چاپی / CSV فهرست درخواست‌ها</strong> برای مسئول به محصول اضافه می‌گردد.</td></tr><tr><td class="s-num">جلسهٔ ۱۱</td><td class="s-title"><a href="sources/Poulstar_T1_Session_11_Cloud_Deployment_Teacher_Guide.html">همان محصول، روی فایبر</a></td><td class="s-desc">پروژه با <strong>Docker</strong> بسته‌بندی شده و روی میزبان ابری (فایبر) با نشانی اینترنتی <strong>HTTPS</strong> منتشر می‌شود. هنرجو ورود، ثبت و ماندگاری داده در SQLite را از دستگاه دوم و به‌طور جداگانه پس از Restart و Redeploy می‌آزماید.</td></tr><tr><td class="s-num">جلسهٔ ۱۲</td><td class="s-title"><a href="sources/Poulstar_T1_Session_12_Term_Finale_Presentation_Teacher_Guide.html">ارائه با شاهد؛ تحویل و افق ترم دوم</a></td><td class="s-desc">پروژهٔ ترمی همراه با راهنمای اجرا به کاربر تازه تحویل داده می‌شود و یک مانع نهایی اصلاح می‌گردد. همچنین هنرجو مینی‌پروژهٔ مستقلی را که بین جلسات ۱۱ و ۱۲ با AI ساخته منتشر و همراه با پروژهٔ اصلی، تصمیم‌های فنی خود را ارائه می‌دهد.</td></tr>
+      </tbody>
+    </table>
+  </section>
+</main>
+</body>
+</html>

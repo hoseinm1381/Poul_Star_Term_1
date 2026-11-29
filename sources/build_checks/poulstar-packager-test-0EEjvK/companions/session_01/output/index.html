@@ -1,0 +1,72 @@
+<!doctype html>
+<html lang="fa" dir="rtl">
+<head>
+  <meta charset="utf-8">
+  <meta name="viewport" content="width=device-width, initial-scale=1">
+  <title>درخواست وسایل کلاس</title>
+  <style>
+    * { box-sizing: border-box; }
+    body { margin: 0; background: #eef5f6; color: #193744; font-family: Tahoma, Arial, sans-serif; line-height: 1.8; }
+    main { max-width: 680px; margin: 44px auto; padding: 0 20px; }
+    header { background: #143647; color: white; padding: 26px; border-radius: 18px; }
+    h1 { margin: 0 0 10px; font-size: 28px; }
+    header p { margin: 0; }
+    section { background: white; border-radius: 16px; padding: 24px; margin-top: 20px; }
+    h2 { margin: 0 0 12px; font-size: 20px; }
+    label { display: block; font-weight: bold; margin-bottom: 8px; }
+    input { width: 100%; padding: 12px; border: 1px solid #9dbfc2; border-radius: 10px; font: inherit; }
+    button { background: #146d70; color: white; border: 0; border-radius: 10px; padding: 10px 22px; margin-top: 14px; font: inherit; cursor: pointer; }
+    input:focus, button:focus { outline: 3px solid #dd9e57; outline-offset: 3px; }
+    .error { color: #a8272f; margin: 10px 0 0; min-height: 0; }
+    .empty { color: #667d85; }
+    ul { list-style: none; padding: 0; margin: 0; }
+    li { padding: 12px; margin-top: 8px; background: #edf7f6; border-radius: 9px; overflow-wrap: anywhere; }
+    .note { font-size: 13px; color: #536b75; margin-top: 18px; }
+    @media (max-width: 600px) { main { margin: 20px auto; } h1 { font-size: 24px; } }
+  </style>
+</head>
+<body>
+  <main>
+    <header>
+      <h1>درخواست وسایل کلاس</h1>
+      <p>اینجا می‌توانیم درخواست وسایل کلاس را ثبت کنیم.</p>
+    </header>
+    <section>
+      <form id="request-form" novalidate>
+        <label for="item-name">نام وسیله</label>
+        <input id="item-name" placeholder="مثل: کابل برای کلاس" maxlength="80" aria-required="true">
+        <p id="error-message" class="error" role="alert"></p>
+        <button type="submit">ثبت درخواست</button>
+      </form>
+    </section>
+    <section aria-labelledby="list-heading">
+      <h2 id="list-heading">درخواست‌ها</h2>
+      <p id="empty-message" class="empty">هنوز درخواستی نداریم</p>
+      <ul id="requests"></ul>
+    </section>
+    <p class="note">این نمونه آموزشی است؛ با تازه‌کردن یا بستن صفحه، درخواست‌ها پاک می‌شوند.</p>
+  </main>
+  <script>
+    const form = document.getElementById('request-form');
+    const input = document.getElementById('item-name');
+    const error = document.getElementById('error-message');
+    const list = document.getElementById('requests');
+    const empty = document.getElementById('empty-message');
+    form.addEventListener('submit', function (event) {
+      event.preventDefault();
+      const name = input.value.trim();
+      if (!name) {
+        error.textContent = 'نام وسیله را بنویس';
+        return;
+      }
+      const item = document.createElement('li');
+      item.textContent = name;
+      list.appendChild(item);
+      empty.hidden = true;
+      input.value = '';
+      error.textContent = '';
+      input.focus();
+    });
+  </script>
+</body>
+</html>

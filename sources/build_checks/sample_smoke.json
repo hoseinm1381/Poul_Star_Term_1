@@ -1,0 +1,86 @@
+[
+  {
+    "session": 1,
+    "exit": 0,
+    "passed": true,
+    "AI": "off",
+    "database": "isolated copy only"
+  },
+  {
+    "session": 2,
+    "exit": 0,
+    "passed": true,
+    "AI": "off",
+    "database": "isolated copy only"
+  },
+  {
+    "session": 3,
+    "exit": 0,
+    "passed": true,
+    "AI": "off",
+    "database": "isolated copy only"
+  },
+  {
+    "session": 4,
+    "exit": 0,
+    "passed": true,
+    "AI": "off",
+    "database": "isolated copy only"
+  },
+  {
+    "session": 5,
+    "exit": 0,
+    "passed": true,
+    "AI": "off",
+    "database": "isolated copy only"
+  },
+  {
+    "session": 6,
+    "exit": 0,
+    "passed": true,
+    "AI": "off",
+    "database": "isolated copy only"
+  },
+  {
+    "session": 7,
+    "exit": 0,
+    "passed": true,
+    "AI": "off",
+    "database": "isolated copy only"
+  },
+  {
+    "session": 8,
+    "exit": 0,
+    "passed": true,
+    "AI": "off",
+    "database": "isolated copy only"
+  },
+  {
+    "session": 9,
+    "exit": 0,
+    "passed": true,
+    "AI": "off",
+    "database": "isolated copy only"
+  },
+  {
+    "session": 10,
+    "exit": 0,
+    "passed": true,
+    "AI": "off",
+    "database": "isolated copy only"
+  },
+  {
+    "session": 11,
+    "exit": 0,
+    "passed": true,
+    "AI": "off",
+    "database": "isolated copy only"
+  },
+  {
+    "session": 12,
+    "exit": 0,
+    "passed": true,
+    "AI": "off",
+    "database": "isolated copy only"
+  }
+]

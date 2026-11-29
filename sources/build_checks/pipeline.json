@@ -1,0 +1,42 @@
+[
+  {
+    "script": "sources/build_companions.py",
+    "exit": 0,
+    "seconds": 6.27
+  },
+  {
+    "script": "build_all_pdfs.py",
+    "exit": 0,
+    "seconds": 100.36
+  },
+  {
+    "script": "sources/refresh_teacher_docs.py",
+    "exit": 0,
+    "seconds": 0.16
+  },
+  {
+    "script": "sources/make_index.py",
+    "exit": 0,
+    "seconds": 0.08
+  },
+  {
+    "script": "sources/test_teaching_flow.py",
+    "exit": 0,
+    "seconds": 0.34
+  },
+  {
+    "script": "sources/verify_teaching_coverage.py",
+    "exit": 0,
+    "seconds": 0.14
+  },
+  {
+    "script": "sources/verify_guides.py",
+    "exit": 0,
+    "seconds": 43.72
+  },
+  {
+    "script": "sources/verify_print_bounds.py",
+    "exit": 0,
+    "seconds": 137.5
+  }
+]

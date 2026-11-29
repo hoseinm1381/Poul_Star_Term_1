@@ -1,0 +1,53 @@
+{
+  "status": "PASS",
+  "conceptsBeforeImplementation": true,
+  "requiredIntersessionProject": true,
+  "mandatoryPresentation": true,
+  "presentationSeconds": {
+    "termProject": 30,
+    "newProject": 90,
+    "individualExplanation": 45,
+    "limitation": 15,
+    "questionAndChangeover": 60
+  },
+  "eightStudentsMinutes": 32,
+  "exerciseBank": 60,
+  "sessions": [
+    {
+      "session": 1,
+      "mainPages": 8,
+      "detailedPages": 24,
+      "summaryPages": 2
+    },
+    {
+      "session": 5,
+      "mainPages": 6,
+      "detailedPages": 19,
+      "summaryPages": 2
+    },
+    {
+      "session": 6,
+      "mainPages": 6,
+      "detailedPages": 20,
+      "summaryPages": 2
+    },
+    {
+      "session": 9,
+      "mainPages": 8,
+      "detailedPages": 22,
+      "summaryPages": 2
+    },
+    {
+      "session": 11,
+      "mainPages": 8,
+      "detailedPages": 26,
+      "summaryPages": 2
+    },
+    {
+      "session": 12,
+      "mainPages": 9,
+      "detailedPages": 27,
+      "summaryPages": 2
+    }
+  ]
+}

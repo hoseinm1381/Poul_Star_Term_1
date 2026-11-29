@@ -1,0 +1,23 @@
+{
+  "reviewedAt": "2026-10-21",
+  "repository": "https://github.com/hoseinm1381/term_1_PS",
+  "localCommit": "7ea7fdbcc6b22d968f271235b0d45e2ddb2e12b5",
+  "snapshots": [
+    {
+      "file": "snapdeploy_production-config.mjs",
+      "source": "D:\\PoulStar_new_lessons\\term_1_PS_output\\production-config.mjs",
+      "sha256": "cf667ce0ce89826c8f6a2ea2b63a1db12657c8138abaf47427b7b35c56a9f288"
+    },
+    {
+      "file": "snapdeploy_PORTABLE_DEPLOY_FA.md",
+      "source": "D:\\PoulStar_new_lessons\\term_1_PS_output\\PORTABLE_DEPLOY_FA.md",
+      "sha256": "ef0e75f9f8ebf468f1e966be709eec04de9fdea646b3dc3e93901a03a8a17781"
+    }
+  ],
+  "officialSources": [
+    "https://snapdeploy.dev/docs/github",
+    "https://snapdeploy.dev/docs/deployment",
+    "https://snapdeploy.dev/docs/free-tier"
+  ],
+  "scope": "Local source and official documentation review; no Snapdeploy runtime, persistence or paid AI test performed. Sample deployed Snapdeploy URL not supplied."
+}

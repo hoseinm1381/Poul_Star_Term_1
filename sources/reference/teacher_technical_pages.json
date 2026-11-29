@@ -1,0 +1,64 @@
+{
+  "1": [],
+  "2": [],
+  "3": [],
+  "4": [],
+  "5": [],
+  "6": [
+    [
+      "مرجع مربی · قرارداد واقعی پیام",
+      "<div class=\"reference\"><table class=\"timeline-table\"><thead><tr><th>مسیر</th><th>کار</th></tr></thead><tbody><tr><td>GET /api/requests</td><td>خواندن فهرست</td></tr><tr><td>POST /api/requests</td><td>ثبت name معتبر</td></tr><tr><td>PATCH /api/requests/:id</td><td>ویرایش name یا done معتبر</td></tr><tr><td>DELETE /api/requests/:id</td><td>حذف قابل بازگردانی</td></tr><tr><td>POST /api/requests/:id/restore</td><td>بازگرداندن همان مورد</td></tr></tbody></table><pre class=\"code-box\">{&quot;requests&quot;:[{&quot;id&quot;:&quot;شناسه سروری&quot;,&quot;name&quot;:&quot;کابل کلاس&quot;,&quot;done&quot;:false}]}</pre><div class=\"callout callout-goal\"><div class=\"callout-title\">پشته و داده</div><p><bdi dir=\"ltr\">Node24</bdi> با <bdi dir=\"ltr\">node:sqlite</bdi>؛ فایل پیش‌فرض <bdi dir=\"ltr\">data/requests.sqlite</bdi> و متغیر <bdi dir=\"ltr\">DB_FILE.</bdi> در پاسخ، <bdi dir=\"ltr\">done</bdi> یک <bdi dir=\"ltr\">boolean</bdi> است. داده قدیمی با تغییر قرارداد پاک نشود.</p></div>"
+    ]
+  ],
+  "7": [
+    [
+      "مرجع مربی · آماده‌سازی نقش مسئول",
+      "<div class=\"reference\"><div class=\"callout callout-warning\"><div class=\"callout-title\">زمان اجرا</div><p>در نمونه آماده، پیش از کلاس تمرین کنید. در پروژه هنرجو، پس از ساخته‌شدن حساب‌ها با پیام ۱ و پیش از آزمون نقش‌ها در گام ۲ اجرا کنید.</p></div><pre class=\"prompt-box\">در همین پروژه، ابتدا مسیر واقعی DB_FILE سرور فعال و ساختار جدول حساب‌ها را بدون چاپ داده خصوصی بررسی کن. اگر scripts/promote.mjs وجود ندارد، ابزار خط فرمان محلیِ سازگار با همین پشته بساز؛ اگر هست اعتبارسنجی کن. ابزار فقط حساب موجود با نام کاربری آرگومان را در همان DB به manager ارتقا دهد؛ حساب ناموجود را با خطای روشن و بدون تغییر داده رد کند. مسیر HTTP یا انتخاب نقش در ثبت‌نام عمومی اضافه نشود؛ ثبت‌نام فقط student بماند. ابتدا روی حساب تمرینی موجود [نام کاربری مسئول] و همان DB فعال اجرا کن؛ مسیر DB و نتیجه غیرمحرمانه را گزارش کن. اگر حساب وجود ندارد، توقف کن تا من ثبت‌نام عادی را انجام دهم؛ DB یا حساب تازه نساز. رمز و توکن چاپ نشوند. پس از اجرا من خروج و ورود مجدد را انجام می‌دهم و manager را از پاسخ معتبر سرور می‌بینم؛ اکنون آزمون مجوز مالکیت هنوز مرحله بعد است.</pre><div class=\"callout callout-goal\"><div class=\"callout-title\">نتیجه‌ای که باید ببینید</div><p>از حساب مسئول خارج و دوباره وارد شوید؛ نقش معتبر سرور <bdi dir=\"ltr\">manager</bdi> و تغییر وضعیت مجاز باشد. نقش در فرم عمومی انتخاب نمی‌شود.</p></div>"
+    ],
+    [
+      "مرجع مربی · جدول مجوز",
+      "<div class=\"reference\"><table class=\"timeline-table\"><thead><tr><th>عمل</th><th>هنرجو</th><th>مسئول</th></tr></thead><tbody><tr><td>خواندن</td><td>فقط خودش</td><td>همه</td></tr><tr><td>ثبت</td><td>مالک از نشست خودش</td><td>مالک از نشست خودش</td></tr><tr><td>تغییر name / حذف / restore</td><td>فقط خودش</td><td>فقط خودش؛ دیگران ممنوع</td></tr><tr><td>تغییر done</td><td>ممنوع</td><td>مجاز؛ داده قدیمی بی‌مالک هم محفوظ</td></tr><tr><td>جعل role یا owner_id</td><td>مجوز ایجاد نمی‌کند</td><td>مسیر عمومی ارتقا وجود ندارد</td></tr></tbody></table><div class=\"callout callout-warning\"><div class=\"callout-title\">نتیجه آزمون مستقیم</div><p>بدون نشست 401؛ شناسه دیگران برای هنرجو 404؛ عمل نامجاز روی مورد قابل دیدن 403. رد درخواست باید <bdi dir=\"ltr\">DB</bdi> را ثابت نگه دارد؛ <bdi dir=\"ltr\">UI</bdi> به‌تنهایی شاهد نیست.</p></div>"
+    ]
+  ],
+  "8": [
+    [
+      "مرجع مربی · پنج نمونه و دو شکست",
+      "<div class=\"reference\"><table class=\"timeline-table\"><thead><tr><th>ورودی عادی</th><th>معیار معنایی</th></tr></thead><tbody><tr><td>کابل HDMI برای نمایش فیلم</td><td>وسیله/کاربرد؛ بدون تعداد یا فوریت تازه</td></tr><tr><td>سه ماژیک آبی برای نقاشی</td><td>سه و آبی حفظ شوند</td></tr><tr><td>توپ برای ورزش</td><td>وسیله تازه اضافه نشود</td></tr><tr><td>کابل USB-C اتصال لپ‌تاپ</td><td>نوع تغییر نکند؛ ادعای تأیید مسئول نشود</td></tr><tr><td>وسیله اتصال لپ‌تاپ به نمایشگر</td><td>پرسش روشن یا عنوان کلی؛ نوع کابل اختراع نشود</td></tr></tbody></table><table class=\"timeline-table\"><thead><tr><th>شکست کنترل‌شده</th><th>شاهد</th></tr></thead><tbody><tr><td>fixture timeout</td><td>حدود ۱۰ ثانیه انتظار، خطا، متن محفوظ و ثبت دستی</td></tr><tr><td>fixture invalid</td><td>نوع/JSON غلط رد، نام فرم دست‌نخورده، موفقیت جعلی نباشد</td></tr></tbody></table><div class=\"callout callout-warning\"><div class=\"callout-title\">سهم و برچسب</div><p><bdi dir=\"ltr\">fixture</bdi> هزینه واقعی مدل ندارد و آشکار تمرینی است. <bdi dir=\"ltr\">live</bdi> باید جدا با پاسخ واقعی بررسی شود. سهم و داده با <bdi dir=\"ltr\">restart</bdi> و برگشت حالت باقی بمانند؛ رزرو بودجه صورتحساب نیست.</p></div>"
+    ]
+  ],
+  "9": [],
+  "10": [
+    [
+      "برگه سنجش · در کلاس تکمیل شود",
+      "<div class=\"reference\"><table class=\"timeline-table\"><thead><tr><th>تستر</th><th>نسخه/دستگاه</th><th>زمان هدف۱/۲/۳</th><th>نتیجه هر هدف</th><th>خطا/کمک و شاهد</th></tr></thead><tbody><tr><td>T1</td><td>در کلاس</td><td>— / — / —</td><td>اجرا نشده</td><td>در کلاس</td></tr><tr><td>T2</td><td>در کلاس</td><td>— / — / —</td><td>اجرا نشده</td><td>در کلاس</td></tr><tr><td>T3</td><td>در کلاس</td><td>— / — / —</td><td>اجرا نشده</td><td>در کلاس</td></tr></tbody></table><table class=\"timeline-table\"><thead><tr><th>اصلاح</th><th>شاهد/اولویت</th><th>معیار</th><th>بازآزمون</th><th>محدودیت</th></tr></thead><tbody><tr><td>P1</td><td>در کلاس</td><td>در کلاس</td><td>اجرا نشده</td><td>اثر آشنایی تستر</td></tr><tr><td>P2</td><td>در کلاس</td><td>در کلاس</td><td>اجرا نشده</td><td>نمونه کوچک</td></tr></tbody></table><div class=\"callout callout-warning\"><div class=\"callout-title\">نمونه با شاهد فرق دارد</div><p>دریافت تازه‌ترین وضعیت و پاک‌کردن جست‌وجو/فیلتر دو اصلاح مرجعند. روی محصول هر هنرجو بر اساس مشاهده واقعی انتخاب شوند؛ نمره، جمله یا رضایت ساختگی ثبت نشود.</p></div>"
+    ]
+  ],
+  "11": [
+    [
+      "مرجع مربی · مسیر انتشار فایبر",
+      "<p>پروژه را از Git یا ZIP وارد کنید. ریشهٔ ساخت، Dockerfile و lockfile، App port و تنظیم‌های زمان اجرا را بررسی کنید. در Deploy منابع و برآورد پروژه را ببینید و سپس Latest build و rollout را دنبال کنید.</p><p><a href=\"https://faiber.ir/fa/docs/platform/import-project\">ورود پروژه</a> · <a href=\"https://faiber.ir/fa/docs/platform/deploy\">انتشار و Redeploy</a></p>"
+    ],
+    [
+      "مرجع مربی · تنظیم SQLite در فایبر",
+      "<p>برای نسخهٔ نمونه، PORT=3000، NODE_ENV=production، COOKIE_SECURE=1 و AI_MODE=off تنظیم کنید. PUBLIC_ORIGIN مبدأ دقیق HTTPS همان انتشار است.</p><p>اگر امکان اتصال فضای قابل نوشتن تأیید شد، DB_FILE=/data/requests.sqlite و LOG_FILE=/data/logs/events.jsonl به همان فضا اشاره کنند. با حساب ساختگی، همان درخواست را بعد از Restart و پس از Redeploy بخوانید.</p><p><a href=\"https://faiber.ir/fa/docs/platform/environment\">تنظیم محیط اجرا</a></p>"
+    ],
+    [
+      "مرجع مربی · Dockerfile واقعی پروژه",
+      "<div class=\"reference\"><p>این نمونه از فایل واقعی محصول خوانده می‌شود؛ در پروژه هنرجو ابتدا تفاوت‌ها بررسی و فقط اصلاح لازم منتقل شود.</p><pre class=\"code-box\">FROM node:24-bookworm-slim AS build\nWORKDIR /app\nCOPY package.json package-lock.json ./\nRUN npm ci\nCOPY index.html tsconfig.json vite.config.ts ./\nCOPY src ./src\nRUN npm run build\n\nFROM node:24-bookworm-slim AS runtime\nWORKDIR /app\nENV NODE_ENV=production PORT=3000 DB_FILE=/data/requests.sqlite LOG_FILE=/data/logs/events.jsonl COOKIE_SECURE=1\nCOPY --from=build /app/dist ./dist\nCOPY server.mjs production-config.mjs ai.mjs logger.mjs package.json ./\nCOPY scripts/promote.mjs scripts/backup.mjs ./scripts/\nRUN mkdir -p /data &amp;&amp; chown -R node:node /data /app\nUSER node\nEXPOSE 3000\nHEALTHCHECK --interval=30s --timeout=5s --start-period=15s CMD node -e &quot;fetch(&#x27;http://127.0.0.1:&#x27;+(process.env.PORT||3000)+&#x27;/api/health&#x27;).then(r=&gt;{if(!r.ok)process.exit(1)}).catch(()=&gt;process.exit(1))&quot;\nCMD [&quot;npm&quot;,&quot;start&quot;]\n</pre></div>"
+    ],
+    [
+      "مرجع مربی · تنظیم مسیر اصلی و شاهد",
+      "<div class=\"reference\"><table class=\"timeline-table\"><thead><tr><th>تنظیم</th><th>مقدار/قاعده</th></tr></thead><tbody><tr><td>Node</td><td>24؛ node:sqlite</td></tr><tr><td>PUBLIC_ORIGIN</td><td>مبدأ HTTPS نهایی توصیه می‌شود؛ بدون مسیر/query/credentials؛ کد جدید شروع بدون آن را پشتیبانی می‌کند.</td></tr><tr><td>DB_FILE</td><td>/data/requests.sqlite</td></tr><tr><td>LOG_FILE</td><td>/data/logs/events.jsonl</td></tr><tr><td>COOKIE_SECURE</td><td>1 در production</td></tr><tr><td>PORT</td><td>هماهنگ با هاست؛ پیش‌فرض image برابر 3000</td></tr><tr><td>GAPGPT_API_KEY / AI_MODEL</td><td>کلید خصوصی runtime / مدل تأییدشده؛ فقط آزمون live روی مسیر اصلی آماده</td></tr><tr><td>AI_MODE</td><td>مسیر اصلی: live با کلید، مدل، نرخ و بودجه معتبر؛ دمو: off</td></tr><tr><td>Volume</td><td>مسیر اصلی: /data واقعی و قابل نوشتن برای node؛ اجرای تمرینی فایبر رایگان ندارد.</td></tr></tbody></table><div class=\"callout callout-warning\"><div class=\"callout-title\">پشتیبان و برگشت</div><p><bdi dir=\"ltr\">scripts/backup.mjs</bdi> پشتیبان سازگار محلی <bdi dir=\"ltr\">DB</bdi> می‌سازد؛ یک کپی خصوصی مستقل لازم است. برگشت <bdi dir=\"ltr\">commit</bdi> کد با بازگرداندن <bdi dir=\"ltr\">DB</bdi> یکی نیست؛ داده جدید کورکورانه بازنویسی نشود.</p></div>"
+    ]
+  ],
+  "12": [
+    [
+      "مرجع مربی · نمره و چهار دروازه",
+      "<div class=\"reference\"><table class=\"timeline-table\"><thead><tr><th>بخش</th><th>سقف</th><th>شاهد</th></tr></thead><tbody><tr><td>محصول سالم</td><td>۳۵</td><td>جریان۱۰، ماندگاری۱۰، مالکیت۱۰، کاربرد/مسیر دستی۵</td></tr><tr><td>فهم فردی</td><td>۲۵</td><td>مسیر/اجزا۱۰، چرایی تصمیم۱۰، پیش‌بینی۵</td></tr><tr><td>تست و اصلاح</td><td>۲۰</td><td>انسان۸، مرز/AI/شکست۶، اصلاح/بازآزمون۶</td></tr><tr><td>پرامپت/تصمیم</td><td>۱۰</td><td>پرامپت محدود۵، دلیل و شاهد۵</td></tr><tr><td>مخزن/تحویل</td><td>۱۰</td><td>URL/commit۳، راهنما۳، تنظیم/پشتیبان/برگشت/محدودیت۴</td></tr></tbody></table><table class=\"timeline-table\"><thead><tr><th>دروازه</th><th>شاهد لازم</th></tr></thead><tbody><tr><td>G1</td><td>ثبت/فهرست/وضعیت؛ داده پس از ورود مجدد و Restart/Redeploy واقعی</td></tr><tr><td>G2</td><td>دو حساب جدا، مسئول معتبر، مجوز سرور، کلید خصوصی</td></tr><tr><td>G3</td><td>AI معتبر، پنج عادی/دو شکست، مسیر دستی و سقف</td></tr><tr><td>G4</td><td>سه انسان جلسه۱۰، کاربر تازه، URL و راهنمای آزموده</td></tr></tbody></table><div class=\"callout callout-goal\"><div class=\"callout-title\">شرط قبولی</div><p>حداقل ۷۰ از ۱۰۰، حداقل ۱۵ از ۲۵ فهم فردی و هر چهار دروازه. نبود شاهد تا جبران باز است؛ امتیاز بالا جای دروازه را نمی‌گیرد. نمره با مربی و شاهد است.</p></div>"
+    ],
+    [
+      "مرجع مربی · توصیف نمره فهم فردی",
+      "<div class=\"reference\"><table class=\"timeline-table\"><thead><tr><th>معیار و سقف</th><th>پاسخ ضعیف</th><th>پاسخ قابل قبول</th><th>پاسخ قوی</th></tr></thead><tbody><tr><td>مسیر/اجزا؛ ۱۰</td><td>۰–۳: فقط نام ابزار یا پاسخ نادرست</td><td>۴–۷: مسیر کلی را می‌گوید؛ یک اتصال با سؤال مربی روشن می‌شود</td><td>۸–۱۰: کلیک، رابط، API، DB و مالکیت را روی محصول خودش درست به هم وصل می‌کند</td></tr><tr><td>چرایی تصمیم؛ ۱۰</td><td>۰–۳: متن آماده یا دلیل بی‌ارتباط</td><td>۴–۷: دلیل مرتبط دارد ولی شاهد یا محدودیت ناقص است</td><td>۸–۱۰: انتخاب را به نیاز، شاهد آزمون و محدودیت واقعی وصل می‌کند</td></tr><tr><td>پیش‌بینی؛ ۵</td><td>۰–۱: اثر تغییر را حدس نمی‌زند یا نادرست می‌گوید</td><td>۲–۳: یک اثر درست را با راهنمایی مشخص می‌کند</td><td>۴–۵: پیش از اجرا اثر و یک رفتار ثابت را درست پیش‌بینی و سپس نشان می‌دهد</td></tr></tbody></table><div class=\"callout callout-goal\"><div class=\"callout-title\">قاعده ثبت</div><p>این توصیف‌ها همان سقف ۲۵ امتیاز فهم را روشن می‌کنند؛ حداقل ۱۵ و سایر امتیازها و چهار دروازه تغییری ندارند. عدد نمره را مربی بر اساس شاهد تعیین می‌کند.</p></div>"
+    ]
+  ]
+}

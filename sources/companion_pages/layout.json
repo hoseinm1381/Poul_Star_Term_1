@@ -1,0 +1,1832 @@
+[
+  {
+    "session": 1,
+    "key": "teacher",
+    "html": "D:\\PoulStar_new_lessons\\Side_1\\General_term_1\\sources\\companion_pages\\01_teacher.html",
+    "pdf": "D:\\PoulStar_new_lessons\\Side_1\\General_term_1\\companions\\session_01\\Poulstar_L1_From_Zero_Teacher_FA_V1.pdf",
+    "expectedPages": 25,
+    "font": true,
+    "pages": [
+      {
+        "page": 1,
+        "overflow": 0,
+        "widthOverflow": 0
+      },
+      {
+        "page": 2,
+        "overflow": 0,
+        "widthOverflow": 0
+      },
+      {
+        "page": 3,
+        "overflow": 0,
+        "widthOverflow": 0
+      },
+      {
+        "page": 4,
+        "overflow": 0,
+        "widthOverflow": 0
+      },
+      {
+        "page": 5,
+        "overflow": 0,
+        "widthOverflow": 0
+      },
+      {
+        "page": 6,
+        "overflow": 0,
+        "widthOverflow": 0
+      },
+      {
+        "page": 7,
+        "overflow": 0,
+        "widthOverflow": 0
+      },
+      {
+        "page": 8,
+        "overflow": 0,
+        "widthOverflow": 0
+      },
+      {
+        "page": 9,
+        "overflow": 0,
+        "widthOverflow": 0
+      },
+      {
+        "page": 10,
+        "overflow": 0,
+        "widthOverflow": 0
+      },
+      {
+        "page": 11,
+        "overflow": 0,
+        "widthOverflow": 0
+      },
+      {
+        "page": 12,
+        "overflow": 0,
+        "widthOverflow": 0
+      },
+      {
+        "page": 13,
+        "overflow": 0,
+        "widthOverflow": 0
+      },
+      {
+        "page": 14,
+        "overflow": 0,
+        "widthOverflow": 0
+      },
+      {
+        "page": 15,
+        "overflow": 0,
+        "widthOverflow": 0
+      },
+      {
+        "page": 16,
+        "overflow": 0,
+        "widthOverflow": 0
+      },
+      {
+        "page": 17,
+        "overflow": 0,
+        "widthOverflow": 0
+      },
+      {
+        "page": 18,
+        "overflow": 0,
+        "widthOverflow": 0
+      },
+      {
+        "page": 19,
+        "overflow": 0,
+        "widthOverflow": 0
+      },
+      {
+        "page": 20,
+        "overflow": 0,
+        "widthOverflow": 0
+      },
+      {
+        "page": 21,
+        "overflow": 0,
+        "widthOverflow": 0
+      },
+      {
+        "page": 22,
+        "overflow": 0,
+        "widthOverflow": 0
+      },
+      {
+        "page": 23,
+        "overflow": 0,
+        "widthOverflow": 0
+      },
+      {
+        "page": 24,
+        "overflow": 0,
+        "widthOverflow": 0
+      },
+      {
+        "page": 25,
+        "overflow": 0,
+        "widthOverflow": 0
+      }
+    ]
+  },
+  {
+    "session": 2,
+    "key": "teacher",
+    "html": "D:\\PoulStar_new_lessons\\Side_1\\General_term_1\\sources\\companion_pages\\02_teacher.html",
+    "pdf": "D:\\PoulStar_new_lessons\\Side_1\\General_term_1\\companions\\session_02\\Poulstar_L2_From_Zero_Teacher_FA_V1.pdf",
+    "expectedPages": 29,
+    "font": true,
+    "pages": [
+      {
+        "page": 1,
+        "overflow": 0,
+        "widthOverflow": 0
+      },
+      {
+        "page": 2,
+        "overflow": 0,
+        "widthOverflow": 0
+      },
+      {
+        "page": 3,
+        "overflow": 0,
+        "widthOverflow": 0
+      },
+      {
+        "page": 4,
+        "overflow": 0,
+        "widthOverflow": 0
+      },
+      {
+        "page": 5,
+        "overflow": 0,
+        "widthOverflow": 0
+      },
+      {
+        "page": 6,
+        "overflow": 0,
+        "widthOverflow": 0
+      },
+      {
+        "page": 7,
+        "overflow": 0,
+        "widthOverflow": 0
+      },
+      {
+        "page": 8,
+        "overflow": 0,
+        "widthOverflow": 0
+      },
+      {
+        "page": 9,
+        "overflow": 0,
+        "widthOverflow": 0
+      },
+      {
+        "page": 10,
+        "overflow": 0,
+        "widthOverflow": 0
+      },
+      {
+        "page": 11,
+        "overflow": 0,
+        "widthOverflow": 0
+      },
+      {
+        "page": 12,
+        "overflow": 0,
+        "widthOverflow": 0
+      },
+      {
+        "page": 13,
+        "overflow": 0,
+        "widthOverflow": 0
+      },
+      {
+        "page": 14,
+        "overflow": 0,
+        "widthOverflow": 0
+      },
+      {
+        "page": 15,
+        "overflow": 0,
+        "widthOverflow": 0
+      },
+      {
+        "page": 16,
+        "overflow": 0,
+        "widthOverflow": 0
+      },
+      {
+        "page": 17,
+        "overflow": 0,
+        "widthOverflow": 0
+      },
+      {
+        "page": 18,
+        "overflow": 0,
+        "widthOverflow": 0
+      },
+      {
+        "page": 19,
+        "overflow": 0,
+        "widthOverflow": 0
+      },
+      {
+        "page": 20,
+        "overflow": 0,
+        "widthOverflow": 0
+      },
+      {
+        "page": 21,
+        "overflow": 0,
+        "widthOverflow": 0
+      },
+      {
+        "page": 22,
+        "overflow": 0,
+        "widthOverflow": 0
+      },
+      {
+        "page": 23,
+        "overflow": 0,
+        "widthOverflow": 0
+      },
+      {
+        "page": 24,
+        "overflow": 0,
+        "widthOverflow": 0
+      },
+      {
+        "page": 25,
+        "overflow": 0,
+        "widthOverflow": 0
+      },
+      {
+        "page": 26,
+        "overflow": 0,
+        "widthOverflow": 0
+      },
+      {
+        "page": 27,
+        "overflow": 0,
+        "widthOverflow": 0
+      },
+      {
+        "page": 28,
+        "overflow": 0,
+        "widthOverflow": 0
+      },
+      {
+        "page": 29,
+        "overflow": 0,
+        "widthOverflow": 0
+      }
+    ]
+  },
+  {
+    "session": 3,
+    "key": "teacher",
+    "html": "D:\\PoulStar_new_lessons\\Side_1\\General_term_1\\sources\\companion_pages\\03_teacher.html",
+    "pdf": "D:\\PoulStar_new_lessons\\Side_1\\General_term_1\\companions\\session_03\\Poulstar_L3_From_Zero_Teacher_FA_V1.pdf",
+    "expectedPages": 27,
+    "font": true,
+    "pages": [
+      {
+        "page": 1,
+        "overflow": 0,
+        "widthOverflow": 0
+      },
+      {
+        "page": 2,
+        "overflow": 0,
+        "widthOverflow": 0
+      },
+      {
+        "page": 3,
+        "overflow": 0,
+        "widthOverflow": 0
+      },
+      {
+        "page": 4,
+        "overflow": 0,
+        "widthOverflow": 0
+      },
+      {
+        "page": 5,
+        "overflow": 0,
+        "widthOverflow": 0
+      },
+      {
+        "page": 6,
+        "overflow": 0,
+        "widthOverflow": 0
+      },
+      {
+        "page": 7,
+        "overflow": 0,
+        "widthOverflow": 0
+      },
+      {
+        "page": 8,
+        "overflow": 0,
+        "widthOverflow": 0
+      },
+      {
+        "page": 9,
+        "overflow": 0,
+        "widthOverflow": 0
+      },
+      {
+        "page": 10,
+        "overflow": 0,
+        "widthOverflow": 0
+      },
+      {
+        "page": 11,
+        "overflow": 0,
+        "widthOverflow": 0
+      },
+      {
+        "page": 12,
+        "overflow": 0,
+        "widthOverflow": 0
+      },
+      {
+        "page": 13,
+        "overflow": 0,
+        "widthOverflow": 0
+      },
+      {
+        "page": 14,
+        "overflow": 0,
+        "widthOverflow": 0
+      },
+      {
+        "page": 15,
+        "overflow": 0,
+        "widthOverflow": 0
+      },
+      {
+        "page": 16,
+        "overflow": 0,
+        "widthOverflow": 0
+      },
+      {
+        "page": 17,
+        "overflow": 0,
+        "widthOverflow": 0
+      },
+      {
+        "page": 18,
+        "overflow": 0,
+        "widthOverflow": 0
+      },
+      {
+        "page": 19,
+        "overflow": 0,
+        "widthOverflow": 0
+      },
+      {
+        "page": 20,
+        "overflow": 0,
+        "widthOverflow": 0
+      },
+      {
+        "page": 21,
+        "overflow": 0,
+        "widthOverflow": 0
+      },
+      {
+        "page": 22,
+        "overflow": 0,
+        "widthOverflow": 0
+      },
+      {
+        "page": 23,
+        "overflow": 0,
+        "widthOverflow": 0
+      },
+      {
+        "page": 24,
+        "overflow": 0,
+        "widthOverflow": 0
+      },
+      {
+        "page": 25,
+        "overflow": 0,
+        "widthOverflow": 0
+      },
+      {
+        "page": 26,
+        "overflow": 0,
+        "widthOverflow": 0
+      },
+      {
+        "page": 27,
+        "overflow": 0,
+        "widthOverflow": 0
+      }
+    ]
+  },
+  {
+    "session": 4,
+    "key": "teacher",
+    "html": "D:\\PoulStar_new_lessons\\Side_1\\General_term_1\\sources\\companion_pages\\04_teacher.html",
+    "pdf": "D:\\PoulStar_new_lessons\\Side_1\\General_term_1\\companions\\session_04\\Poulstar_L4_From_Zero_Teacher_FA_V1.pdf",
+    "expectedPages": 27,
+    "font": true,
+    "pages": [
+      {
+        "page": 1,
+        "overflow": 0,
+        "widthOverflow": 0
+      },
+      {
+        "page": 2,
+        "overflow": 0,
+        "widthOverflow": 0
+      },
+      {
+        "page": 3,
+        "overflow": 0,
+        "widthOverflow": 0
+      },
+      {
+        "page": 4,
+        "overflow": 0,
+        "widthOverflow": 0
+      },
+      {
+        "page": 5,
+        "overflow": 0,
+        "widthOverflow": 0
+      },
+      {
+        "page": 6,
+        "overflow": 0,
+        "widthOverflow": 0
+      },
+      {
+        "page": 7,
+        "overflow": 0,
+        "widthOverflow": 0
+      },
+      {
+        "page": 8,
+        "overflow": 0,
+        "widthOverflow": 0
+      },
+      {
+        "page": 9,
+        "overflow": 0,
+        "widthOverflow": 0
+      },
+      {
+        "page": 10,
+        "overflow": 0,
+        "widthOverflow": 0
+      },
+      {
+        "page": 11,
+        "overflow": 0,
+        "widthOverflow": 0
+      },
+      {
+        "page": 12,
+        "overflow": 0,
+        "widthOverflow": 0
+      },
+      {
+        "page": 13,
+        "overflow": 0,
+        "widthOverflow": 0
+      },
+      {
+        "page": 14,
+        "overflow": 0,
+        "widthOverflow": 0
+      },
+      {
+        "page": 15,
+        "overflow": 0,
+        "widthOverflow": 0
+      },
+      {
+        "page": 16,
+        "overflow": 0,
+        "widthOverflow": 0
+      },
+      {
+        "page": 17,
+        "overflow": 0,
+        "widthOverflow": 0
+      },
+      {
+        "page": 18,
+        "overflow": 0,
+        "widthOverflow": 0
+      },
+      {
+        "page": 19,
+        "overflow": 0,
+        "widthOverflow": 0
+      },
+      {
+        "page": 20,
+        "overflow": 0,
+        "widthOverflow": 0
+      },
+      {
+        "page": 21,
+        "overflow": 0,
+        "widthOverflow": 0
+      },
+      {
+        "page": 22,
+        "overflow": 0,
+        "widthOverflow": 0
+      },
+      {
+        "page": 23,
+        "overflow": 0,
+        "widthOverflow": 0
+      },
+      {
+        "page": 24,
+        "overflow": 0,
+        "widthOverflow": 0
+      },
+      {
+        "page": 25,
+        "overflow": 0,
+        "widthOverflow": 0
+      },
+      {
+        "page": 26,
+        "overflow": 0,
+        "widthOverflow": 0
+      },
+      {
+        "page": 27,
+        "overflow": 0,
+        "widthOverflow": 0
+      }
+    ]
+  },
+  {
+    "session": 5,
+    "key": "teacher",
+    "html": "D:\\PoulStar_new_lessons\\Side_1\\General_term_1\\sources\\companion_pages\\05_teacher.html",
+    "pdf": "D:\\PoulStar_new_lessons\\Side_1\\General_term_1\\companions\\session_05\\Poulstar_L5_From_Zero_Teacher_FA_V1.pdf",
+    "expectedPages": 26,
+    "font": true,
+    "pages": [
+      {
+        "page": 1,
+        "overflow": 0,
+        "widthOverflow": 0
+      },
+      {
+        "page": 2,
+        "overflow": 0,
+        "widthOverflow": 0
+      },
+      {
+        "page": 3,
+        "overflow": 0,
+        "widthOverflow": 0
+      },
+      {
+        "page": 4,
+        "overflow": 0,
+        "widthOverflow": 0
+      },
+      {
+        "page": 5,
+        "overflow": 0,
+        "widthOverflow": 0
+      },
+      {
+        "page": 6,
+        "overflow": 0,
+        "widthOverflow": 0
+      },
+      {
+        "page": 7,
+        "overflow": 0,
+        "widthOverflow": 0
+      },
+      {
+        "page": 8,
+        "overflow": 0,
+        "widthOverflow": 0
+      },
+      {
+        "page": 9,
+        "overflow": 0,
+        "widthOverflow": 0
+      },
+      {
+        "page": 10,
+        "overflow": 0,
+        "widthOverflow": 0
+      },
+      {
+        "page": 11,
+        "overflow": 0,
+        "widthOverflow": 0
+      },
+      {
+        "page": 12,
+        "overflow": 0,
+        "widthOverflow": 0
+      },
+      {
+        "page": 13,
+        "overflow": 0,
+        "widthOverflow": 0
+      },
+      {
+        "page": 14,
+        "overflow": 0,
+        "widthOverflow": 0
+      },
+      {
+        "page": 15,
+        "overflow": 0,
+        "widthOverflow": 0
+      },
+      {
+        "page": 16,
+        "overflow": 0,
+        "widthOverflow": 0
+      },
+      {
+        "page": 17,
+        "overflow": 0,
+        "widthOverflow": 0
+      },
+      {
+        "page": 18,
+        "overflow": 0,
+        "widthOverflow": 0
+      },
+      {
+        "page": 19,
+        "overflow": 0,
+        "widthOverflow": 0
+      },
+      {
+        "page": 20,
+        "overflow": 0,
+        "widthOverflow": 0
+      },
+      {
+        "page": 21,
+        "overflow": 0,
+        "widthOverflow": 0
+      },
+      {
+        "page": 22,
+        "overflow": 0,
+        "widthOverflow": 0
+      },
+      {
+        "page": 23,
+        "overflow": 0,
+        "widthOverflow": 0
+      },
+      {
+        "page": 24,
+        "overflow": 0,
+        "widthOverflow": 0
+      },
+      {
+        "page": 25,
+        "overflow": 0,
+        "widthOverflow": 0
+      },
+      {
+        "page": 26,
+        "overflow": 0,
+        "widthOverflow": 0
+      }
+    ]
+  },
+  {
+    "session": 6,
+    "key": "teacher",
+    "html": "D:\\PoulStar_new_lessons\\Side_1\\General_term_1\\sources\\companion_pages\\06_teacher.html",
+    "pdf": "D:\\PoulStar_new_lessons\\Side_1\\General_term_1\\companions\\session_06\\Poulstar_L6_From_Zero_Teacher_FA_V1.pdf",
+    "expectedPages": 27,
+    "font": true,
+    "pages": [
+      {
+        "page": 1,
+        "overflow": 0,
+        "widthOverflow": 0
+      },
+      {
+        "page": 2,
+        "overflow": 0,
+        "widthOverflow": 0
+      },
+      {
+        "page": 3,
+        "overflow": 0,
+        "widthOverflow": 0
+      },
+      {
+        "page": 4,
+        "overflow": 0,
+        "widthOverflow": 0
+      },
+      {
+        "page": 5,
+        "overflow": 0,
+        "widthOverflow": 0
+      },
+      {
+        "page": 6,
+        "overflow": 0,
+        "widthOverflow": 0
+      },
+      {
+        "page": 7,
+        "overflow": 0,
+        "widthOverflow": 0
+      },
+      {
+        "page": 8,
+        "overflow": 0,
+        "widthOverflow": 0
+      },
+      {
+        "page": 9,
+        "overflow": 0,
+        "widthOverflow": 0
+      },
+      {
+        "page": 10,
+        "overflow": 0,
+        "widthOverflow": 0
+      },
+      {
+        "page": 11,
+        "overflow": 0,
+        "widthOverflow": 0
+      },
+      {
+        "page": 12,
+        "overflow": 0,
+        "widthOverflow": 0
+      },
+      {
+        "page": 13,
+        "overflow": 0,
+        "widthOverflow": 0
+      },
+      {
+        "page": 14,
+        "overflow": 0,
+        "widthOverflow": 0
+      },
+      {
+        "page": 15,
+        "overflow": 0,
+        "widthOverflow": 0
+      },
+      {
+        "page": 16,
+        "overflow": 0,
+        "widthOverflow": 0
+      },
+      {
+        "page": 17,
+        "overflow": 0,
+        "widthOverflow": 0
+      },
+      {
+        "page": 18,
+        "overflow": 0,
+        "widthOverflow": 0
+      },
+      {
+        "page": 19,
+        "overflow": 0,
+        "widthOverflow": 0
+      },
+      {
+        "page": 20,
+        "overflow": 0,
+        "widthOverflow": 0
+      },
+      {
+        "page": 21,
+        "overflow": 0,
+        "widthOverflow": 0
+      },
+      {
+        "page": 22,
+        "overflow": 0,
+        "widthOverflow": 0
+      },
+      {
+        "page": 23,
+        "overflow": 0,
+        "widthOverflow": 0
+      },
+      {
+        "page": 24,
+        "overflow": 0,
+        "widthOverflow": 0
+      },
+      {
+        "page": 25,
+        "overflow": 0,
+        "widthOverflow": 0
+      },
+      {
+        "page": 26,
+        "overflow": 0,
+        "widthOverflow": 0
+      },
+      {
+        "page": 27,
+        "overflow": 0,
+        "widthOverflow": 0
+      }
+    ]
+  },
+  {
+    "session": 7,
+    "key": "teacher",
+    "html": "D:\\PoulStar_new_lessons\\Side_1\\General_term_1\\sources\\companion_pages\\07_teacher.html",
+    "pdf": "D:\\PoulStar_new_lessons\\Side_1\\General_term_1\\companions\\session_07\\Poulstar_L7_From_Zero_Teacher_FA_V1.pdf",
+    "expectedPages": 29,
+    "font": true,
+    "pages": [
+      {
+        "page": 1,
+        "overflow": 0,
+        "widthOverflow": 0
+      },
+      {
+        "page": 2,
+        "overflow": 0,
+        "widthOverflow": 0
+      },
+      {
+        "page": 3,
+        "overflow": 0,
+        "widthOverflow": 0
+      },
+      {
+        "page": 4,
+        "overflow": 0,
+        "widthOverflow": 0
+      },
+      {
+        "page": 5,
+        "overflow": 0,
+        "widthOverflow": 0
+      },
+      {
+        "page": 6,
+        "overflow": 0,
+        "widthOverflow": 0
+      },
+      {
+        "page": 7,
+        "overflow": 0,
+        "widthOverflow": 0
+      },
+      {
+        "page": 8,
+        "overflow": 0,
+        "widthOverflow": 0
+      },
+      {
+        "page": 9,
+        "overflow": 0,
+        "widthOverflow": 0
+      },
+      {
+        "page": 10,
+        "overflow": 0,
+        "widthOverflow": 0
+      },
+      {
+        "page": 11,
+        "overflow": 0,
+        "widthOverflow": 0
+      },
+      {
+        "page": 12,
+        "overflow": 0,
+        "widthOverflow": 0
+      },
+      {
+        "page": 13,
+        "overflow": 0,
+        "widthOverflow": 0
+      },
+      {
+        "page": 14,
+        "overflow": 0,
+        "widthOverflow": 0
+      },
+      {
+        "page": 15,
+        "overflow": 0,
+        "widthOverflow": 0
+      },
+      {
+        "page": 16,
+        "overflow": 0,
+        "widthOverflow": 0
+      },
+      {
+        "page": 17,
+        "overflow": 0,
+        "widthOverflow": 0
+      },
+      {
+        "page": 18,
+        "overflow": 0,
+        "widthOverflow": 0
+      },
+      {
+        "page": 19,
+        "overflow": 0,
+        "widthOverflow": 0
+      },
+      {
+        "page": 20,
+        "overflow": 0,
+        "widthOverflow": 0
+      },
+      {
+        "page": 21,
+        "overflow": 0,
+        "widthOverflow": 0
+      },
+      {
+        "page": 22,
+        "overflow": 0,
+        "widthOverflow": 0
+      },
+      {
+        "page": 23,
+        "overflow": 0,
+        "widthOverflow": 0
+      },
+      {
+        "page": 24,
+        "overflow": 0,
+        "widthOverflow": 0
+      },
+      {
+        "page": 25,
+        "overflow": 0,
+        "widthOverflow": 0
+      },
+      {
+        "page": 26,
+        "overflow": 0,
+        "widthOverflow": 0
+      },
+      {
+        "page": 27,
+        "overflow": 0,
+        "widthOverflow": 0
+      },
+      {
+        "page": 28,
+        "overflow": 0,
+        "widthOverflow": 0
+      },
+      {
+        "page": 29,
+        "overflow": 0,
+        "widthOverflow": 0
+      }
+    ]
+  },
+  {
+    "session": 8,
+    "key": "teacher",
+    "html": "D:\\PoulStar_new_lessons\\Side_1\\General_term_1\\sources\\companion_pages\\08_teacher.html",
+    "pdf": "D:\\PoulStar_new_lessons\\Side_1\\General_term_1\\companions\\session_08\\Poulstar_L8_From_Zero_Teacher_FA_V2.pdf",
+    "expectedPages": 30,
+    "font": true,
+    "pages": [
+      {
+        "page": 1,
+        "overflow": 0,
+        "widthOverflow": 0
+      },
+      {
+        "page": 2,
+        "overflow": 0,
+        "widthOverflow": 0
+      },
+      {
+        "page": 3,
+        "overflow": 0,
+        "widthOverflow": 0
+      },
+      {
+        "page": 4,
+        "overflow": 0,
+        "widthOverflow": 0
+      },
+      {
+        "page": 5,
+        "overflow": 0,
+        "widthOverflow": 0
+      },
+      {
+        "page": 6,
+        "overflow": 0,
+        "widthOverflow": 0
+      },
+      {
+        "page": 7,
+        "overflow": 0,
+        "widthOverflow": 0
+      },
+      {
+        "page": 8,
+        "overflow": 0,
+        "widthOverflow": 0
+      },
+      {
+        "page": 9,
+        "overflow": 0,
+        "widthOverflow": 0
+      },
+      {
+        "page": 10,
+        "overflow": 0,
+        "widthOverflow": 0
+      },
+      {
+        "page": 11,
+        "overflow": 0,
+        "widthOverflow": 0
+      },
+      {
+        "page": 12,
+        "overflow": 0,
+        "widthOverflow": 0
+      },
+      {
+        "page": 13,
+        "overflow": 0,
+        "widthOverflow": 0
+      },
+      {
+        "page": 14,
+        "overflow": 0,
+        "widthOverflow": 0
+      },
+      {
+        "page": 15,
+        "overflow": 0,
+        "widthOverflow": 0
+      },
+      {
+        "page": 16,
+        "overflow": 0,
+        "widthOverflow": 0
+      },
+      {
+        "page": 17,
+        "overflow": 0,
+        "widthOverflow": 0
+      },
+      {
+        "page": 18,
+        "overflow": 0,
+        "widthOverflow": 0
+      },
+      {
+        "page": 19,
+        "overflow": 0,
+        "widthOverflow": 0
+      },
+      {
+        "page": 20,
+        "overflow": 0,
+        "widthOverflow": 0
+      },
+      {
+        "page": 21,
+        "overflow": 0,
+        "widthOverflow": 0
+      },
+      {
+        "page": 22,
+        "overflow": 0,
+        "widthOverflow": 0
+      },
+      {
+        "page": 23,
+        "overflow": 0,
+        "widthOverflow": 0
+      },
+      {
+        "page": 24,
+        "overflow": 0,
+        "widthOverflow": 0
+      },
+      {
+        "page": 25,
+        "overflow": 0,
+        "widthOverflow": 0
+      },
+      {
+        "page": 26,
+        "overflow": 0,
+        "widthOverflow": 0
+      },
+      {
+        "page": 27,
+        "overflow": 0,
+        "widthOverflow": 0
+      },
+      {
+        "page": 28,
+        "overflow": 0,
+        "widthOverflow": 0
+      },
+      {
+        "page": 29,
+        "overflow": 0,
+        "widthOverflow": 0
+      },
+      {
+        "page": 30,
+        "overflow": 0,
+        "widthOverflow": 0
+      }
+    ]
+  },
+  {
+    "session": 9,
+    "key": "teacher",
+    "html": "D:\\PoulStar_new_lessons\\Side_1\\General_term_1\\sources\\companion_pages\\09_teacher.html",
+    "pdf": "D:\\PoulStar_new_lessons\\Side_1\\General_term_1\\companions\\session_09\\Poulstar_L9_From_Zero_Teacher_FA_V2.pdf",
+    "expectedPages": 29,
+    "font": true,
+    "pages": [
+      {
+        "page": 1,
+        "overflow": 0,
+        "widthOverflow": 0
+      },
+      {
+        "page": 2,
+        "overflow": 0,
+        "widthOverflow": 0
+      },
+      {
+        "page": 3,
+        "overflow": 0,
+        "widthOverflow": 0
+      },
+      {
+        "page": 4,
+        "overflow": 0,
+        "widthOverflow": 0
+      },
+      {
+        "page": 5,
+        "overflow": 0,
+        "widthOverflow": 0
+      },
+      {
+        "page": 6,
+        "overflow": 0,
+        "widthOverflow": 0
+      },
+      {
+        "page": 7,
+        "overflow": 0,
+        "widthOverflow": 0
+      },
+      {
+        "page": 8,
+        "overflow": 0,
+        "widthOverflow": 0
+      },
+      {
+        "page": 9,
+        "overflow": 0,
+        "widthOverflow": 0
+      },
+      {
+        "page": 10,
+        "overflow": 0,
+        "widthOverflow": 0
+      },
+      {
+        "page": 11,
+        "overflow": 0,
+        "widthOverflow": 0
+      },
+      {
+        "page": 12,
+        "overflow": 0,
+        "widthOverflow": 0
+      },
+      {
+        "page": 13,
+        "overflow": 0,
+        "widthOverflow": 0
+      },
+      {
+        "page": 14,
+        "overflow": 0,
+        "widthOverflow": 0
+      },
+      {
+        "page": 15,
+        "overflow": 0,
+        "widthOverflow": 0
+      },
+      {
+        "page": 16,
+        "overflow": 0,
+        "widthOverflow": 0
+      },
+      {
+        "page": 17,
+        "overflow": 0,
+        "widthOverflow": 0
+      },
+      {
+        "page": 18,
+        "overflow": 0,
+        "widthOverflow": 0
+      },
+      {
+        "page": 19,
+        "overflow": 0,
+        "widthOverflow": 0
+      },
+      {
+        "page": 20,
+        "overflow": 0,
+        "widthOverflow": 0
+      },
+      {
+        "page": 21,
+        "overflow": 0,
+        "widthOverflow": 0
+      },
+      {
+        "page": 22,
+        "overflow": 0,
+        "widthOverflow": 0
+      },
+      {
+        "page": 23,
+        "overflow": 0,
+        "widthOverflow": 0
+      },
+      {
+        "page": 24,
+        "overflow": 0,
+        "widthOverflow": 0
+      },
+      {
+        "page": 25,
+        "overflow": 0,
+        "widthOverflow": 0
+      },
+      {
+        "page": 26,
+        "overflow": 0,
+        "widthOverflow": 0
+      },
+      {
+        "page": 27,
+        "overflow": 0,
+        "widthOverflow": 0
+      },
+      {
+        "page": 28,
+        "overflow": 0,
+        "widthOverflow": 0
+      },
+      {
+        "page": 29,
+        "overflow": 0,
+        "widthOverflow": 0
+      }
+    ]
+  },
+  {
+    "session": 10,
+    "key": "teacher",
+    "html": "D:\\PoulStar_new_lessons\\Side_1\\General_term_1\\sources\\companion_pages\\10_teacher.html",
+    "pdf": "D:\\PoulStar_new_lessons\\Side_1\\General_term_1\\companions\\session_10\\Poulstar_L10_From_Zero_Teacher_FA_V1.pdf",
+    "expectedPages": 28,
+    "font": true,
+    "pages": [
+      {
+        "page": 1,
+        "overflow": 0,
+        "widthOverflow": 0
+      },
+      {
+        "page": 2,
+        "overflow": 0,
+        "widthOverflow": 0
+      },
+      {
+        "page": 3,
+        "overflow": 0,
+        "widthOverflow": 0
+      },
+      {
+        "page": 4,
+        "overflow": 0,
+        "widthOverflow": 0
+      },
+      {
+        "page": 5,
+        "overflow": 0,
+        "widthOverflow": 0
+      },
+      {
+        "page": 6,
+        "overflow": 0,
+        "widthOverflow": 0
+      },
+      {
+        "page": 7,
+        "overflow": 0,
+        "widthOverflow": 0
+      },
+      {
+        "page": 8,
+        "overflow": 0,
+        "widthOverflow": 0
+      },
+      {
+        "page": 9,
+        "overflow": 0,
+        "widthOverflow": 0
+      },
+      {
+        "page": 10,
+        "overflow": 0,
+        "widthOverflow": 0
+      },
+      {
+        "page": 11,
+        "overflow": 0,
+        "widthOverflow": 0
+      },
+      {
+        "page": 12,
+        "overflow": 0,
+        "widthOverflow": 0
+      },
+      {
+        "page": 13,
+        "overflow": 0,
+        "widthOverflow": 0
+      },
+      {
+        "page": 14,
+        "overflow": 0,
+        "widthOverflow": 0
+      },
+      {
+        "page": 15,
+        "overflow": 0,
+        "widthOverflow": 0
+      },
+      {
+        "page": 16,
+        "overflow": 0,
+        "widthOverflow": 0
+      },
+      {
+        "page": 17,
+        "overflow": 0,
+        "widthOverflow": 0
+      },
+      {
+        "page": 18,
+        "overflow": 0,
+        "widthOverflow": 0
+      },
+      {
+        "page": 19,
+        "overflow": 0,
+        "widthOverflow": 0
+      },
+      {
+        "page": 20,
+        "overflow": 0,
+        "widthOverflow": 0
+      },
+      {
+        "page": 21,
+        "overflow": 0,
+        "widthOverflow": 0
+      },
+      {
+        "page": 22,
+        "overflow": 0,
+        "widthOverflow": 0
+      },
+      {
+        "page": 23,
+        "overflow": 0,
+        "widthOverflow": 0
+      },
+      {
+        "page": 24,
+        "overflow": 0,
+        "widthOverflow": 0
+      },
+      {
+        "page": 25,
+        "overflow": 0,
+        "widthOverflow": 0
+      },
+      {
+        "page": 26,
+        "overflow": 0,
+        "widthOverflow": 0
+      },
+      {
+        "page": 27,
+        "overflow": 0,
+        "widthOverflow": 0
+      },
+      {
+        "page": 28,
+        "overflow": 0,
+        "widthOverflow": 0
+      }
+    ]
+  },
+  {
+    "session": 11,
+    "key": "teacher",
+    "html": "D:\\PoulStar_new_lessons\\Side_1\\General_term_1\\sources\\companion_pages\\11_teacher.html",
+    "pdf": "D:\\PoulStar_new_lessons\\Side_1\\General_term_1\\companions\\session_11\\Poulstar_L11_From_Zero_Teacher_FA_V1.pdf",
+    "expectedPages": 35,
+    "font": true,
+    "pages": [
+      {
+        "page": 1,
+        "overflow": 0,
+        "widthOverflow": 0
+      },
+      {
+        "page": 2,
+        "overflow": 0,
+        "widthOverflow": 0
+      },
+      {
+        "page": 3,
+        "overflow": 0,
+        "widthOverflow": 0
+      },
+      {
+        "page": 4,
+        "overflow": 0,
+        "widthOverflow": 0
+      },
+      {
+        "page": 5,
+        "overflow": 0,
+        "widthOverflow": 0
+      },
+      {
+        "page": 6,
+        "overflow": 0,
+        "widthOverflow": 0
+      },
+      {
+        "page": 7,
+        "overflow": 0,
+        "widthOverflow": 0
+      },
+      {
+        "page": 8,
+        "overflow": 0,
+        "widthOverflow": 0
+      },
+      {
+        "page": 9,
+        "overflow": 0,
+        "widthOverflow": 0
+      },
+      {
+        "page": 10,
+        "overflow": 0,
+        "widthOverflow": 0
+      },
+      {
+        "page": 11,
+        "overflow": 0,
+        "widthOverflow": 0
+      },
+      {
+        "page": 12,
+        "overflow": 0,
+        "widthOverflow": 0
+      },
+      {
+        "page": 13,
+        "overflow": 0,
+        "widthOverflow": 0
+      },
+      {
+        "page": 14,
+        "overflow": 0,
+        "widthOverflow": 0
+      },
+      {
+        "page": 15,
+        "overflow": 0,
+        "widthOverflow": 0
+      },
+      {
+        "page": 16,
+        "overflow": 0,
+        "widthOverflow": 0
+      },
+      {
+        "page": 17,
+        "overflow": 0,
+        "widthOverflow": 0
+      },
+      {
+        "page": 18,
+        "overflow": 0,
+        "widthOverflow": 0
+      },
+      {
+        "page": 19,
+        "overflow": 0,
+        "widthOverflow": 0
+      },
+      {
+        "page": 20,
+        "overflow": 0,
+        "widthOverflow": 0
+      },
+      {
+        "page": 21,
+        "overflow": 0,
+        "widthOverflow": 0
+      },
+      {
+        "page": 22,
+        "overflow": 0,
+        "widthOverflow": 0
+      },
+      {
+        "page": 23,
+        "overflow": 0,
+        "widthOverflow": 0
+      },
+      {
+        "page": 24,
+        "overflow": 0,
+        "widthOverflow": 0
+      },
+      {
+        "page": 25,
+        "overflow": 0,
+        "widthOverflow": 0
+      },
+      {
+        "page": 26,
+        "overflow": 0,
+        "widthOverflow": 0
+      },
+      {
+        "page": 27,
+        "overflow": 0,
+        "widthOverflow": 0
+      },
+      {
+        "page": 28,
+        "overflow": 0,
+        "widthOverflow": 0
+      },
+      {
+        "page": 29,
+        "overflow": 0,
+        "widthOverflow": 0
+      },
+      {
+        "page": 30,
+        "overflow": 0,
+        "widthOverflow": 0
+      },
+      {
+        "page": 31,
+        "overflow": 0,
+        "widthOverflow": 0
+      },
+      {
+        "page": 32,
+        "overflow": 0,
+        "widthOverflow": 0
+      },
+      {
+        "page": 33,
+        "overflow": 0,
+        "widthOverflow": 0
+      },
+      {
+        "page": 34,
+        "overflow": 0,
+        "widthOverflow": 0
+      },
+      {
+        "page": 35,
+        "overflow": 0,
+        "widthOverflow": 0
+      }
+    ]
+  },
+  {
+    "session": 12,
+    "key": "teacher",
+    "html": "D:\\PoulStar_new_lessons\\Side_1\\General_term_1\\sources\\companion_pages\\12_teacher.html",
+    "pdf": "D:\\PoulStar_new_lessons\\Side_1\\General_term_1\\companions\\session_12\\Poulstar_L12_From_Zero_Teacher_FA_V2.pdf",
+    "expectedPages": 30,
+    "font": true,
+    "pages": [
+      {
+        "page": 1,
+        "overflow": 0,
+        "widthOverflow": 0
+      },
+      {
+        "page": 2,
+        "overflow": 0,
+        "widthOverflow": 0
+      },
+      {
+        "page": 3,
+        "overflow": 0,
+        "widthOverflow": 0
+      },
+      {
+        "page": 4,
+        "overflow": 0,
+        "widthOverflow": 0
+      },
+      {
+        "page": 5,
+        "overflow": 0,
+        "widthOverflow": 0
+      },
+      {
+        "page": 6,
+        "overflow": 0,
+        "widthOverflow": 0
+      },
+      {
+        "page": 7,
+        "overflow": 0,
+        "widthOverflow": 0
+      },
+      {
+        "page": 8,
+        "overflow": 0,
+        "widthOverflow": 0
+      },
+      {
+        "page": 9,
+        "overflow": 0,
+        "widthOverflow": 0
+      },
+      {
+        "page": 10,
+        "overflow": 0,
+        "widthOverflow": 0
+      },
+      {
+        "page": 11,
+        "overflow": 0,
+        "widthOverflow": 0
+      },
+      {
+        "page": 12,
+        "overflow": 0,
+        "widthOverflow": 0
+      },
+      {
+        "page": 13,
+        "overflow": 0,
+        "widthOverflow": 0
+      },
+      {
+        "page": 14,
+        "overflow": 0,
+        "widthOverflow": 0
+      },
+      {
+        "page": 15,
+        "overflow": 0,
+        "widthOverflow": 0
+      },
+      {
+        "page": 16,
+        "overflow": 0,
+        "widthOverflow": 0
+      },
+      {
+        "page": 17,
+        "overflow": 0,
+        "widthOverflow": 0
+      },
+      {
+        "page": 18,
+        "overflow": 0,
+        "widthOverflow": 0
+      },
+      {
+        "page": 19,
+        "overflow": 0,
+        "widthOverflow": 0
+      },
+      {
+        "page": 20,
+        "overflow": 0,
+        "widthOverflow": 0
+      },
+      {
+        "page": 21,
+        "overflow": 0,
+        "widthOverflow": 0
+      },
+      {
+        "page": 22,
+        "overflow": 0,
+        "widthOverflow": 0
+      },
+      {
+        "page": 23,
+        "overflow": 0,
+        "widthOverflow": 0
+      },
+      {
+        "page": 24,
+        "overflow": 0,
+        "widthOverflow": 0
+      },
+      {
+        "page": 25,
+        "overflow": 0,
+        "widthOverflow": 0
+      },
+      {
+        "page": 26,
+        "overflow": 0,
+        "widthOverflow": 0
+      },
+      {
+        "page": 27,
+        "overflow": 0,
+        "widthOverflow": 0
+      },
+      {
+        "page": 28,
+        "overflow": 0,
+        "widthOverflow": 0
+      },
+      {
+        "page": 29,
+        "overflow": 0,
+        "widthOverflow": 0
+      },
+      {
+        "page": 30,
+        "overflow": 0,
+        "widthOverflow": 0
+      }
+    ]
+  }
+]

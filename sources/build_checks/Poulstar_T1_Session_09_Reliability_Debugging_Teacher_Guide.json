@@ -1,0 +1,352 @@
+{
+  "edition": "simple",
+  "pages": 13,
+  "issues": [],
+  "fontReady": true,
+  "contentPreserved": true,
+  "navigation": {
+    "targets": [
+      {
+        "id": "s09-start",
+        "page": 1,
+        "kind": "section",
+        "title": "داستان امروز؛ این یک صفحه را اول بخوانید"
+      },
+      {
+        "id": "s09-index",
+        "page": 1,
+        "kind": "anchor",
+        "title": ""
+      },
+      {
+        "id": "s09-plan",
+        "page": 1,
+        "kind": "anchor",
+        "title": ""
+      },
+      {
+        "id": "s09-product",
+        "page": 2,
+        "kind": "section",
+        "title": "ادامهٔ کار پس از خطا"
+      },
+      {
+        "id": "s09-step-1",
+        "page": 3,
+        "kind": "section",
+        "title": "کار 1 · اول نقص را ببین"
+      },
+      {
+        "id": "s09-activity-reproduce",
+        "page": 3,
+        "kind": "anchor",
+        "title": ""
+      },
+      {
+        "id": "s09-scene-1",
+        "page": 3,
+        "kind": "anchor",
+        "title": ""
+      },
+      {
+        "id": "classroom-setup",
+        "page": 3,
+        "kind": "anchor",
+        "title": ""
+      },
+      {
+        "id": "s09-concept-1",
+        "page": 4,
+        "kind": "section",
+        "title": "لاگ‌ها را از کجا بخوانیم و چه نوعی‌اند؟"
+      },
+      {
+        "id": "s09-concept-2",
+        "page": 5,
+        "kind": "section",
+        "title": "سطح لاگ؛ DEBUG، INFO، WARN و ERROR"
+      },
+      {
+        "id": "s09-step-2",
+        "page": 6,
+        "kind": "section",
+        "title": "کار 2 · پیدا کردن محل خطا"
+      },
+      {
+        "id": "s09-activity-isolate-failure",
+        "page": 6,
+        "kind": "anchor",
+        "title": ""
+      },
+      {
+        "id": "s09-scene-2",
+        "page": 6,
+        "kind": "anchor",
+        "title": ""
+      },
+      {
+        "id": "s09-prompt-isolate-failure",
+        "page": 6,
+        "kind": "anchor",
+        "title": ""
+      },
+      {
+        "id": "s09-prompt-isolate-failure-en",
+        "page": 6,
+        "kind": "anchor",
+        "title": ""
+      },
+      {
+        "id": "s09-step-3",
+        "page": 7,
+        "kind": "section",
+        "title": "کار 3 · بازیابی خواندنی"
+      },
+      {
+        "id": "s09-activity-recover",
+        "page": 7,
+        "kind": "anchor",
+        "title": ""
+      },
+      {
+        "id": "s09-prompt-1",
+        "page": 7,
+        "kind": "anchor",
+        "title": ""
+      },
+      {
+        "id": "s09-prompt-1-en",
+        "page": 7,
+        "kind": "anchor",
+        "title": ""
+      },
+      {
+        "id": "s09-step-4",
+        "page": 8,
+        "kind": "section",
+        "title": "کار 4 · لاگ محدود و کد پیگیری"
+      },
+      {
+        "id": "s09-activity-log",
+        "page": 8,
+        "kind": "anchor",
+        "title": ""
+      },
+      {
+        "id": "s09-scene-3",
+        "page": 8,
+        "kind": "anchor",
+        "title": ""
+      },
+      {
+        "id": "s09-prompt-2",
+        "page": 8,
+        "kind": "anchor",
+        "title": ""
+      },
+      {
+        "id": "s09-prompt-2-en",
+        "page": 8,
+        "kind": "anchor",
+        "title": ""
+      },
+      {
+        "id": "s09-step-5",
+        "page": 9,
+        "kind": "section",
+        "title": "کار 5 · ردیابی یک خطا با کد"
+      },
+      {
+        "id": "s09-activity-trace-error",
+        "page": 9,
+        "kind": "anchor",
+        "title": ""
+      },
+      {
+        "id": "s09-prompt-trace-error",
+        "page": 9,
+        "kind": "anchor",
+        "title": ""
+      },
+      {
+        "id": "s09-prompt-trace-error-en",
+        "page": 9,
+        "kind": "anchor",
+        "title": ""
+      },
+      {
+        "id": "s09-step-6",
+        "page": 10,
+        "kind": "section",
+        "title": "کار 6 · نمای سلامت سیستم و تاریخچهٔ تغییرات (برای مسئول)"
+      },
+      {
+        "id": "s09-activity-health-and-history",
+        "page": 10,
+        "kind": "anchor",
+        "title": ""
+      },
+      {
+        "id": "s09-prompt-health-and-history",
+        "page": 10,
+        "kind": "anchor",
+        "title": ""
+      },
+      {
+        "id": "s09-prompt-health-and-history-en",
+        "page": 10,
+        "kind": "anchor",
+        "title": ""
+      },
+      {
+        "id": "s09-step-7",
+        "page": 11,
+        "kind": "section",
+        "title": "کار 7 · مرز ورودی و فایل خصوصی"
+      },
+      {
+        "id": "s09-activity-test-boundaries",
+        "page": 11,
+        "kind": "anchor",
+        "title": ""
+      },
+      {
+        "id": "s09-prompt-test-boundaries",
+        "page": 11,
+        "kind": "anchor",
+        "title": ""
+      },
+      {
+        "id": "s09-prompt-test-boundaries-en",
+        "page": 11,
+        "kind": "anchor",
+        "title": ""
+      },
+      {
+        "id": "s09-step-8",
+        "page": 12,
+        "kind": "section",
+        "title": "کار 8 · آزمون دستگاه دوم و بستن شبکه"
+      },
+      {
+        "id": "s09-activity-network",
+        "page": 12,
+        "kind": "anchor",
+        "title": ""
+      },
+      {
+        "id": "s09-prompt-3",
+        "page": 12,
+        "kind": "anchor",
+        "title": ""
+      },
+      {
+        "id": "s09-prompt-3-en",
+        "page": 12,
+        "kind": "anchor",
+        "title": ""
+      },
+      {
+        "id": "s09-handoff",
+        "page": 13,
+        "kind": "section",
+        "title": "پایان جلسه؛ آزمون، تحویل و قدم بعد"
+      }
+    ],
+    "links": [
+      {
+        "target": "classroom-setup",
+        "page": 1,
+        "kind": "route",
+        "from": ""
+      },
+      {
+        "target": "s09-start",
+        "page": 1,
+        "kind": "route",
+        "from": ""
+      },
+      {
+        "target": "s09-start",
+        "page": 2,
+        "kind": "route",
+        "from": ""
+      },
+      {
+        "target": "s09-start",
+        "page": 3,
+        "kind": "route",
+        "from": ""
+      },
+      {
+        "target": "s09-start",
+        "page": 4,
+        "kind": "route",
+        "from": ""
+      },
+      {
+        "target": "s09-start",
+        "page": 5,
+        "kind": "route",
+        "from": ""
+      },
+      {
+        "target": "s09-start",
+        "page": 6,
+        "kind": "route",
+        "from": ""
+      },
+      {
+        "target": "s09-start",
+        "page": 7,
+        "kind": "route",
+        "from": ""
+      },
+      {
+        "target": "s09-start",
+        "page": 8,
+        "kind": "route",
+        "from": ""
+      },
+      {
+        "target": "s09-start",
+        "page": 9,
+        "kind": "route",
+        "from": ""
+      },
+      {
+        "target": "s09-start",
+        "page": 10,
+        "kind": "route",
+        "from": ""
+      },
+      {
+        "target": "s09-start",
+        "page": 11,
+        "kind": "route",
+        "from": ""
+      },
+      {
+        "target": "s09-start",
+        "page": 12,
+        "kind": "route",
+        "from": ""
+      },
+      {
+        "target": "s09-start",
+        "page": 13,
+        "kind": "route",
+        "from": ""
+      }
+    ],
+    "roundTrips": 0
+  },
+  "failedRequests": [],
+  "portableCompanionLinks": 4,
+  "internalPdfLinks": 17,
+  "pdfNamedDestinations": 2,
+  "contextRoundTrips": 0,
+  "nativePdfNavigation": true,
+  "renderedGuidePages": 13,
+  "embeddedCompanions": 0
+}

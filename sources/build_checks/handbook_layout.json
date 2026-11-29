@@ -1,0 +1,62 @@
+{
+  "edition": "simple",
+  "pages": 8,
+  "issues": [],
+  "fontReady": true,
+  "contentPreserved": true,
+  "navigation": {
+    "targets": [
+      {
+        "id": "note-1",
+        "page": 1,
+        "kind": "section",
+        "title": "دامنهٔ قطعی و تطبیق با V18"
+      },
+      {
+        "id": "note-2",
+        "page": 2,
+        "kind": "section",
+        "title": "مسیر مستقل و هدایت‌شدهٔ ۱۰ تا ۱۳ سال"
+      },
+      {
+        "id": "note-3",
+        "page": 3,
+        "kind": "section",
+        "title": "نگاشت مفاهیم پایه به پروژه"
+      },
+      {
+        "id": "note-4",
+        "page": 4,
+        "kind": "section",
+        "title": "نگاشت مفاهیم پایه به پروژه"
+      },
+      {
+        "id": "note-5",
+        "page": 5,
+        "kind": "section",
+        "title": "چالش ورود مستقل به ترم دو؛ ۲۰ دقیقه"
+      },
+      {
+        "id": "note-6",
+        "page": 6,
+        "kind": "section",
+        "title": "آمادگی مربی و کنترل بار کلاس"
+      },
+      {
+        "id": "note-7",
+        "page": 7,
+        "kind": "section",
+        "title": "پایلوت خودخوانی و ثبت پذیرش انسانی"
+      },
+      {
+        "id": "note-8",
+        "page": 8,
+        "kind": "section",
+        "title": "نوع بسته، عرضه و کنترل نسخه"
+      }
+    ],
+    "links": [],
+    "roundTrips": 0
+  },
+  "failedRequests": []
+}

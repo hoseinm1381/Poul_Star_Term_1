@@ -1,0 +1,61 @@
+{
+  "source_commit": "7ea7fdbcc6b22d968f271235b0d45e2ddb2e12b5",
+  "synced_utc": "2026-10-21T12:29:19.196186+00:00",
+  "role": "Final teacher reference, not a learner starter",
+  "code_file_count": 24,
+  "code_sha256": {
+    ".dockerignore": "187a8f54cb10ef40eef82f6cd0ef533dcf7016390417bcc157f2727408048cd4",
+    ".env.example": "866c124f1ceb0a5832481768d56ff8db4f8aed84937b85877e04474680c5fc93",
+    ".gitignore": "c12cab84594172b5a214879b767ed8c7b6a5300ea1a16c877c7611238e124fda",
+    "Dockerfile": "e2df9cdc2cb6e99377a7bd8e115e11b01cc293bd3b8f42ce7bafa1f017631899",
+    "ai.mjs": "d75eb43744be5f556223c9987baa2e3518ddb79c211e016b59448381c017031a",
+    "index.html": "9e9c376122545f37d82b3624bcf4847e118824b26c1497674a565347c0656ec7",
+    "logger.mjs": "40bfbf39318833862a0af6c45048f06f1d1c8a13153c05a73e031360a2c72317",
+    "package-lock.json": "8a11f7e304aa4ba7d4d4a425a3ad45b8b5bef3de2556a81925f8519998eb18aa",
+    "package.json": "e2345182dfa8c02ea98277567dc0938bf1f8e5180ac85d9f6ae79b22a7e3d478",
+    "production-config.mjs": "cf667ce0ce89826c8f6a2ea2b63a1db12657c8138abaf47427b7b35c56a9f288",
+    "scripts/backup.mjs": "6ae78d4b9d7ddc7f9c9b5b33a80aa5017c5a423b730e20feb883d660ba00d20c",
+    "scripts/configure-ai.mjs": "9bef6be82ac8b93469347e6606cf6fd957922910c33aa3ade8916f5cd35dd808",
+    "scripts/promote.mjs": "1916dd4a6c4fa4f3a34266c5ef41b93b9068c44369dc066249cb5cbf03213538",
+    "scripts/start-lan.mjs": "c6269f1490ce9c6910f9a62498468c9f7f530274a0e3ff4172795c1e013cef0d",
+    "scripts/start.mjs": "0475ff17efbc8014639c8c553cc70abbb155fa8646aee2ae7bf2215c144666e5",
+    "scripts/verify-deploy.mjs": "1a83bfe36d98287cd9cdc1b3b4f05c121597a788bfa36b9a23db508d5d9af066",
+    "server.mjs": "215241d04a1f3a2218d00f9bc7bcd18fc5eb34cda375c8683de0e85df9902321",
+    "src/App.tsx": "834523a003606ab035130848a11ddd3a8c2467f020b5c3315535d0afcd605ebe",
+    "src/api.ts": "49117eb93e94a948b18c47720f30f7f58d06c48e48684e9ac490c737f4babacc",
+    "src/main.tsx": "deda1aba5c9fc87ab2aee2a2443f7171a3ccfcd000fe123071daf084155ff81d",
+    "src/styles.css": "b503db9108232433499c1dd829d017f23e596c691d2cd6cb6c5a92a1ff01e780",
+    "src/vite-env.d.ts": "65996936fbb042915f7b74a200fcdde7e410f32a669b1ab9597cfaa4b0faddb5",
+    "tsconfig.json": "308de7f9968b7900127eda6f8b33463d14f69880f4613fe6b704cef3830551e4",
+    "vite.config.ts": "a24781d8d30d4780a57466fde7ec96d43d0ec11af0ac94e0bf5630aedf6b5009"
+  },
+  "local_checks": {
+    "Node": "24.13.1",
+    "npm_ci": "pass",
+    "build_typescript_vite": "pass",
+    "verify_deploy": "39 checks pass; AI_MODE=off; isolated temporary DB/log; no paid AI"
+  },
+  "code_parity": "All non-Markdown tracked source files match byte-for-byte in both expected outputs.",
+  "documents": "Target Markdown updated for current origin fallback and lesson handoff; original app source unchanged.",
+  "limits": [
+    "No Docker engine or hosted HTTPS acceptance claimed.",
+    "No real host Volume restart/redeploy/wake persistence acceptance claimed.",
+    "No real AI or human tester acceptance claimed.",
+    "Snapdeploy without persistent Volume is an AI-off temporary demo; G1 and G3 gaps remain."
+  ],
+  "archive_excludes": [
+    "real .env files",
+    ".git",
+    "state",
+    "data",
+    "logs",
+    "DB",
+    "backups",
+    "node_modules",
+    "dist",
+    "caches",
+    "historical before-react",
+    "historical ZIPs",
+    "PDF companions"
+  ]
+}

@@ -1,0 +1,19 @@
+{
+  "name": "poulstar-term1-teacher-guides",
+  "private": true,
+  "description": "Teacher guide authoring tools and shared classroom sample dependencies.",
+  "scripts": {
+    "build:pdf": "python build_all_pdfs.py"
+  },
+  "devDependencies": {
+    "playwright": "1.62.1",
+    "@types/react": "^19.0.0",
+    "@types/react-dom": "^19.0.0",
+    "typescript": "7.0.2",
+    "vite": "8.3.4"
+  },
+  "dependencies": {
+    "react": "19.3.0",
+    "react-dom": "19.3.0"
+  }
+}

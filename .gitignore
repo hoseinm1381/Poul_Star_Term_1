@@ -1,12 +1,15 @@
-.env
-.env.*
+# Dependencies & caches
 node_modules/
-data/
-state/
-logs/
-dist/
-_Archive/
-*.sqlite*
-*.db
-*.log
-*.zip
+.godot/
+__pycache__/
+*.pyc
+
+# Local secrets & runtime databases
+.env
+*.sqlite
+*.sqlite-shm
+*.sqlite-wal
+
+# Oversized binaries (>100MB GitHub limit) & legacy private zips
+*.exe
+*_Complete_Package_*.zip

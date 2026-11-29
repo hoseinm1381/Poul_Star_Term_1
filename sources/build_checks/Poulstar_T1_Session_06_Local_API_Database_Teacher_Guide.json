@@ -1,0 +1,292 @@
+{
+  "edition": "simple",
+  "pages": 10,
+  "issues": [],
+  "fontReady": true,
+  "contentPreserved": true,
+  "navigation": {
+    "targets": [
+      {
+        "id": "s06-start",
+        "page": 1,
+        "kind": "section",
+        "title": "داستان امروز؛ این یک صفحه را اول بخوانید"
+      },
+      {
+        "id": "s06-index",
+        "page": 1,
+        "kind": "anchor",
+        "title": ""
+      },
+      {
+        "id": "s06-plan",
+        "page": 1,
+        "kind": "anchor",
+        "title": ""
+      },
+      {
+        "id": "s06-product",
+        "page": 2,
+        "kind": "section",
+        "title": "ثبت و بازیابی واقعی داده"
+      },
+      {
+        "id": "s06-concept-1",
+        "page": 3,
+        "kind": "section",
+        "title": "اول مفهوم؛ backend چیست و چرا لازم داریم؟"
+      },
+      {
+        "id": "s06-step-1",
+        "page": 4,
+        "kind": "section",
+        "title": "کار 1 · قرارداد مشترک"
+      },
+      {
+        "id": "s06-activity-stage-1",
+        "page": 4,
+        "kind": "anchor",
+        "title": ""
+      },
+      {
+        "id": "s06-scene-1",
+        "page": 4,
+        "kind": "anchor",
+        "title": ""
+      },
+      {
+        "id": "classroom-setup",
+        "page": 4,
+        "kind": "anchor",
+        "title": ""
+      },
+      {
+        "id": "s06-prompt-1",
+        "page": 4,
+        "kind": "anchor",
+        "title": ""
+      },
+      {
+        "id": "s06-prompt-1-en",
+        "page": 4,
+        "kind": "anchor",
+        "title": ""
+      },
+      {
+        "id": "s06-step-2",
+        "page": 5,
+        "kind": "section",
+        "title": "کار 2 · دیدن پیام واقعی API"
+      },
+      {
+        "id": "s06-activity-api-example",
+        "page": 5,
+        "kind": "anchor",
+        "title": ""
+      },
+      {
+        "id": "s06-prompt-api-example",
+        "page": 5,
+        "kind": "anchor",
+        "title": ""
+      },
+      {
+        "id": "s06-prompt-api-example-en",
+        "page": 5,
+        "kind": "anchor",
+        "title": ""
+      },
+      {
+        "id": "s06-step-3",
+        "page": 6,
+        "kind": "section",
+        "title": "کار 3 · ماندگاری را ببین"
+      },
+      {
+        "id": "s06-activity-stage-2",
+        "page": 6,
+        "kind": "anchor",
+        "title": ""
+      },
+      {
+        "id": "s06-scene-2",
+        "page": 6,
+        "kind": "anchor",
+        "title": ""
+      },
+      {
+        "id": "s06-prompt-2",
+        "page": 6,
+        "kind": "anchor",
+        "title": ""
+      },
+      {
+        "id": "s06-prompt-2-en",
+        "page": 6,
+        "kind": "anchor",
+        "title": ""
+      },
+      {
+        "id": "s06-step-4",
+        "page": 7,
+        "kind": "section",
+        "title": "کار 4 · ماندگاری و بازگردانی"
+      },
+      {
+        "id": "s06-activity-persist-proof",
+        "page": 7,
+        "kind": "anchor",
+        "title": ""
+      },
+      {
+        "id": "s06-prompt-persist-proof",
+        "page": 7,
+        "kind": "anchor",
+        "title": ""
+      },
+      {
+        "id": "s06-prompt-persist-proof-en",
+        "page": 7,
+        "kind": "anchor",
+        "title": ""
+      },
+      {
+        "id": "s06-step-5",
+        "page": 8,
+        "kind": "section",
+        "title": "کار 5 · آزمون مستقیم قرارداد سرور"
+      },
+      {
+        "id": "s06-activity-stage-3",
+        "page": 8,
+        "kind": "anchor",
+        "title": ""
+      },
+      {
+        "id": "s06-scene-3",
+        "page": 8,
+        "kind": "anchor",
+        "title": ""
+      },
+      {
+        "id": "s06-prompt-3",
+        "page": 8,
+        "kind": "anchor",
+        "title": ""
+      },
+      {
+        "id": "s06-prompt-3-en",
+        "page": 8,
+        "kind": "anchor",
+        "title": ""
+      },
+      {
+        "id": "s06-step-6",
+        "page": 9,
+        "kind": "section",
+        "title": "کار 6 · پاسخ نامعلوم و بررسی پیش از تکرار"
+      },
+      {
+        "id": "s06-activity-lost-response",
+        "page": 9,
+        "kind": "anchor",
+        "title": ""
+      },
+      {
+        "id": "s06-prompt-lost-response",
+        "page": 9,
+        "kind": "anchor",
+        "title": ""
+      },
+      {
+        "id": "s06-prompt-lost-response-en",
+        "page": 9,
+        "kind": "anchor",
+        "title": ""
+      },
+      {
+        "id": "s06-handoff",
+        "page": 10,
+        "kind": "section",
+        "title": "پایان جلسه؛ آزمون، تحویل و قدم بعد"
+      }
+    ],
+    "links": [
+      {
+        "target": "classroom-setup",
+        "page": 1,
+        "kind": "route",
+        "from": ""
+      },
+      {
+        "target": "s06-start",
+        "page": 1,
+        "kind": "route",
+        "from": ""
+      },
+      {
+        "target": "s06-start",
+        "page": 2,
+        "kind": "route",
+        "from": ""
+      },
+      {
+        "target": "s06-start",
+        "page": 3,
+        "kind": "route",
+        "from": ""
+      },
+      {
+        "target": "s06-start",
+        "page": 4,
+        "kind": "route",
+        "from": ""
+      },
+      {
+        "target": "s06-start",
+        "page": 5,
+        "kind": "route",
+        "from": ""
+      },
+      {
+        "target": "s06-start",
+        "page": 6,
+        "kind": "route",
+        "from": ""
+      },
+      {
+        "target": "s06-start",
+        "page": 7,
+        "kind": "route",
+        "from": ""
+      },
+      {
+        "target": "s06-start",
+        "page": 8,
+        "kind": "route",
+        "from": ""
+      },
+      {
+        "target": "s06-start",
+        "page": 9,
+        "kind": "route",
+        "from": ""
+      },
+      {
+        "target": "s06-start",
+        "page": 10,
+        "kind": "route",
+        "from": ""
+      }
+    ],
+    "roundTrips": 0
+  },
+  "failedRequests": [],
+  "portableCompanionLinks": 4,
+  "internalPdfLinks": 14,
+  "pdfNamedDestinations": 2,
+  "contextRoundTrips": 0,
+  "nativePdfNavigation": true,
+  "renderedGuidePages": 10,
+  "embeddedCompanions": 0
+}

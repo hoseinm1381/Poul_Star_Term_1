@@ -1,0 +1,114 @@
+[
+  {
+    "session": 1,
+    "teacher": "session_01/Poulstar_L1_From_Zero_Teacher_FA_V1.pdf",
+    "teacher_sha256": "64e0dfcc20cd64a3b1af4f7210981f9f1120f539e1e756bc14c6e175ed7463db",
+    "summary": "session_01/Poulstar_L1_From_Zero_Summary_FA_V1.pdf",
+    "summary_sha256": "e07073ec49012ec569e5207a770f614ae0fc2de681122d1be8a75e80ea0b1828",
+    "exercises": "session_01/Poulstar_L1_From_Zero_Exercises_FA_V1.pdf",
+    "exercises_sha256": "8e6cc732fe99ed43d14dea716ef23437209343218c8875e610a6b85216aaa6ef"
+  },
+  {
+    "session": 2,
+    "teacher": "session_02/Poulstar_L2_From_Zero_Teacher_FA_V1.pdf",
+    "teacher_sha256": "34ffa3690abfd52c93b6eeef11afdb1977e2fb56b02e1519305d38c45034b7f1",
+    "summary": "session_02/Poulstar_L2_From_Zero_Summary_FA_V1.pdf",
+    "summary_sha256": "6a55351f7413d38791feb7c1ebf43e36ffe913439a03abae5d5de40b7aa52ddf",
+    "exercises": "session_02/Poulstar_L2_From_Zero_Exercises_FA_V1.pdf",
+    "exercises_sha256": "c502225bcb0a75f2d54efe118f2f662791bb943377e64d4ca17ab3540255e446"
+  },
+  {
+    "session": 3,
+    "teacher": "session_03/Poulstar_L3_From_Zero_Teacher_FA_V1.pdf",
+    "teacher_sha256": "d2d302785eefc3903ce2d058f21f04073ccba814d2e773aa4913090cd5fac68f",
+    "summary": "session_03/Poulstar_L3_From_Zero_Summary_FA_V1.pdf",
+    "summary_sha256": "79dd2ff730cf885c61bd15d2e6f5b5be55e49fcf516d0692ba11b374d24953ee",
+    "exercises": "session_03/Poulstar_L3_From_Zero_Exercises_FA_V1.pdf",
+    "exercises_sha256": "0c6aa83158ffd3f7435638b40df56acf855a765754a703446f8eac0a1f5905b0"
+  },
+  {
+    "session": 4,
+    "teacher": "session_04/Poulstar_L4_From_Zero_Teacher_FA_V1.pdf",
+    "teacher_sha256": "bb155c7427aecb93021f9e6a9e898fb21cb8d619e567520bae3c6624da1f0100",
+    "summary": "session_04/Poulstar_L4_From_Zero_Summary_FA_V1.pdf",
+    "summary_sha256": "4eb1d4402003bdc73be7bd0bd6ad28efeb062e5ec5afa633af2cb885819f50db",
+    "exercises": "session_04/Poulstar_L4_From_Zero_Exercises_FA_V1.pdf",
+    "exercises_sha256": "b9981797da85d16953c6394b37343b06c67c7b81d05a96ea5878bf14572a5f50"
+  },
+  {
+    "session": 5,
+    "teacher": "session_05/Poulstar_L5_From_Zero_Teacher_FA_V1.pdf",
+    "teacher_sha256": "ab0da4046fa8d5ce55734f1312eee78c7db844050f3f0e152ebe0d6f4b4e2495",
+    "summary": "session_05/Poulstar_L5_From_Zero_Summary_FA_V1.pdf",
+    "summary_sha256": "49fb4d5695d90f40ba1d2d08fdf57fc971277205845effa94fd9237d395df7b5",
+    "exercises": "session_05/Poulstar_L5_From_Zero_Exercises_FA_V1.pdf",
+    "exercises_sha256": "bb2664c3df530943650bf23a344dd051f1526a43ffd7c9817644f5d67f2e2a68"
+  },
+  {
+    "session": 6,
+    "teacher": "session_06/Poulstar_L6_From_Zero_Teacher_FA_V1.pdf",
+    "teacher_sha256": "6fe2c447f43e6f89d153febe3ef245cd54d5208e88a68d8af4b4e7bfd28b18b2",
+    "summary": "session_06/Poulstar_L6_From_Zero_Summary_FA_V1.pdf",
+    "summary_sha256": "65b8496023545379a52ae8bfe5dc3d7f55049c173efed2332d27110a94d7f3d8",
+    "exercises": "session_06/Poulstar_L6_From_Zero_Exercises_FA_V1.pdf",
+    "exercises_sha256": "8e32777886b306164447eb343ec855171a788f61bb425c3f56091fa56a8161fe"
+  },
+  {
+    "session": 7,
+    "teacher": "session_07/Poulstar_L7_From_Zero_Teacher_FA_V1.pdf",
+    "teacher_sha256": "ee95add81b1230ac324d53a16afcb60e370c05f3a508a98e9ae2eb528577efe8",
+    "summary": "session_07/Poulstar_L7_From_Zero_Summary_FA_V1.pdf",
+    "summary_sha256": "b31339d3fa3b65c89b3af84e412c644e65950425dd1bb465586f150f80ad9cd1",
+    "exercises": "session_07/Poulstar_L7_From_Zero_Exercises_FA_V1.pdf",
+    "exercises_sha256": "51ccf2347abaf50e70d180f686f81eee224c0095ffb8f8921dd9725107f6ab0e"
+  },
+  {
+    "session": 8,
+    "teacher": "session_08/Poulstar_L8_From_Zero_Teacher_FA_V2.pdf",
+    "teacher_sha256": "6ca9bf374f74cafe7b685d6490ae8a6fe0580841c544ba3dc93f1ce88fa98b72",
+    "summary": "session_08/Poulstar_L8_From_Zero_Summary_FA_V2.pdf",
+    "summary_sha256": "145034ea152342582e1472eb22522f7fef56286be53dce50322a2dc8fe65ea97",
+    "exercises": "session_08/Poulstar_L8_From_Zero_Exercises_FA_V2.pdf",
+    "exercises_sha256": "671e36e93f75bbda8c35ece3f30c21f8fd6492a96930f2b927cf11e3f9a873e7"
+  },
+  {
+    "session": 9,
+    "teacher": "session_09/Poulstar_L9_From_Zero_Teacher_FA_V2.pdf",
+    "teacher_sha256": "cc8fe6ce9921a11521b62eaa7c6ea1646a7f93cee565312e68e060ffc2381083",
+    "summary": "session_09/Poulstar_L9_From_Zero_Summary_FA_V2.pdf",
+    "summary_sha256": "2cbcf6cf3c4ae275e86cdba525a2e5f8e86b5c2a837046f04ccbcf5439769a93",
+    "exercises": "session_09/Poulstar_L9_From_Zero_Exercises_FA_V2.pdf",
+    "exercises_sha256": "81fc2c2647d9e4518f6ec72ad852a1793ef8490525e9625dec10b1ed2c261c35"
+  },
+  {
+    "session": 10,
+    "teacher": "session_10/Poulstar_L10_From_Zero_Teacher_FA_V1.pdf",
+    "teacher_sha256": "f4ec272e591c6e7a1d08f3c932965bf171bcff6f95f1f775b49aa6b31faaf191",
+    "summary": "session_10/Poulstar_L10_From_Zero_Summary_FA_V1.pdf",
+    "summary_sha256": "384d33c3cba16938ab975be0be392367be41c3a46b1a1ccc33b3a5d872499f35",
+    "exercises": "session_10/Poulstar_L10_From_Zero_Exercises_FA_V1.pdf",
+    "exercises_sha256": "9688dbd5feb1836221566cace8ffb3ebe63b6a146366ba53655f394f7f03e9f6"
+  },
+  {
+    "session": 11,
+    "teacher": "session_11/Poulstar_L11_From_Zero_Teacher_FA_V1.pdf",
+    "teacher_sha256": "10856f01f6e37133dda6d554eb64042f963249c0ea0e92e53db181aaebaf9014",
+    "summary": "session_11/Poulstar_L11_From_Zero_Summary_FA_V1.pdf",
+    "summary_sha256": "f875c1f8d154cfce6162d2729f08e22604f7e74449aab9eca353fd644a0e3e57",
+    "exercises": "session_11/Poulstar_L11_From_Zero_Exercises_FA_V1.pdf",
+    "exercises_sha256": "9a51638482f7c4fd08fab65aefcb782fd06cc588c175eaf4cf5aef50863fb4db"
+  },
+  {
+    "session": 12,
+    "teacher": "session_12/Poulstar_L12_From_Zero_Teacher_FA_V2.pdf",
+    "teacher_sha256": "f26f5a1d6ff31fc7352616a4944eb7119861259ee65a99a9686ffdcc4ec6e469",
+    "summary": "session_12/Poulstar_L12_From_Zero_Summary_FA_V2.pdf",
+    "summary_sha256": "823327755a166b41bd68ec96be560230e73709dfbbaafcd37f3032e170e506af",
+    "exercises": "session_12/Poulstar_L12_From_Zero_Exercises_FA_V2.pdf",
+    "exercises_sha256": "5d775ae4d23c02a348b8d5bac335ef0a4801a4c5f19baedb30643f2bacede184",
+    "original_teacher_sha256": "17225a92ba6b7fc3f01a0cefb9eb4b8ce5675a04929ace00b04bab953fb18abe",
+    "original_summary_sha256": "8b799072f03e8611b21d3d46eefe6ff5363c936270130cb3752935310deb56bb",
+    "original_exercises_sha256": "e1ba83adbda735d9c26f0fa8b882e5a043ff7eb6682d55bb0ff81f7931a0fa99",
+    "revision": "2026-10-21: current deployment corrections, contents and bidirectional links; original pages/exercises retained"
+  }
+]

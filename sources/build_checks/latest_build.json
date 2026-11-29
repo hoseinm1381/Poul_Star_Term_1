@@ -1,0 +1,26 @@
+[
+  {
+    "session": 1,
+    "pdf": "Poulstar_T1_Session_01_First_App_Teacher_Guide.pdf",
+    "pages": 9,
+    "sha256": "1729fc00ec5b4076e948bbb9a859b91c05fbf36283cad8e6139e2e642f896e0d"
+  },
+  {
+    "session": 6,
+    "pdf": "Poulstar_T1_Session_06_Local_API_Database_Teacher_Guide.pdf",
+    "pages": 10,
+    "sha256": "67689b02b02ecfdbe6b3b13232ac1ff27a371c6a4c0b42790bab16a36cd3333d"
+  },
+  {
+    "session": 7,
+    "pdf": "Poulstar_T1_Session_07_User_Accounts_Teacher_Guide.pdf",
+    "pages": 10,
+    "sha256": "fb59546737080c0b9efcc3ec04fe528b297caf362782d0ef700bdb882a3753fa"
+  },
+  {
+    "session": 8,
+    "pdf": "Poulstar_T1_Session_08_AI_Integration_Teacher_Guide.pdf",
+    "pages": 11,
+    "sha256": "114f623bceccc953bd8382f74d45cd59111fc3904be2c7317859affc041ccabc"
+  }
+]
