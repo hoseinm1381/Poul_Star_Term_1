@@ -1167,3 +1167,87 @@ table.timeline-table th {
   }
 }
 
+
+
+/* =========================================================================
+   Teacher Concept Script Card (Ready-to-Read Classroom Teaching Script)
+   ========================================================================= */
+.teacher-script-card {
+  margin: 12px 0 14px;
+  padding: 13px 16px;
+  background: linear-gradient(180deg, #f0f9ff 0%, #f8fafc 100%);
+  border: 1.5px solid #7dd3fc;
+  border-right: 5px solid #0284c7;
+  border-radius: 12px;
+  page-break-inside: avoid;
+  break-inside: avoid;
+}
+.teacher-script-card .script-header {
+  display: flex;
+  flex-wrap: wrap;
+  align-items: center;
+  gap: 8px;
+  margin-bottom: 8px;
+  color: #0c4a6e;
+  font-size: 10.2pt;
+}
+.teacher-script-card .script-badge {
+  display: inline-block;
+  background: #0284c7;
+  color: #ffffff;
+  font-size: 8.2pt;
+  font-weight: 800;
+  padding: 2px 10px;
+  border-radius: 999px;
+}
+.teacher-script-card p {
+  margin: 5px 0;
+  font-size: 9.4pt;
+  line-height: 1.75;
+  color: #1e293b;
+}
+.teacher-script-card .script-board {
+  background: #ffffff;
+  border: 1px dashed #38bdf8;
+  border-radius: 8px;
+  padding: 6px 10px;
+  color: #0f2937;
+}
+.teacher-script-card .script-ask {
+  color: #0369a1;
+  font-weight: 600;
+}
+@media screen {
+  html[data-theme="dark"] .teacher-script-card {
+    background: linear-gradient(180deg, #0b2136 0%, #0e1a2e 100%) !important;
+    border-color: #0369a1 !important;
+    border-right-color: #38bdf8 !important;
+  }
+  html[data-theme="dark"] .teacher-script-card .script-header {
+    color: #e0f2fe !important;
+  }
+  html[data-theme="dark"] .teacher-script-card p {
+    color: #cbd5e1 !important;
+  }
+  html[data-theme="dark"] .teacher-script-card .script-board {
+    background: #071322 !important;
+    border-color: #0284c7 !important;
+    color: #e0f2fe !important;
+  }
+  html[data-theme="dark"] .teacher-script-card .script-ask {
+    color: #7dd3fc !important;
+  }
+}
+@media print {
+  .teacher-script-card {
+    padding: 8px 11px;
+    margin: 7px 0;
+    print-color-adjust: exact;
+    -webkit-print-color-adjust: exact;
+  }
+  .teacher-script-card p {
+    font-size: 8.6pt;
+    line-height: 1.52;
+    margin: 3px 0;
+  }
+}
