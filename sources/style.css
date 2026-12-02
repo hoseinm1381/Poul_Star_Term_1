@@ -450,3 +450,378 @@ body[data-edition="simple"] .hero-banner h1{font-size:21pt;line-height:1.6}
 .optional-links{font-size:9pt;color:#64748b}
 
 .simple-activity .simple-help{font-size:9.5pt;color:#475569;margin-top:10px}
+
+
+/* =========================================================================
+   PoulStar Teacher Studio UI Redesign (Modern Teal/Slate + Warm Amber Polish)
+   ========================================================================= */
+:root {
+  --ps-bg: #eef4f7;
+  --ps-paper: #ffffff;
+  --ps-ink: #132533;
+  --ps-muted: #526778;
+  --ps-line: #d9e5ec;
+  --ps-teal: #0f766e;
+  --ps-teal-dark: #0b4f54;
+  --ps-teal-soft: #ecfdf5;
+  --ps-sky-soft: #f0f9ff;
+  --ps-amber: #d97706;
+  --ps-amber-soft: #fffbeb;
+  --ps-prompt-bg: #111827;
+}
+
+body {
+  color: var(--ps-ink);
+}
+
+@media screen {
+  body {
+    background: linear-gradient(180deg, #e7f0f4 0%, #f4f8fa 45%, #eef4f7 100%);
+    padding: 12px 10px 36px;
+  }
+  .doc-page {
+    background: var(--ps-paper);
+    border: 1px solid var(--ps-line);
+    border-radius: 16px;
+    box-shadow: 0 14px 38px rgba(15, 39, 52, 0.08), 0 2px 6px rgba(15, 39, 52, 0.04);
+    margin: 22px auto;
+    padding: 15mm 16mm;
+  }
+}
+
+.page-header {
+  border-bottom: 1.5px solid var(--ps-line);
+  padding-bottom: 8px;
+  margin-bottom: 14px;
+  color: var(--ps-muted);
+}
+
+.page-header .brand {
+  color: var(--ps-teal-dark);
+  font-weight: 900;
+  letter-spacing: -0.2px;
+}
+
+.page-header .session-meta {
+  background: #e6f4f3;
+  color: var(--ps-teal-dark);
+  padding: 2px 10px;
+  border-radius: 999px;
+  font-weight: 700;
+}
+
+.page-footer {
+  border-top: 1px solid var(--ps-line);
+  color: #6b7f8e;
+}
+
+.page-footer a {
+  color: var(--ps-teal);
+  font-weight: 700;
+  text-decoration: none;
+}
+
+.page-footer a:hover {
+  text-decoration: underline;
+}
+
+.hero-banner {
+  background: linear-gradient(135deg, #0b1f2a 0%, #0f4c5c 52%, #0f766e 100%) !important;
+  border-radius: 14px;
+  padding: 20px 24px;
+  box-shadow: 0 10px 26px rgba(11, 31, 42, 0.18);
+  border: 1px solid rgba(255, 255, 255, 0.08);
+}
+
+.hero-banner .badge-blue {
+  background: rgba(255, 255, 255, 0.16);
+  color: #f0fdfa;
+  border: 1px solid rgba(255, 255, 255, 0.22);
+}
+
+h2.section-title {
+  color: #0b2533;
+  border-right: 4px solid #0d9488;
+  padding-right: 12px;
+  padding-bottom: 4px;
+  border-bottom: 1px solid #e6eff4;
+}
+
+h3.sub-title {
+  color: #0f4c5c;
+  font-weight: 800;
+}
+
+.callout {
+  border-radius: 12px;
+  border: 1px solid transparent;
+  border-right-width: 4px;
+  box-shadow: 0 2px 8px rgba(15, 39, 52, 0.04);
+}
+
+.callout-goal {
+  background: #ecfdf5;
+  border-color: #a7f3d0;
+  border-right-color: #059669;
+  color: #064e3b;
+}
+
+.callout-dialogue {
+  background: #f0f9ff;
+  border-color: #bae6fd;
+  border-right-color: #0284c7;
+  color: #0c4a6e;
+}
+
+.callout-prompt {
+  background: #f8fafc;
+  border-color: #cbd5e1;
+  border-right-color: #0f766e;
+  color: #0f2937;
+}
+
+.callout-warning {
+  background: #fffbeb;
+  border-color: #fde68a;
+  border-right-color: #d97706;
+  color: #78350f;
+}
+
+.callout-tip {
+  background: #fff1f2;
+  border-color: #fecdd3;
+  border-right-color: #e11d48;
+  color: #881337;
+}
+
+.bilingual-prompt,
+pre.prompt-box {
+  background: #111827 !important;
+  color: #f8fafc !important;
+  border: 1px solid #1f2937;
+  border-right: 4px solid #14b8a6 !important;
+  border-radius: 12px !important;
+  padding: 12px 15px !important;
+  box-shadow: 0 6px 18px rgba(15, 23, 42, 0.14);
+}
+
+.bilingual-prompt .prompt-language {
+  display: flex;
+  justify-content: space-between;
+  align-items: center;
+  gap: 8px;
+  font-size: 8.5pt;
+  font-weight: 700;
+  color: #99f6e4;
+  margin-bottom: 5px;
+}
+
+.bilingual-prompt .prompt-language.en-label {
+  margin-top: 10px;
+  padding-top: 8px;
+  border-top: 1px dashed rgba(255, 255, 255, 0.16);
+  color: #cbd5e1;
+}
+
+.bilingual-prompt .spoken-text {
+  margin: 0;
+  white-space: pre-wrap;
+  font-family: 'Vazirmatn', Tahoma, sans-serif;
+  font-size: 9.8pt;
+  line-height: 1.75;
+  color: #f8fafc;
+}
+
+.bilingual-prompt .spoken-en {
+  font-family: 'Segoe UI', Arial, sans-serif;
+  font-size: 9.2pt;
+  line-height: 1.6;
+  color: #e2e8f0;
+}
+
+.prompt-copy,
+.copy-prompt {
+  background: #0d9488 !important;
+  color: #ffffff !important;
+  border: 0 !important;
+  border-radius: 999px !important;
+  padding: 3px 11px !important;
+  font-family: 'Vazirmatn', sans-serif !important;
+  font-size: 8.2pt !important;
+  font-weight: 700 !important;
+  cursor: pointer;
+  transition: background 0.15s ease, transform 0.12s ease;
+}
+
+.prompt-copy:hover,
+.copy-prompt:hover {
+  background: #0f766e !important;
+  transform: translateY(-1px);
+}
+
+.prompt-copy-status {
+  display: inline-block;
+  margin-top: 4px;
+  font-size: 8pt;
+  color: #5eead4;
+  font-weight: 700;
+}
+
+.short-check {
+  background: #ecfdf5 !important;
+  border: 1px solid #a7f3d0;
+  border-right: 4px solid #10b981 !important;
+  border-radius: 10px !important;
+  padding: 8px 12px !important;
+  color: #065f46;
+}
+
+.simple-help {
+  background: #fff7ed;
+  border: 1px solid #fed7aa;
+  border-right: 4px solid #ea580c;
+  border-radius: 10px;
+  padding: 8px 12px;
+  color: #7c2d12 !important;
+}
+
+.teacher-prompt-notes {
+  background: #f0f9ff;
+  border: 1px solid #bae6fd;
+  border-right: 4px solid #0284c7;
+  border-radius: 10px;
+  padding: 8px 12px;
+  margin: 8px 0 6px;
+}
+
+.teacher-prompt-note {
+  font-size: 9.3pt;
+  line-height: 1.75;
+  color: #0f2937;
+}
+
+.teacher-prompt-note strong {
+  color: #0369a1;
+}
+
+.teacher-prompt-note.example-hint {
+  margin-top: 5px;
+  padding-top: 5px;
+  border-top: 1px dashed #93c5fd;
+  color: #78350f;
+}
+
+table.timeline-table {
+  border-radius: 10px;
+  overflow: hidden;
+  border: 1px solid var(--ps-line);
+}
+
+table.timeline-table th {
+  background: #0f4c5c !important;
+  color: #ffffff !important;
+}
+
+.stage-time {
+  background: linear-gradient(90deg, #0b1f2a 0%, #0f4c5c 100%) !important;
+  border-radius: 10px;
+}
+
+.glossary-item {
+  background: #f8fbfc;
+  border: 1px solid var(--ps-line);
+  border-right: 3px solid #0d9488;
+  border-radius: 10px;
+}
+
+.glossary-term {
+  color: #0f4c5c;
+}
+
+/* Optional Polish & Release-Ready Card */
+.optional-polish-card {
+  margin: 14px 0 12px;
+  padding: 12px 14px;
+  background: linear-gradient(180deg, #fffbeb 0%, #fef9e7 100%);
+  border: 1.5px solid #f59e0b;
+  border-right: 5px solid #d97706;
+  border-radius: 12px;
+  page-break-inside: avoid;
+  break-inside: avoid;
+}
+
+.optional-polish-card .polish-header {
+  display: flex;
+  flex-wrap: wrap;
+  align-items: center;
+  gap: 8px;
+  margin-bottom: 6px;
+}
+
+.optional-polish-card .polish-badge {
+  display: inline-block;
+  background: #d97706;
+  color: #ffffff;
+  font-size: 8.3pt;
+  font-weight: 800;
+  padding: 2px 10px;
+  border-radius: 999px;
+}
+
+.optional-polish-card .polish-title {
+  color: #78350f;
+  font-size: 10.5pt;
+  font-weight: 800;
+}
+
+.optional-polish-card .polish-note {
+  margin: 0 0 8px;
+  font-size: 9.2pt;
+  color: #78350f;
+  line-height: 1.7;
+}
+
+.optional-polish-card .polish-prompt {
+  background: #1c1917 !important;
+  border-right-color: #f59e0b !important;
+  padding: 10px 12px !important;
+  margin: 0 !important;
+}
+
+.optional-polish-card .polish-prompt .prompt-language {
+  color: #fde68a;
+}
+
+.optional-polish-card .polish-prompt .prompt-copy {
+  background: #d97706 !important;
+}
+
+.optional-polish-card .polish-prompt .prompt-copy:hover {
+  background: #b45309 !important;
+}
+
+@media print {
+  .prompt-copy,
+  .prompt-copy-status {
+    display: none !important;
+  }
+  .optional-polish-card,
+  .bilingual-prompt,
+  .hero-banner,
+  .short-check,
+  .simple-help {
+    print-color-adjust: exact;
+    -webkit-print-color-adjust: exact;
+  }
+  .optional-polish-card {
+    padding: 8px 10px;
+    margin: 8px 0;
+  }
+  .optional-polish-card .polish-prompt {
+    padding: 7px 10px !important;
+  }
+  .optional-polish-card .spoken-text {
+    font-size: 8.8pt;
+    line-height: 1.55;
+  }
+}
