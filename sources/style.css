@@ -825,3 +825,345 @@ table.timeline-table th {
     line-height: 1.55;
   }
 }
+
+
+/* =========================================================================
+   PoulStar Teacher Studio v2: Floating Controls, Detailed Timeline & Dark Mode
+   ========================================================================= */
+.detailed-timeline {
+  width: 100%;
+  border-collapse: separate;
+  border-spacing: 0;
+  border-radius: 12px;
+  overflow: hidden;
+  border: 1px solid #cbd5e1;
+  margin: 10px 0 14px;
+  font-size: 9.2pt;
+}
+.detailed-timeline thead th {
+  background: linear-gradient(90deg, #0b3b49 0%, #0f766e 100%) !important;
+  color: #ffffff !important;
+  font-weight: 800;
+  padding: 8px 10px;
+  text-align: right;
+  border: 0;
+}
+.detailed-timeline td {
+  padding: 7px 10px;
+  border-bottom: 1px solid #e2e8f0;
+  vertical-align: top;
+  line-height: 1.65;
+}
+.detailed-timeline tbody tr:nth-child(even) td {
+  background: #f8fbfc;
+}
+.detailed-timeline td.time-col {
+  white-space: nowrap;
+  font-weight: 800;
+  color: #0f766e;
+  width: 13%;
+}
+.detailed-timeline td.goal-col {
+  color: #334155;
+  width: 34%;
+}
+
+.teacher-minute-plan {
+  background: #f0f9ff;
+  border: 1px solid #bae6fd;
+  border-right: 4px solid #0284c7;
+  border-radius: 12px;
+  padding: 10px 14px;
+  margin: 10px 0 12px;
+  break-inside: avoid;
+}
+.teacher-minute-plan .plan-goal {
+  margin: 0 0 6px;
+  color: #0c4a6e;
+  font-size: 9.6pt;
+}
+.teacher-minute-plan ul {
+  margin: 0;
+  padding-right: 18px;
+}
+.teacher-minute-plan li {
+  margin: 4px 0;
+  font-size: 9.3pt;
+  line-height: 1.7;
+  color: #1e293b;
+}
+
+/* Floating Studio Top Bar (Screen Only) */
+#ps-studio-bar {
+  position: sticky;
+  top: 10px;
+  z-index: 999;
+  max-width: 210mm;
+  margin: 10px auto 14px;
+  padding: 8px 16px;
+  display: flex;
+  justify-content: space-between;
+  align-items: center;
+  gap: 12px;
+  background: rgba(255, 255, 255, 0.86);
+  backdrop-filter: blur(12px);
+  -webkit-backdrop-filter: blur(12px);
+  border: 1px solid rgba(15, 118, 110, 0.22);
+  border-radius: 999px;
+  box-shadow: 0 10px 30px rgba(15, 39, 52, 0.10);
+  font-family: 'Vazirmatn', Tahoma, sans-serif;
+  direction: rtl;
+}
+#ps-studio-bar .ps-bar-brand {
+  font-weight: 800;
+  font-size: 9.5pt;
+  color: #0f4c5c;
+  display: flex;
+  align-items: center;
+  gap: 6px;
+}
+#ps-studio-bar .ps-bar-actions {
+  display: flex;
+  align-items: center;
+  gap: 8px;
+}
+#ps-studio-bar button {
+  font-family: 'Vazirmatn', Tahoma, sans-serif;
+  font-size: 8.8pt;
+  font-weight: 700;
+  border-radius: 999px;
+  padding: 5px 14px;
+  cursor: pointer;
+  border: 1px solid #cbd5e1;
+  background: #ffffff;
+  color: #0f2937;
+  transition: all 0.18s ease;
+}
+#ps-studio-bar button:hover {
+  transform: translateY(-1px);
+  border-color: #0d9488;
+  color: #0f766e;
+}
+#ps-studio-bar button#ps-theme-toggle {
+  background: linear-gradient(135deg, #0f172a 0%, #0f4c5c 100%);
+  color: #f0fdfa;
+  border-color: transparent;
+}
+#ps-studio-bar button#ps-theme-toggle:hover {
+  filter: brightness(1.12);
+  color: #ffffff;
+}
+
+@media print {
+  #ps-studio-bar { display: none !important; }
+  .detailed-timeline { font-size: 8.2pt; margin: 6px 0 8px; }
+  .detailed-timeline th, .detailed-timeline td { padding: 4px 6px; line-height: 1.45; }
+}
+
+/* ============================ DARK MODE ============================ */
+@media screen {
+  html[data-theme="dark"] body {
+    background: radial-gradient(circle at 50% 0%, #0f293a 0%, #070d19 62%) fixed !important;
+    color: #e2e8f0 !important;
+  }
+  html[data-theme="dark"] #ps-studio-bar {
+    background: rgba(15, 23, 42, 0.86);
+    border-color: rgba(45, 212, 191, 0.28);
+    box-shadow: 0 12px 32px rgba(0, 0, 0, 0.45);
+  }
+  html[data-theme="dark"] #ps-studio-bar .ps-bar-brand {
+    color: #5eead4;
+  }
+  html[data-theme="dark"] #ps-studio-bar button {
+    background: #1e293b;
+    color: #e2e8f0;
+    border-color: #334155;
+  }
+  html[data-theme="dark"] #ps-studio-bar button#ps-theme-toggle {
+    background: linear-gradient(135deg, #f59e0b 0%, #d97706 100%);
+    color: #111827;
+  }
+  html[data-theme="dark"] .toolbar {
+    background: rgba(15, 23, 42, 0.90) !important;
+    border-bottom-color: #1e293b !important;
+  }
+  html[data-theme="dark"] .toolbar .button {
+    background: #1e293b !important;
+    color: #5eead4 !important;
+    border-color: #334155 !important;
+  }
+  html[data-theme="dark"] .doc-page,
+  html[data-theme="dark"] .cover,
+  html[data-theme="dark"] .contents,
+  html[data-theme="dark"] .chapter {
+    background: #0f172a !important;
+    border-color: #1e293b !important;
+    color: #e2e8f0 !important;
+    box-shadow: 0 20px 54px rgba(0, 0, 0, 0.48), 0 0 0 1px rgba(148, 163, 184, 0.08) !important;
+  }
+  html[data-theme="dark"] .page-header,
+  html[data-theme="dark"] .page-footer {
+    border-color: #1e293b !important;
+    color: #94a3b8 !important;
+  }
+  html[data-theme="dark"] .page-header .brand,
+  html[data-theme="dark"] .page-header strong {
+    color: #5eead4 !important;
+  }
+  html[data-theme="dark"] .page-header .session-meta {
+    background: rgba(20, 184, 166, 0.16) !important;
+    color: #5eead4 !important;
+  }
+  html[data-theme="dark"] h1,
+  html[data-theme="dark"] h2,
+  html[data-theme="dark"] h2.section-title {
+    color: #f8fafc !important;
+    border-bottom-color: #1e293b !important;
+    border-right-color: #2dd4bf !important;
+  }
+  html[data-theme="dark"] h3,
+  html[data-theme="dark"] h3.sub-title,
+  html[data-theme="dark"] .teaching-notes strong,
+  html[data-theme="dark"] .activity-check strong,
+  html[data-theme="dark"] .prompt-check strong {
+    color: #5eead4 !important;
+  }
+  html[data-theme="dark"] p,
+  html[data-theme="dark"] li,
+  html[data-theme="dark"] dd,
+  html[data-theme="dark"] .glossary-desc {
+    color: #cbd5e1 !important;
+  }
+  html[data-theme="dark"] strong {
+    color: #f1f5f9;
+  }
+  html[data-theme="dark"] a {
+    color: #38bdf8 !important;
+  }
+  html[data-theme="dark"] .hero-banner,
+  html[data-theme="dark"] .hero {
+    background: linear-gradient(135deg, #042f2e 0%, #0f4c5c 52%, #1e3a5f 100%) !important;
+    border: 1px solid rgba(45, 212, 191, 0.28) !important;
+    box-shadow: 0 14px 36px rgba(0, 0, 0, 0.4) !important;
+  }
+  html[data-theme="dark"] .hero-banner h1,
+  html[data-theme="dark"] .hero-banner p,
+  html[data-theme="dark"] .hero h1,
+  html[data-theme="dark"] .hero p {
+    color: #ffffff !important;
+  }
+  html[data-theme="dark"] .callout-goal,
+  html[data-theme="dark"] .goal,
+  html[data-theme="dark"] .box.goal,
+  html[data-theme="dark"] .short-check,
+  html[data-theme="dark"] .prompt-check {
+    background: #06281e !important;
+    border-color: #065f46 !important;
+    border-right-color: #10b981 !important;
+    border-inline-start-color: #10b981 !important;
+    color: #d1fae5 !important;
+  }
+  html[data-theme="dark"] .callout-goal p,
+  html[data-theme="dark"] .goal p,
+  html[data-theme="dark"] .short-check,
+  html[data-theme="dark"] .short-check strong {
+    color: #d1fae5 !important;
+  }
+  html[data-theme="dark"] .callout-dialogue,
+  html[data-theme="dark"] .box.demo,
+  html[data-theme="dark"] .teacher-prompt-notes,
+  html[data-theme="dark"] .teacher-minute-plan,
+  html[data-theme="dark"] .prompt-purpose p {
+    background: #0c2238 !important;
+    border-color: #1e3a5f !important;
+    border-right-color: #38bdf8 !important;
+    border-inline-start-color: #38bdf8 !important;
+    color: #e0f2fe !important;
+  }
+  html[data-theme="dark"] .teacher-prompt-note,
+  html[data-theme="dark"] .teacher-minute-plan li,
+  html[data-theme="dark"] .teacher-minute-plan .plan-goal {
+    color: #e0f2fe !important;
+  }
+  html[data-theme="dark"] .teacher-prompt-note strong {
+    color: #7dd3fc !important;
+  }
+  html[data-theme="dark"] .teacher-prompt-note.example-hint {
+    border-top-color: #1e3a5f !important;
+    color: #fde68a !important;
+  }
+  html[data-theme="dark"] .simple-help,
+  html[data-theme="dark"] .callout-warning {
+    background: #271a0c !important;
+    border-color: #78350f !important;
+    border-right-color: #f59e0b !important;
+    color: #fde68a !important;
+  }
+  html[data-theme="dark"] .callout-tip {
+    background: #2c101b !important;
+    border-color: #881337 !important;
+    border-right-color: #fb7185 !important;
+    color: #ffe4e6 !important;
+  }
+  html[data-theme="dark"] .card,
+  html[data-theme="dark"] .step-card,
+  html[data-theme="dark"] .scene,
+  html[data-theme="dark"] .prompt,
+  html[data-theme="dark"] .box.prompt,
+  html[data-theme="dark"] .callout-prompt,
+  html[data-theme="dark"] .glossary-item {
+    background: #131f35 !important;
+    border-color: #24344d !important;
+    color: #e2e8f0 !important;
+  }
+  html[data-theme="dark"] .bilingual-prompt,
+  html[data-theme="dark"] .prompt-texts,
+  html[data-theme="dark"] pre.prompt-box {
+    background: #070b14 !important;
+    border-color: #1e293b !important;
+    border-right-color: #2dd4bf !important;
+    border-inline-start-color: #2dd4bf !important;
+    box-shadow: 0 8px 24px rgba(0, 0, 0, 0.45) !important;
+  }
+  html[data-theme="dark"] .optional-polish-card {
+    background: linear-gradient(180deg, #241b0c 0%, #1d160a 100%) !important;
+    border-color: #b45309 !important;
+    border-right-color: #f59e0b !important;
+    border-inline-start-color: #f59e0b !important;
+  }
+  html[data-theme="dark"] .optional-polish-card .polish-title,
+  html[data-theme="dark"] .optional-polish-card .polish-note {
+    color: #fef3c7 !important;
+  }
+  html[data-theme="dark"] .optional-polish-card .polish-prompt,
+  html[data-theme="dark"] .optional-polish-card .prompt-texts {
+    background: #0c0a09 !important;
+    border-right-color: #fbbf24 !important;
+    border-inline-start-color: #fbbf24 !important;
+  }
+  html[data-theme="dark"] table,
+  html[data-theme="dark"] .detailed-timeline {
+    border-color: #24344d !important;
+  }
+  html[data-theme="dark"] th {
+    background: #134e4a !important;
+    color: #f0fdfa !important;
+  }
+  html[data-theme="dark"] td {
+    border-bottom-color: #1e293b !important;
+    color: #cbd5e1 !important;
+    background: #0f172a !important;
+  }
+  html[data-theme="dark"] tbody tr:nth-child(even) td {
+    background: #131f35 !important;
+  }
+  html[data-theme="dark"] .detailed-timeline td.time-col {
+    color: #2dd4bf !important;
+  }
+  html[data-theme="dark"] code.inline-code {
+    background: #1e293b !important;
+    color: #7dd3fc !important;
+    border-color: #334155 !important;
+  }
+}
+
